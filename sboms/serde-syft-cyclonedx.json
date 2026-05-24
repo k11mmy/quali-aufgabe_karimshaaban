@@ -1,0 +1,427 @@
+{
+    "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+    "bomFormat": "CycloneDX",
+    "specVersion": "1.6",
+    "serialNumber": "urn:uuid:304caa8f-43b9-4e8b-aea3-a13c9635ef13",
+    "version": 1,
+    "metadata": {
+        "timestamp": "2026-05-21T14:41:55+02:00",
+        "tools": {
+            "components": [
+                {
+                    "type": "application",
+                    "author": "anchore",
+                    "name": "syft",
+                    "version": "1.44.0"
+                }
+            ]
+        },
+        "component": {
+            "bom-ref": "16f1f253f796d037",
+            "type": "file",
+            "name": "repos\\serde"
+        }
+    },
+    "components": [
+        {
+            "bom-ref": "pkg:github/actions/checkout@v6?package-id=d26bbe245f1b4daa",
+            "type": "library",
+            "name": "actions/checkout",
+            "version": "v6",
+            "cpe": "cpe:2.3:a:actions\\/checkout:actions\\/checkout:v6:*:*:*:*:*:*:*",
+            "purl": "pkg:github/actions/checkout@v6",
+            "properties": [
+                {
+                    "name": "syft:package:foundBy",
+                    "value": "github-actions-usage-cataloger"
+                },
+                {
+                    "name": "syft:package:type",
+                    "value": "github-action"
+                },
+                {
+                    "name": "syft:package:metadataType",
+                    "value": "github-actions-use-statement"
+                },
+                {
+                    "name": "syft:location:0:path",
+                    "value": "\\.github\\workflows\\ci.yml"
+                }
+            ]
+        },
+        {
+            "bom-ref": "pkg:github/actions/upload-artifact@v6?package-id=6d6282e812c8f1da",
+            "type": "library",
+            "name": "actions/upload-artifact",
+            "version": "v6",
+            "cpe": "cpe:2.3:a:actions\\/upload-artifact:actions\\/upload-artifact:v6:*:*:*:*:*:*:*",
+            "purl": "pkg:github/actions/upload-artifact@v6",
+            "properties": [
+                {
+                    "name": "syft:package:foundBy",
+                    "value": "github-actions-usage-cataloger"
+                },
+                {
+                    "name": "syft:package:type",
+                    "value": "github-action"
+                },
+                {
+                    "name": "syft:package:metadataType",
+                    "value": "github-actions-use-statement"
+                },
+                {
+                    "name": "syft:cpe23",
+                    "value": "cpe:2.3:a:actions\\/upload-artifact:actions\\/upload_artifact:v6:*:*:*:*:*:*:*"
+                },
+                {
+                    "name": "syft:cpe23",
+                    "value": "cpe:2.3:a:actions\\/upload_artifact:actions\\/upload-artifact:v6:*:*:*:*:*:*:*"
+                },
+                {
+                    "name": "syft:cpe23",
+                    "value": "cpe:2.3:a:actions\\/upload_artifact:actions\\/upload_artifact:v6:*:*:*:*:*:*:*"
+                },
+                {
+                    "name": "syft:cpe23",
+                    "value": "cpe:2.3:a:actions\\/upload:actions\\/upload-artifact:v6:*:*:*:*:*:*:*"
+                },
+                {
+                    "name": "syft:cpe23",
+                    "value": "cpe:2.3:a:actions\\/upload:actions\\/upload_artifact:v6:*:*:*:*:*:*:*"
+                },
+                {
+                    "name": "syft:location:0:path",
+                    "value": "\\.github\\workflows\\ci.yml"
+                }
+            ]
+        },
+        {
+            "bom-ref": "pkg:github/dtolnay/install@cargo-docs-rs?package-id=d47b9a9b4f5c72b7",
+            "type": "library",
+            "name": "dtolnay/install",
+            "version": "cargo-docs-rs",
+            "cpe": "cpe:2.3:a:dtolnay\\/install:dtolnay\\/install:cargo-docs-rs:*:*:*:*:*:*:*",
+            "purl": "pkg:github/dtolnay/install@cargo-docs-rs",
+            "properties": [
+                {
+                    "name": "syft:package:foundBy",
+                    "value": "github-actions-usage-cataloger"
+                },
+                {
+                    "name": "syft:package:type",
+                    "value": "github-action"
+                },
+                {
+                    "name": "syft:package:metadataType",
+                    "value": "github-actions-use-statement"
+                },
+                {
+                    "name": "syft:location:0:path",
+                    "value": "\\.github\\workflows\\ci.yml"
+                }
+            ]
+        },
+        {
+            "bom-ref": "pkg:github/dtolnay/install@cargo-outdated?package-id=13b02fac1a72471d",
+            "type": "library",
+            "name": "dtolnay/install",
+            "version": "cargo-outdated",
+            "cpe": "cpe:2.3:a:dtolnay\\/install:dtolnay\\/install:cargo-outdated:*:*:*:*:*:*:*",
+            "purl": "pkg:github/dtolnay/install@cargo-outdated",
+            "properties": [
+                {
+                    "name": "syft:package:foundBy",
+                    "value": "github-actions-usage-cataloger"
+                },
+                {
+                    "name": "syft:package:type",
+                    "value": "github-action"
+                },
+                {
+                    "name": "syft:package:metadataType",
+                    "value": "github-actions-use-statement"
+                },
+                {
+                    "name": "syft:location:0:path",
+                    "value": "\\.github\\workflows\\ci.yml"
+                }
+            ]
+        },
+        {
+            "bom-ref": "pkg:github/dtolnay/rust-toolchain@1.71.0?package-id=d79dca1084dfa08c",
+            "type": "library",
+            "name": "dtolnay/rust-toolchain",
+            "version": "1.71.0",
+            "cpe": "cpe:2.3:a:dtolnay\\/rust-toolchain:dtolnay\\/rust-toolchain:1.71.0:*:*:*:*:*:*:*",
+            "purl": "pkg:github/dtolnay/rust-toolchain@1.71.0",
+            "properties": [
+                {
+                    "name": "syft:package:foundBy",
+                    "value": "github-actions-usage-cataloger"
+                },
+                {
+                    "name": "syft:package:type",
+                    "value": "github-action"
+                },
+                {
+                    "name": "syft:package:metadataType",
+                    "value": "github-actions-use-statement"
+                },
+                {
+                    "name": "syft:cpe23",
+                    "value": "cpe:2.3:a:dtolnay\\/rust-toolchain:dtolnay\\/rust_toolchain:1.71.0:*:*:*:*:*:*:*"
+                },
+                {
+                    "name": "syft:cpe23",
+                    "value": "cpe:2.3:a:dtolnay\\/rust_toolchain:dtolnay\\/rust-toolchain:1.71.0:*:*:*:*:*:*:*"
+                },
+                {
+                    "name": "syft:cpe23",
+                    "value": "cpe:2.3:a:dtolnay\\/rust_toolchain:dtolnay\\/rust_toolchain:1.71.0:*:*:*:*:*:*:*"
+                },
+                {
+                    "name": "syft:cpe23",
+                    "value": "cpe:2.3:a:dtolnay\\/rust:dtolnay\\/rust-toolchain:1.71.0:*:*:*:*:*:*:*"
+                },
+                {
+                    "name": "syft:cpe23",
+                    "value": "cpe:2.3:a:dtolnay\\/rust:dtolnay\\/rust_toolchain:1.71.0:*:*:*:*:*:*:*"
+                },
+                {
+                    "name": "syft:location:0:path",
+                    "value": "\\.github\\workflows\\ci.yml"
+                }
+            ]
+        },
+        {
+            "bom-ref": "pkg:github/dtolnay/rust-toolchain@clippy?package-id=b7c477c1e19e1b87",
+            "type": "library",
+            "name": "dtolnay/rust-toolchain",
+            "version": "clippy",
+            "cpe": "cpe:2.3:a:dtolnay\\/rust-toolchain:dtolnay\\/rust-toolchain:clippy:*:*:*:*:*:*:*",
+            "purl": "pkg:github/dtolnay/rust-toolchain@clippy",
+            "properties": [
+                {
+                    "name": "syft:package:foundBy",
+                    "value": "github-actions-usage-cataloger"
+                },
+                {
+                    "name": "syft:package:type",
+                    "value": "github-action"
+                },
+                {
+                    "name": "syft:package:metadataType",
+                    "value": "github-actions-use-statement"
+                },
+                {
+                    "name": "syft:cpe23",
+                    "value": "cpe:2.3:a:dtolnay\\/rust-toolchain:dtolnay\\/rust_toolchain:clippy:*:*:*:*:*:*:*"
+                },
+                {
+                    "name": "syft:cpe23",
+                    "value": "cpe:2.3:a:dtolnay\\/rust_toolchain:dtolnay\\/rust-toolchain:clippy:*:*:*:*:*:*:*"
+                },
+                {
+                    "name": "syft:cpe23",
+                    "value": "cpe:2.3:a:dtolnay\\/rust_toolchain:dtolnay\\/rust_toolchain:clippy:*:*:*:*:*:*:*"
+                },
+                {
+                    "name": "syft:cpe23",
+                    "value": "cpe:2.3:a:dtolnay\\/rust:dtolnay\\/rust-toolchain:clippy:*:*:*:*:*:*:*"
+                },
+                {
+                    "name": "syft:cpe23",
+                    "value": "cpe:2.3:a:dtolnay\\/rust:dtolnay\\/rust_toolchain:clippy:*:*:*:*:*:*:*"
+                },
+                {
+                    "name": "syft:location:0:path",
+                    "value": "\\.github\\workflows\\ci.yml"
+                }
+            ]
+        },
+        {
+            "bom-ref": "pkg:github/dtolnay/rust-toolchain@master?package-id=777c3b547d198204",
+            "type": "library",
+            "name": "dtolnay/rust-toolchain",
+            "version": "master",
+            "cpe": "cpe:2.3:a:dtolnay\\/rust-toolchain:dtolnay\\/rust-toolchain:master:*:*:*:*:*:*:*",
+            "purl": "pkg:github/dtolnay/rust-toolchain@master",
+            "properties": [
+                {
+                    "name": "syft:package:foundBy",
+                    "value": "github-actions-usage-cataloger"
+                },
+                {
+                    "name": "syft:package:type",
+                    "value": "github-action"
+                },
+                {
+                    "name": "syft:package:metadataType",
+                    "value": "github-actions-use-statement"
+                },
+                {
+                    "name": "syft:cpe23",
+                    "value": "cpe:2.3:a:dtolnay\\/rust-toolchain:dtolnay\\/rust_toolchain:master:*:*:*:*:*:*:*"
+                },
+                {
+                    "name": "syft:cpe23",
+                    "value": "cpe:2.3:a:dtolnay\\/rust_toolchain:dtolnay\\/rust-toolchain:master:*:*:*:*:*:*:*"
+                },
+                {
+                    "name": "syft:cpe23",
+                    "value": "cpe:2.3:a:dtolnay\\/rust_toolchain:dtolnay\\/rust_toolchain:master:*:*:*:*:*:*:*"
+                },
+                {
+                    "name": "syft:cpe23",
+                    "value": "cpe:2.3:a:dtolnay\\/rust:dtolnay\\/rust-toolchain:master:*:*:*:*:*:*:*"
+                },
+                {
+                    "name": "syft:cpe23",
+                    "value": "cpe:2.3:a:dtolnay\\/rust:dtolnay\\/rust_toolchain:master:*:*:*:*:*:*:*"
+                },
+                {
+                    "name": "syft:location:0:path",
+                    "value": "\\.github\\workflows\\ci.yml"
+                }
+            ]
+        },
+        {
+            "bom-ref": "pkg:github/dtolnay/rust-toolchain@miri?package-id=c87304f43153091a",
+            "type": "library",
+            "name": "dtolnay/rust-toolchain",
+            "version": "miri",
+            "cpe": "cpe:2.3:a:dtolnay\\/rust-toolchain:dtolnay\\/rust-toolchain:miri:*:*:*:*:*:*:*",
+            "purl": "pkg:github/dtolnay/rust-toolchain@miri",
+            "properties": [
+                {
+                    "name": "syft:package:foundBy",
+                    "value": "github-actions-usage-cataloger"
+                },
+                {
+                    "name": "syft:package:type",
+                    "value": "github-action"
+                },
+                {
+                    "name": "syft:package:metadataType",
+                    "value": "github-actions-use-statement"
+                },
+                {
+                    "name": "syft:cpe23",
+                    "value": "cpe:2.3:a:dtolnay\\/rust-toolchain:dtolnay\\/rust_toolchain:miri:*:*:*:*:*:*:*"
+                },
+                {
+                    "name": "syft:cpe23",
+                    "value": "cpe:2.3:a:dtolnay\\/rust_toolchain:dtolnay\\/rust-toolchain:miri:*:*:*:*:*:*:*"
+                },
+                {
+                    "name": "syft:cpe23",
+                    "value": "cpe:2.3:a:dtolnay\\/rust_toolchain:dtolnay\\/rust_toolchain:miri:*:*:*:*:*:*:*"
+                },
+                {
+                    "name": "syft:cpe23",
+                    "value": "cpe:2.3:a:dtolnay\\/rust:dtolnay\\/rust-toolchain:miri:*:*:*:*:*:*:*"
+                },
+                {
+                    "name": "syft:cpe23",
+                    "value": "cpe:2.3:a:dtolnay\\/rust:dtolnay\\/rust_toolchain:miri:*:*:*:*:*:*:*"
+                },
+                {
+                    "name": "syft:location:0:path",
+                    "value": "\\.github\\workflows\\ci.yml"
+                }
+            ]
+        },
+        {
+            "bom-ref": "pkg:github/dtolnay/rust-toolchain@nightly?package-id=b31e517318f6f581",
+            "type": "library",
+            "name": "dtolnay/rust-toolchain",
+            "version": "nightly",
+            "cpe": "cpe:2.3:a:dtolnay\\/rust-toolchain:dtolnay\\/rust-toolchain:nightly:*:*:*:*:*:*:*",
+            "purl": "pkg:github/dtolnay/rust-toolchain@nightly",
+            "properties": [
+                {
+                    "name": "syft:package:foundBy",
+                    "value": "github-actions-usage-cataloger"
+                },
+                {
+                    "name": "syft:package:type",
+                    "value": "github-action"
+                },
+                {
+                    "name": "syft:package:metadataType",
+                    "value": "github-actions-use-statement"
+                },
+                {
+                    "name": "syft:cpe23",
+                    "value": "cpe:2.3:a:dtolnay\\/rust-toolchain:dtolnay\\/rust_toolchain:nightly:*:*:*:*:*:*:*"
+                },
+                {
+                    "name": "syft:cpe23",
+                    "value": "cpe:2.3:a:dtolnay\\/rust_toolchain:dtolnay\\/rust-toolchain:nightly:*:*:*:*:*:*:*"
+                },
+                {
+                    "name": "syft:cpe23",
+                    "value": "cpe:2.3:a:dtolnay\\/rust_toolchain:dtolnay\\/rust_toolchain:nightly:*:*:*:*:*:*:*"
+                },
+                {
+                    "name": "syft:cpe23",
+                    "value": "cpe:2.3:a:dtolnay\\/rust:dtolnay\\/rust-toolchain:nightly:*:*:*:*:*:*:*"
+                },
+                {
+                    "name": "syft:cpe23",
+                    "value": "cpe:2.3:a:dtolnay\\/rust:dtolnay\\/rust_toolchain:nightly:*:*:*:*:*:*:*"
+                },
+                {
+                    "name": "syft:location:0:path",
+                    "value": "\\.github\\workflows\\ci.yml"
+                }
+            ]
+        },
+        {
+            "bom-ref": "pkg:github/dtolnay/rust-toolchain@stable?package-id=6c555ee35f01f732",
+            "type": "library",
+            "name": "dtolnay/rust-toolchain",
+            "version": "stable",
+            "cpe": "cpe:2.3:a:dtolnay\\/rust-toolchain:dtolnay\\/rust-toolchain:stable:*:*:*:*:*:*:*",
+            "purl": "pkg:github/dtolnay/rust-toolchain@stable",
+            "properties": [
+                {
+                    "name": "syft:package:foundBy",
+                    "value": "github-actions-usage-cataloger"
+                },
+                {
+                    "name": "syft:package:type",
+                    "value": "github-action"
+                },
+                {
+                    "name": "syft:package:metadataType",
+                    "value": "github-actions-use-statement"
+                },
+                {
+                    "name": "syft:cpe23",
+                    "value": "cpe:2.3:a:dtolnay\\/rust-toolchain:dtolnay\\/rust_toolchain:stable:*:*:*:*:*:*:*"
+                },
+                {
+                    "name": "syft:cpe23",
+                    "value": "cpe:2.3:a:dtolnay\\/rust_toolchain:dtolnay\\/rust-toolchain:stable:*:*:*:*:*:*:*"
+                },
+                {
+                    "name": "syft:cpe23",
+                    "value": "cpe:2.3:a:dtolnay\\/rust_toolchain:dtolnay\\/rust_toolchain:stable:*:*:*:*:*:*:*"
+                },
+                {
+                    "name": "syft:cpe23",
+                    "value": "cpe:2.3:a:dtolnay\\/rust:dtolnay\\/rust-toolchain:stable:*:*:*:*:*:*:*"
+                },
+                {
+                    "name": "syft:cpe23",
+                    "value": "cpe:2.3:a:dtolnay\\/rust:dtolnay\\/rust_toolchain:stable:*:*:*:*:*:*:*"
+                },
+                {
+                    "name": "syft:location:0:path",
+                    "value": "\\.github\\workflows\\ci.yml"
+                }
+            ]
+        }
+    ]
+}

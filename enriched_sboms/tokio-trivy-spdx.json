@@ -1,0 +1,40 @@
+{
+  "spdxVersion": "SPDX-2.3",
+  "dataLicense": "CC0-1.0",
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "name": "repos/tokio",
+  "documentNamespace": "http://trivy.dev/repository/repos/tokio-20b396db-7698-49c3-8b7e-4106222e58b0",
+  "creationInfo": {
+    "creators": [
+      "Organization: aquasecurity",
+      "Tool: trivy-0.70.0"
+    ],
+    "created": "2026-05-21T12:41:44Z"
+  },
+  "packages": [
+    {
+      "name": "repos/tokio",
+      "SPDXID": "SPDXRef-Repository-e1d7adb90edb702c",
+      "downloadLocation": "git+repos/tokio",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "primaryPackagePurpose": "SOURCE",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:41:44Z",
+          "annotationType": "OTHER",
+          "comment": "SchemaVersion: 2"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "spdxElementId": "SPDXRef-DOCUMENT",
+      "relatedSpdxElement": "SPDXRef-Repository-e1d7adb90edb702c",
+      "relationshipType": "DESCRIBES"
+    }
+  ]
+}

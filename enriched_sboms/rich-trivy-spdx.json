@@ -1,0 +1,1286 @@
+{
+  "spdxVersion": "SPDX-2.3",
+  "dataLicense": "CC0-1.0",
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "name": "repos/rich",
+  "documentNamespace": "http://trivy.dev/repository/repos/rich-89a3f2fe-7a1f-4bb8-bd22-e31bb84d617f",
+  "creationInfo": {
+    "creators": [
+      "Organization: aquasecurity",
+      "Tool: trivy-0.70.0"
+    ],
+    "created": "2026-05-21T12:40:56Z"
+  },
+  "packages": [
+    {
+      "name": "docs/requirements.txt",
+      "SPDXID": "SPDXRef-Application-c348539fc8e977ca",
+      "downloadLocation": "git+repos/rich",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "primaryPackagePurpose": "APPLICATION",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:56Z",
+          "annotationType": "OTHER",
+          "comment": "Class: lang-pkgs"
+        },
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:56Z",
+          "annotationType": "OTHER",
+          "comment": "Type: pip"
+        }
+      ]
+    },
+    {
+      "name": "poetry.lock",
+      "SPDXID": "SPDXRef-Application-2a715429fbdbac2b",
+      "downloadLocation": "git+repos/rich",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "primaryPackagePurpose": "APPLICATION",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:56Z",
+          "annotationType": "OTHER",
+          "comment": "Class: lang-pkgs"
+        },
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:56Z",
+          "annotationType": "OTHER",
+          "comment": "Type: poetry"
+        }
+      ]
+    },
+    {
+      "name": "Sphinx",
+      "SPDXID": "SPDXRef-Package-db2deeca43f3e54a",
+      "versionInfo": "8.2.3",
+      "supplier": "Organization: Sphinx",
+      "downloadLocation": "git+repos/rich",
+      "filesAnalyzed": false,
+      "homepage": "https://www.sphinx-doc.org/",
+      "sourceInfo": "package found in: docs/requirements.txt",
+      "licenseConcluded": "BSD-2-Clause",
+      "licenseDeclared": "NOASSERTION",
+      "description": "Python documentation generator",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/sphinx@8.2.3"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:56Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: pip"
+        }
+      ]
+    },
+    {
+      "name": "alabaster",
+      "SPDXID": "SPDXRef-Package-b6794f4209f26f02",
+      "versionInfo": "1.0.0",
+      "supplier": "Organization: Sphinx",
+      "downloadLocation": "git+repos/rich",
+      "filesAnalyzed": false,
+      "homepage": "https://alabaster.readthedocs.io/",
+      "sourceInfo": "package found in: docs/requirements.txt",
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "NOASSERTION",
+      "description": "A light, configurable Sphinx theme",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/alabaster@1.0.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:56Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: pip"
+        }
+      ]
+    },
+    {
+      "name": "appnope",
+      "SPDXID": "SPDXRef-Package-4190c63802f19a38",
+      "versionInfo": "0.1.4",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+repos/rich",
+      "filesAnalyzed": false,
+      "homepage": "http://github.com/minrk/appnope",
+      "sourceInfo": "package found in: poetry.lock",
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "NOASSERTION",
+      "description": "Disable App Nap on macOS >= 10.9",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/appnope@0.1.4"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:56Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: appnope@0.1.4"
+        },
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:56Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: poetry"
+        }
+      ]
+    },
+    {
+      "name": "asttokens",
+      "SPDXID": "SPDXRef-Package-b1f686ddbb7ce64a",
+      "versionInfo": "3.0.0",
+      "supplier": "Organization: Grist Labs",
+      "downloadLocation": "git+repos/rich",
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/gristlabs/asttokens",
+      "sourceInfo": "package found in: poetry.lock",
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "NOASSERTION",
+      "description": "Annotate AST trees with source code positions",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/asttokens@3.0.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:56Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: asttokens@3.0.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:56Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: poetry"
+        }
+      ]
+    },
+    {
+      "name": "backcall",
+      "SPDXID": "SPDXRef-Package-6663e55208848c01",
+      "versionInfo": "0.2.0",
+      "supplier": "Organization: Thomas Kluyver",
+      "downloadLocation": "git+repos/rich",
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/takluyver/backcall",
+      "sourceInfo": "package found in: poetry.lock",
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "NOASSERTION",
+      "description": "Specifications for callback functions passed in to an API",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/backcall@0.2.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:56Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: backcall@0.2.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:56Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: poetry"
+        }
+      ]
+    },
+    {
+      "name": "colorama",
+      "SPDXID": "SPDXRef-Package-6abb9e2a9b6cf40e",
+      "versionInfo": "0.4.6",
+      "supplier": "Organization: Jonathan Hartley",
+      "downloadLocation": "git+repos/rich",
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/tartley/colorama",
+      "sourceInfo": "package found in: poetry.lock",
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "NOASSERTION",
+      "description": "Cross-platform colored terminal text.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/colorama@0.4.6"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:56Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: colorama@0.4.6"
+        },
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:56Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: poetry"
+        }
+      ]
+    },
+    {
+      "name": "comm",
+      "SPDXID": "SPDXRef-Package-11b59af85d928282",
+      "versionInfo": "0.2.3",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+repos/rich",
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/ipython/comm",
+      "sourceInfo": "package found in: poetry.lock",
+      "licenseConcluded": "Other",
+      "licenseDeclared": "NOASSERTION",
+      "description": "Jupyter Python Comm implementation, for usage in ipykernel, xeus-python etc.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/comm@0.2.3"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:56Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: comm@0.2.3"
+        },
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:56Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: poetry"
+        }
+      ]
+    },
+    {
+      "name": "decorator",
+      "SPDXID": "SPDXRef-Package-c95bdf9dcd3708cf",
+      "versionInfo": "5.2.1",
+      "supplier": "Organization: Michele Simionato",
+      "downloadLocation": "git+repos/rich",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: poetry.lock",
+      "licenseConcluded": "BSD-2-Clause",
+      "licenseDeclared": "NOASSERTION",
+      "description": "Decorators for Humans",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/decorator@5.2.1"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:56Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: decorator@5.2.1"
+        },
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:56Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: poetry"
+        }
+      ]
+    },
+    {
+      "name": "executing",
+      "SPDXID": "SPDXRef-Package-a9a6022e5cf705d6",
+      "versionInfo": "2.2.1",
+      "supplier": "Organization: Alex Hall",
+      "downloadLocation": "git+repos/rich",
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/alexmojaki/executing",
+      "sourceInfo": "package found in: poetry.lock",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "NOASSERTION",
+      "description": "Get the currently executing AST node of a frame, and other information",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/executing@2.2.1"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:56Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: executing@2.2.1"
+        },
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:56Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: poetry"
+        }
+      ]
+    },
+    {
+      "name": "ipython",
+      "SPDXID": "SPDXRef-Package-293c9d3aa76284eb",
+      "versionInfo": "8.12.3",
+      "supplier": "Organization: IPython",
+      "downloadLocation": "git+repos/rich",
+      "filesAnalyzed": false,
+      "homepage": "https://ipython.org",
+      "sourceInfo": "package found in: poetry.lock",
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "NOASSERTION",
+      "description": "IPython: Productive Interactive Computing",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/ipython@8.12.3"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:56Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: ipython@8.12.3"
+        },
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:56Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: poetry"
+        }
+      ]
+    },
+    {
+      "name": "ipywidgets",
+      "SPDXID": "SPDXRef-Package-d0e062d5ba074f5d",
+      "versionInfo": "8.1.7",
+      "supplier": "Organization: Jupyter Widgets",
+      "downloadLocation": "git+repos/rich",
+      "filesAnalyzed": false,
+      "homepage": "http://jupyter.org",
+      "sourceInfo": "package found in: poetry.lock",
+      "licenseConcluded": "BSD-1-Clause",
+      "licenseDeclared": "NOASSERTION",
+      "description": "Jupyter interactive widgets",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/ipywidgets@8.1.7"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:56Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: ipywidgets@8.1.7"
+        },
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:56Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: poetry"
+        }
+      ]
+    },
+    {
+      "name": "jedi",
+      "SPDXID": "SPDXRef-Package-62c3a46b82ffb9c8",
+      "versionInfo": "0.19.2",
+      "supplier": "Organization: Dave Halter",
+      "downloadLocation": "git+repos/rich",
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/davidhalter/jedi",
+      "sourceInfo": "package found in: poetry.lock",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "NOASSERTION",
+      "description": "An autocompletion tool for Python that can be used for text editors.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/jedi@0.19.2"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:56Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: jedi@0.19.2"
+        },
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:56Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: poetry"
+        }
+      ]
+    },
+    {
+      "name": "jupyterlab-widgets",
+      "SPDXID": "SPDXRef-Package-6011390eaccd62e4",
+      "versionInfo": "3.0.15",
+      "supplier": "Organization: Jupyter Widgets",
+      "downloadLocation": "git+repos/rich",
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/jupyter-widgets/ipywidgets",
+      "sourceInfo": "package found in: poetry.lock",
+      "licenseConcluded": "Other",
+      "licenseDeclared": "NOASSERTION",
+      "description": "Jupyter interactive widgets for JupyterLab",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/jupyterlab-widgets@3.0.15"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:56Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: jupyterlab-widgets@3.0.15"
+        },
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:56Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: poetry"
+        }
+      ]
+    },
+    {
+      "name": "markdown-it-py",
+      "SPDXID": "SPDXRef-Package-70f62d68e37d387f",
+      "versionInfo": "3.0.0",
+      "supplier": "Organization: Executable Books",
+      "downloadLocation": "git+repos/rich",
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/executablebooks/markdown-it-py",
+      "sourceInfo": "package found in: poetry.lock",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "NOASSERTION",
+      "description": "Python port of markdown-it. Markdown parsing, done right!",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/markdown-it-py@3.0.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:56Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: markdown-it-py@3.0.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:56Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: poetry"
+        }
+      ]
+    },
+    {
+      "name": "matplotlib-inline",
+      "SPDXID": "SPDXRef-Package-cc47301056a4fcd3",
+      "versionInfo": "0.1.7",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+repos/rich",
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/ipython/matplotlib-inline",
+      "sourceInfo": "package found in: poetry.lock",
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "NOASSERTION",
+      "description": "Inline Matplotlib backend for Jupyter",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/matplotlib-inline@0.1.7"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:56Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: matplotlib-inline@0.1.7"
+        },
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:56Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: poetry"
+        }
+      ]
+    },
+    {
+      "name": "mdurl",
+      "SPDXID": "SPDXRef-Package-85ece6a5890f11f1",
+      "versionInfo": "0.1.2",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+repos/rich",
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/executablebooks/mdurl",
+      "sourceInfo": "package found in: poetry.lock",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "NOASSERTION",
+      "description": "Markdown URL utilities",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/mdurl@0.1.2"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:56Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: mdurl@0.1.2"
+        },
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:56Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: poetry"
+        }
+      ]
+    },
+    {
+      "name": "parso",
+      "SPDXID": "SPDXRef-Package-6a8cb86d2accf038",
+      "versionInfo": "0.8.5",
+      "supplier": "Organization: Dave Halter",
+      "downloadLocation": "git+repos/rich",
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/davidhalter/parso",
+      "sourceInfo": "package found in: poetry.lock",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "NOASSERTION",
+      "description": "A Python Parser",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/parso@0.8.5"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:56Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: parso@0.8.5"
+        },
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:56Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: poetry"
+        }
+      ]
+    },
+    {
+      "name": "pexpect",
+      "SPDXID": "SPDXRef-Package-8a0ac14c342d217d",
+      "versionInfo": "4.9.0",
+      "supplier": "Organization: pexpect",
+      "downloadLocation": "git+repos/rich",
+      "filesAnalyzed": false,
+      "homepage": "https://pexpect.readthedocs.io/",
+      "sourceInfo": "package found in: poetry.lock",
+      "licenseConcluded": "ISC",
+      "licenseDeclared": "NOASSERTION",
+      "description": "Pexpect allows easy control of interactive console applications.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/pexpect@4.9.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:56Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: pexpect@4.9.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:56Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: poetry"
+        }
+      ]
+    },
+    {
+      "name": "pickleshare",
+      "SPDXID": "SPDXRef-Package-6453b33fd09b9c32",
+      "versionInfo": "0.7.5",
+      "supplier": "Organization: IPython",
+      "downloadLocation": "git+repos/rich",
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/pickleshare/pickleshare",
+      "sourceInfo": "package found in: poetry.lock",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "NOASSERTION",
+      "description": "Tiny 'shelve'-like database with concurrency support",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/pickleshare@0.7.5"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:56Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: pickleshare@0.7.5"
+        },
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:56Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: poetry"
+        }
+      ]
+    },
+    {
+      "name": "prompt-toolkit",
+      "SPDXID": "SPDXRef-Package-ac5c8620d80a4e18",
+      "versionInfo": "3.0.52",
+      "supplier": "Organization: prompt-toolkit",
+      "downloadLocation": "git+repos/rich",
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/prompt-toolkit/python-prompt-toolkit",
+      "sourceInfo": "package found in: poetry.lock",
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "NOASSERTION",
+      "description": "Library for building powerful interactive command lines in Python",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/prompt-toolkit@3.0.52"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:56Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: prompt-toolkit@3.0.52"
+        },
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:56Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: poetry"
+        }
+      ]
+    },
+    {
+      "name": "ptyprocess",
+      "SPDXID": "SPDXRef-Package-ca6dc990910f62df",
+      "versionInfo": "0.7.0",
+      "supplier": "Organization: pexpect",
+      "downloadLocation": "git+repos/rich",
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/pexpect/ptyprocess",
+      "sourceInfo": "package found in: poetry.lock",
+      "licenseConcluded": "ISC",
+      "licenseDeclared": "NOASSERTION",
+      "description": "Run a subprocess in a pseudo terminal",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/ptyprocess@0.7.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:56Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: ptyprocess@0.7.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:56Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: poetry"
+        }
+      ]
+    },
+    {
+      "name": "pure-eval",
+      "SPDXID": "SPDXRef-Package-690ee124812151a7",
+      "versionInfo": "0.2.3",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+repos/rich",
+      "filesAnalyzed": false,
+      "homepage": "http://github.com/alexmojaki/pure_eval",
+      "sourceInfo": "package found in: poetry.lock",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "NOASSERTION",
+      "description": "Safely evaluate AST nodes without side effects",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/pure-eval@0.2.3"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:56Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: pure-eval@0.2.3"
+        },
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:56Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: poetry"
+        }
+      ]
+    },
+    {
+      "name": "pygments",
+      "SPDXID": "SPDXRef-Package-82bd8af42265f68",
+      "versionInfo": "2.19.2",
+      "supplier": "Organization: pygments",
+      "downloadLocation": "git+repos/rich",
+      "filesAnalyzed": false,
+      "homepage": "https://pygments.org",
+      "sourceInfo": "package found in: poetry.lock",
+      "licenseConcluded": "BSD-2-Clause",
+      "licenseDeclared": "NOASSERTION",
+      "description": "Pygments is a syntax highlighting package written in Python.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/pygments@2.19.2"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:56Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: pygments@2.19.2"
+        },
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:56Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: poetry"
+        }
+      ]
+    },
+    {
+      "name": "sphinx-copybutton",
+      "SPDXID": "SPDXRef-Package-110c5562a8649d90",
+      "versionInfo": "0.5.2",
+      "supplier": "Organization: Executable Books",
+      "downloadLocation": "git+repos/rich",
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/executablebooks/sphinx-copybutton",
+      "sourceInfo": "package found in: docs/requirements.txt",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "NOASSERTION",
+      "description": "Add a copy button to each of your code cells.",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/sphinx-copybutton@0.5.2"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:56Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: pip"
+        }
+      ]
+    },
+    {
+      "name": "sphinx-rtd-theme",
+      "SPDXID": "SPDXRef-Package-2099db9e016d8471",
+      "versionInfo": "3.0.2",
+      "supplier": "Organization: Read the Docs",
+      "downloadLocation": "git+repos/rich",
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/readthedocs/sphinx_rtd_theme",
+      "sourceInfo": "package found in: docs/requirements.txt",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "NOASSERTION",
+      "description": "Read the Docs theme for Sphinx",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/sphinx-rtd-theme@3.0.2"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:56Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: pip"
+        }
+      ]
+    },
+    {
+      "name": "stack-data",
+      "SPDXID": "SPDXRef-Package-fbb0e094d9ea52ac",
+      "versionInfo": "0.6.3",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+repos/rich",
+      "filesAnalyzed": false,
+      "homepage": "http://github.com/alexmojaki/stack_data",
+      "sourceInfo": "package found in: poetry.lock",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "NOASSERTION",
+      "description": "Extract data from python stack frames and tracebacks for informative displays",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/stack-data@0.6.3"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:56Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: stack-data@0.6.3"
+        },
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:56Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: poetry"
+        }
+      ]
+    },
+    {
+      "name": "traitlets",
+      "SPDXID": "SPDXRef-Package-36cd44c24b629b9e",
+      "versionInfo": "5.14.3",
+      "supplier": "Organization: IPython",
+      "downloadLocation": "git+repos/rich",
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/ipython/traitlets",
+      "sourceInfo": "package found in: poetry.lock",
+      "licenseConcluded": "Other",
+      "licenseDeclared": "NOASSERTION",
+      "description": "Traitlets Python configuration system",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/traitlets@5.14.3"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:56Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: traitlets@5.14.3"
+        },
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:56Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: poetry"
+        }
+      ]
+    },
+    {
+      "name": "typing-extensions",
+      "SPDXID": "SPDXRef-Package-9e95d132ba1fdf38",
+      "versionInfo": "4.13.2",
+      "supplier": "Organization: Python",
+      "downloadLocation": "git+repos/rich",
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/python/typing_extensions",
+      "sourceInfo": "package found in: poetry.lock",
+      "licenseConcluded": "PSF-2.0",
+      "licenseDeclared": "NOASSERTION",
+      "description": "Backported and Experimental Type Hints for Python 3.9+",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/typing-extensions@4.13.2"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:56Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: typing-extensions@4.13.2"
+        },
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:56Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: poetry"
+        }
+      ]
+    },
+    {
+      "name": "wcwidth",
+      "SPDXID": "SPDXRef-Package-59119b8c754cd5cd",
+      "versionInfo": "0.2.14",
+      "supplier": "Organization: Jeff Quast",
+      "downloadLocation": "git+repos/rich",
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/jquast/wcwidth",
+      "sourceInfo": "package found in: poetry.lock",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "NOASSERTION",
+      "description": "Measures the displayed width of unicode strings in a terminal",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/wcwidth@0.2.14"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:56Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: wcwidth@0.2.14"
+        },
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:56Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: poetry"
+        }
+      ]
+    },
+    {
+      "name": "widgetsnbextension",
+      "SPDXID": "SPDXRef-Package-3419fdf885c60f09",
+      "versionInfo": "4.0.14",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+repos/rich",
+      "filesAnalyzed": false,
+      "homepage": "http://jupyter.org",
+      "sourceInfo": "package found in: poetry.lock",
+      "licenseConcluded": "BSD-1-Clause",
+      "licenseDeclared": "NOASSERTION",
+      "description": "Jupyter interactive widgets for Jupyter Notebook",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/widgetsnbextension@4.0.14"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:56Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: widgetsnbextension@4.0.14"
+        },
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:56Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: poetry"
+        }
+      ]
+    },
+    {
+      "name": "repos/rich",
+      "SPDXID": "SPDXRef-Repository-c41d8510696f1e46",
+      "downloadLocation": "git+repos/rich",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "primaryPackagePurpose": "SOURCE",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:56Z",
+          "annotationType": "OTHER",
+          "comment": "SchemaVersion: 2"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "spdxElementId": "SPDXRef-Application-2a715429fbdbac2b",
+      "relatedSpdxElement": "SPDXRef-Package-70f62d68e37d387f",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-2a715429fbdbac2b",
+      "relatedSpdxElement": "SPDXRef-Package-82bd8af42265f68",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-2a715429fbdbac2b",
+      "relatedSpdxElement": "SPDXRef-Package-d0e062d5ba074f5d",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-c348539fc8e977ca",
+      "relatedSpdxElement": "SPDXRef-Package-110c5562a8649d90",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-c348539fc8e977ca",
+      "relatedSpdxElement": "SPDXRef-Package-2099db9e016d8471",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-c348539fc8e977ca",
+      "relatedSpdxElement": "SPDXRef-Package-b6794f4209f26f02",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-c348539fc8e977ca",
+      "relatedSpdxElement": "SPDXRef-Package-db2deeca43f3e54a",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-DOCUMENT",
+      "relatedSpdxElement": "SPDXRef-Repository-c41d8510696f1e46",
+      "relationshipType": "DESCRIBES"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-293c9d3aa76284eb",
+      "relatedSpdxElement": "SPDXRef-Package-36cd44c24b629b9e",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-293c9d3aa76284eb",
+      "relatedSpdxElement": "SPDXRef-Package-4190c63802f19a38",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-293c9d3aa76284eb",
+      "relatedSpdxElement": "SPDXRef-Package-62c3a46b82ffb9c8",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-293c9d3aa76284eb",
+      "relatedSpdxElement": "SPDXRef-Package-6453b33fd09b9c32",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-293c9d3aa76284eb",
+      "relatedSpdxElement": "SPDXRef-Package-6663e55208848c01",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-293c9d3aa76284eb",
+      "relatedSpdxElement": "SPDXRef-Package-6abb9e2a9b6cf40e",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-293c9d3aa76284eb",
+      "relatedSpdxElement": "SPDXRef-Package-82bd8af42265f68",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-293c9d3aa76284eb",
+      "relatedSpdxElement": "SPDXRef-Package-8a0ac14c342d217d",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-293c9d3aa76284eb",
+      "relatedSpdxElement": "SPDXRef-Package-9e95d132ba1fdf38",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-293c9d3aa76284eb",
+      "relatedSpdxElement": "SPDXRef-Package-ac5c8620d80a4e18",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-293c9d3aa76284eb",
+      "relatedSpdxElement": "SPDXRef-Package-c95bdf9dcd3708cf",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-293c9d3aa76284eb",
+      "relatedSpdxElement": "SPDXRef-Package-cc47301056a4fcd3",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-293c9d3aa76284eb",
+      "relatedSpdxElement": "SPDXRef-Package-fbb0e094d9ea52ac",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-62c3a46b82ffb9c8",
+      "relatedSpdxElement": "SPDXRef-Package-6a8cb86d2accf038",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-70f62d68e37d387f",
+      "relatedSpdxElement": "SPDXRef-Package-85ece6a5890f11f1",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-8a0ac14c342d217d",
+      "relatedSpdxElement": "SPDXRef-Package-ca6dc990910f62df",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-ac5c8620d80a4e18",
+      "relatedSpdxElement": "SPDXRef-Package-59119b8c754cd5cd",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-cc47301056a4fcd3",
+      "relatedSpdxElement": "SPDXRef-Package-36cd44c24b629b9e",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-d0e062d5ba074f5d",
+      "relatedSpdxElement": "SPDXRef-Package-11b59af85d928282",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-d0e062d5ba074f5d",
+      "relatedSpdxElement": "SPDXRef-Package-293c9d3aa76284eb",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-d0e062d5ba074f5d",
+      "relatedSpdxElement": "SPDXRef-Package-3419fdf885c60f09",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-d0e062d5ba074f5d",
+      "relatedSpdxElement": "SPDXRef-Package-36cd44c24b629b9e",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-d0e062d5ba074f5d",
+      "relatedSpdxElement": "SPDXRef-Package-6011390eaccd62e4",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-fbb0e094d9ea52ac",
+      "relatedSpdxElement": "SPDXRef-Package-690ee124812151a7",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-fbb0e094d9ea52ac",
+      "relatedSpdxElement": "SPDXRef-Package-a9a6022e5cf705d6",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-fbb0e094d9ea52ac",
+      "relatedSpdxElement": "SPDXRef-Package-b1f686ddbb7ce64a",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Repository-c41d8510696f1e46",
+      "relatedSpdxElement": "SPDXRef-Application-2a715429fbdbac2b",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Repository-c41d8510696f1e46",
+      "relatedSpdxElement": "SPDXRef-Application-c348539fc8e977ca",
+      "relationshipType": "CONTAINS"
+    }
+  ]
+}

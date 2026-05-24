@@ -1,0 +1,289 @@
+{
+    "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+    "bomFormat": "CycloneDX",
+    "specVersion": "1.6",
+    "serialNumber": "urn:uuid:d98123e2-e61b-4628-992b-30951a15401b",
+    "version": 1,
+    "metadata": {
+        "timestamp": "2026-05-21T12:40:09+00:00",
+        "tools": {
+            "components": [
+                {
+                    "type": "application",
+                    "manufacturer": {
+                        "name": "Aqua Security Software Ltd."
+                    },
+                    "group": "aquasecurity",
+                    "name": "trivy",
+                    "version": "0.70.0"
+                }
+            ]
+        },
+        "component": {
+            "bom-ref": "04868669-667d-4138-9ad9-0534cfd8ab83",
+            "type": "application",
+            "name": "repos/django",
+            "properties": [
+                {
+                    "name": "aquasecurity:trivy:SchemaVersion",
+                    "value": "2"
+                }
+            ]
+        }
+    },
+    "components": [
+        {
+            "bom-ref": "49b19824-6e4b-4f11-bccd-39a1e27ca25a",
+            "type": "library",
+            "name": "modelapp",
+            "version": "1.0",
+            "hashes": [
+                {
+                    "alg": "SHA-1",
+                    "content": "e96a0d7eb0947baf7a5406e22224a8b857ce7f31"
+                }
+            ],
+            "licenses": [
+                {
+                    "license": {
+                        "name": "UNKNOWN"
+                    }
+                }
+            ],
+            "purl": "pkg:pypi/modelapp@1.0",
+            "properties": [
+                {
+                    "name": "aquasecurity:trivy:FilePath",
+                    "value": "tests/app_loading/eggs/modelapp.egg"
+                },
+                {
+                    "name": "aquasecurity:trivy:PkgType",
+                    "value": "python-pkg"
+                }
+            ]
+        },
+        {
+            "bom-ref": "d9603a1f-1c12-4e85-8d80-47791364b3e3",
+            "type": "library",
+            "name": "modelapp",
+            "version": "1.0",
+            "hashes": [
+                {
+                    "alg": "SHA-1",
+                    "content": "e96a0d7eb0947baf7a5406e22224a8b857ce7f31"
+                }
+            ],
+            "licenses": [
+                {
+                    "license": {
+                        "name": "UNKNOWN"
+                    }
+                }
+            ],
+            "purl": "pkg:pypi/modelapp@1.0",
+            "properties": [
+                {
+                    "name": "aquasecurity:trivy:FilePath",
+                    "value": "tests/utils_tests/eggs/test_egg.egg"
+                },
+                {
+                    "name": "aquasecurity:trivy:PkgType",
+                    "value": "python-pkg"
+                }
+            ]
+        },
+        {
+            "bom-ref": "pkg:pypi/brokenapp@1.0",
+            "type": "library",
+            "name": "brokenapp",
+            "version": "1.0",
+            "hashes": [
+                {
+                    "alg": "SHA-1",
+                    "content": "a4ad3c3833015348fb1ece74001c010fa5a472e6"
+                }
+            ],
+            "licenses": [
+                {
+                    "license": {
+                        "name": "UNKNOWN"
+                    }
+                }
+            ],
+            "purl": "pkg:pypi/brokenapp@1.0",
+            "properties": [
+                {
+                    "name": "aquasecurity:trivy:FilePath",
+                    "value": "tests/app_loading/eggs/brokenapp.egg"
+                },
+                {
+                    "name": "aquasecurity:trivy:PkgType",
+                    "value": "python-pkg"
+                }
+            ]
+        },
+        {
+            "bom-ref": "pkg:pypi/commandegg@1.0",
+            "type": "library",
+            "name": "commandegg",
+            "version": "1.0",
+            "hashes": [
+                {
+                    "alg": "SHA-1",
+                    "content": "7a01c68ce27b42e0e9763397c39949a02fe67eb7"
+                }
+            ],
+            "licenses": [
+                {
+                    "license": {
+                        "name": "UNKNOWN"
+                    }
+                }
+            ],
+            "purl": "pkg:pypi/commandegg@1.0",
+            "properties": [
+                {
+                    "name": "aquasecurity:trivy:FilePath",
+                    "value": "tests/user_commands/eggs/basic.egg"
+                },
+                {
+                    "name": "aquasecurity:trivy:PkgType",
+                    "value": "python-pkg"
+                }
+            ]
+        },
+        {
+            "bom-ref": "pkg:pypi/nomodelapp@1.0",
+            "type": "library",
+            "name": "nomodelapp",
+            "version": "1.0",
+            "hashes": [
+                {
+                    "alg": "SHA-1",
+                    "content": "475a1e2c89ab25dc3b0e1f60a95dd06a2f13c923"
+                }
+            ],
+            "licenses": [
+                {
+                    "license": {
+                        "name": "UNKNOWN"
+                    }
+                }
+            ],
+            "purl": "pkg:pypi/nomodelapp@1.0",
+            "properties": [
+                {
+                    "name": "aquasecurity:trivy:FilePath",
+                    "value": "tests/app_loading/eggs/nomodelapp.egg"
+                },
+                {
+                    "name": "aquasecurity:trivy:PkgType",
+                    "value": "python-pkg"
+                }
+            ]
+        },
+        {
+            "bom-ref": "pkg:pypi/omelet@1.0",
+            "type": "library",
+            "name": "omelet",
+            "version": "1.0",
+            "hashes": [
+                {
+                    "alg": "SHA-1",
+                    "content": "82f4dccce6e460a1d8d85fedfa6069aebef95d47"
+                }
+            ],
+            "licenses": [
+                {
+                    "license": {
+                        "name": "UNKNOWN"
+                    }
+                }
+            ],
+            "purl": "pkg:pypi/omelet@1.0",
+            "properties": [
+                {
+                    "name": "aquasecurity:trivy:FilePath",
+                    "value": "tests/app_loading/eggs/omelet.egg"
+                },
+                {
+                    "name": "aquasecurity:trivy:PkgType",
+                    "value": "python-pkg"
+                }
+            ]
+        },
+        {
+            "bom-ref": "pkg:pypi/tagsegg@1.0",
+            "type": "library",
+            "name": "tagsegg",
+            "version": "1.0",
+            "hashes": [
+                {
+                    "alg": "SHA-1",
+                    "content": "910dd7ff9f3543f735a487017c6e6cfce91b5547"
+                }
+            ],
+            "licenses": [
+                {
+                    "license": {
+                        "name": "UNKNOWN"
+                    }
+                }
+            ],
+            "purl": "pkg:pypi/tagsegg@1.0",
+            "properties": [
+                {
+                    "name": "aquasecurity:trivy:FilePath",
+                    "value": "tests/template_tests/eggs/tagsegg.egg"
+                },
+                {
+                    "name": "aquasecurity:trivy:PkgType",
+                    "value": "python-pkg"
+                }
+            ]
+        }
+    ],
+    "dependencies": [
+        {
+            "ref": "04868669-667d-4138-9ad9-0534cfd8ab83",
+            "dependsOn": [
+                "49b19824-6e4b-4f11-bccd-39a1e27ca25a",
+                "d9603a1f-1c12-4e85-8d80-47791364b3e3",
+                "pkg:pypi/brokenapp@1.0",
+                "pkg:pypi/commandegg@1.0",
+                "pkg:pypi/nomodelapp@1.0",
+                "pkg:pypi/omelet@1.0",
+                "pkg:pypi/tagsegg@1.0"
+            ]
+        },
+        {
+            "ref": "49b19824-6e4b-4f11-bccd-39a1e27ca25a",
+            "dependsOn": []
+        },
+        {
+            "ref": "d9603a1f-1c12-4e85-8d80-47791364b3e3",
+            "dependsOn": []
+        },
+        {
+            "ref": "pkg:pypi/brokenapp@1.0",
+            "dependsOn": []
+        },
+        {
+            "ref": "pkg:pypi/commandegg@1.0",
+            "dependsOn": []
+        },
+        {
+            "ref": "pkg:pypi/nomodelapp@1.0",
+            "dependsOn": []
+        },
+        {
+            "ref": "pkg:pypi/omelet@1.0",
+            "dependsOn": []
+        },
+        {
+            "ref": "pkg:pypi/tagsegg@1.0",
+            "dependsOn": []
+        }
+    ],
+    "vulnerabilities": []
+}

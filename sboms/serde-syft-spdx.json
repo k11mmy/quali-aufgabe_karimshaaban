@@ -1,0 +1,587 @@
+{
+    "spdxVersion": "SPDX-2.3",
+    "dataLicense": "CC0-1.0",
+    "SPDXID": "SPDXRef-DOCUMENT",
+    "name": "repos\\serde",
+    "documentNamespace": "https://anchore.com/syft/dir/repos%5Cserde-b1a7df42-8f01-45f9-9098-5b552f2cc241",
+    "creationInfo": {
+        "licenseListVersion": "3.28",
+        "creators": [
+            "Organization: Anchore, Inc",
+            "Tool: syft-1.44.0"
+        ],
+        "created": "2026-05-21T12:41:58Z"
+    },
+    "packages": [
+        {
+            "name": "actions/checkout",
+            "SPDXID": "SPDXRef-Package-github-action-actions-checkout-d26bbe245f1b4daa",
+            "versionInfo": "v6",
+            "supplier": "Organization: GitHub",
+            "originator": "Organization: GitHub",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "sourceInfo": "acquired package info from GitHub Actions workflow file or composite action file: \\.github\\workflows\\ci.yml",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "copyrightText": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceType": "cpe23Type",
+                    "referenceLocator": "cpe:2.3:a:actions\\/checkout:actions\\/checkout:v6:*:*:*:*:*:*:*"
+                },
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:github/actions/checkout@v6"
+                }
+            ]
+        },
+        {
+            "name": "actions/upload-artifact",
+            "SPDXID": "SPDXRef-Package-github-action-actions-upload-artifact-6d6282e812c8f1da",
+            "versionInfo": "v6",
+            "supplier": "Organization: GitHub",
+            "originator": "Organization: GitHub",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "sourceInfo": "acquired package info from GitHub Actions workflow file or composite action file: \\.github\\workflows\\ci.yml",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "copyrightText": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceType": "cpe23Type",
+                    "referenceLocator": "cpe:2.3:a:actions\\/upload-artifact:actions\\/upload-artifact:v6:*:*:*:*:*:*:*"
+                },
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceType": "cpe23Type",
+                    "referenceLocator": "cpe:2.3:a:actions\\/upload-artifact:actions\\/upload_artifact:v6:*:*:*:*:*:*:*"
+                },
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceType": "cpe23Type",
+                    "referenceLocator": "cpe:2.3:a:actions\\/upload_artifact:actions\\/upload-artifact:v6:*:*:*:*:*:*:*"
+                },
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceType": "cpe23Type",
+                    "referenceLocator": "cpe:2.3:a:actions\\/upload_artifact:actions\\/upload_artifact:v6:*:*:*:*:*:*:*"
+                },
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceType": "cpe23Type",
+                    "referenceLocator": "cpe:2.3:a:actions\\/upload:actions\\/upload-artifact:v6:*:*:*:*:*:*:*"
+                },
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceType": "cpe23Type",
+                    "referenceLocator": "cpe:2.3:a:actions\\/upload:actions\\/upload_artifact:v6:*:*:*:*:*:*:*"
+                },
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:github/actions/upload-artifact@v6"
+                }
+            ]
+        },
+        {
+            "name": "dtolnay/install",
+            "SPDXID": "SPDXRef-Package-github-action-dtolnay-install-d47b9a9b4f5c72b7",
+            "versionInfo": "cargo-docs-rs",
+            "supplier": "Organization: dtolnay",
+            "originator": "Organization: dtolnay",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "sourceInfo": "acquired package info from GitHub Actions workflow file or composite action file: \\.github\\workflows\\ci.yml",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "copyrightText": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceType": "cpe23Type",
+                    "referenceLocator": "cpe:2.3:a:dtolnay\\/install:dtolnay\\/install:cargo-docs-rs:*:*:*:*:*:*:*"
+                },
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:github/dtolnay/install@cargo-docs-rs"
+                }
+            ]
+        },
+        {
+            "name": "dtolnay/install",
+            "SPDXID": "SPDXRef-Package-github-action-dtolnay-install-13b02fac1a72471d",
+            "versionInfo": "cargo-outdated",
+            "supplier": "Organization: dtolnay",
+            "originator": "Organization: dtolnay",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "sourceInfo": "acquired package info from GitHub Actions workflow file or composite action file: \\.github\\workflows\\ci.yml",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "copyrightText": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceType": "cpe23Type",
+                    "referenceLocator": "cpe:2.3:a:dtolnay\\/install:dtolnay\\/install:cargo-outdated:*:*:*:*:*:*:*"
+                },
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:github/dtolnay/install@cargo-outdated"
+                }
+            ]
+        },
+        {
+            "name": "dtolnay/rust-toolchain",
+            "SPDXID": "SPDXRef-Package-github-action-dtolnay-rust-toolchain-d79dca1084dfa08c",
+            "versionInfo": "1.71.0",
+            "supplier": "Organization: dtolnay",
+            "originator": "Organization: dtolnay",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "sourceInfo": "acquired package info from GitHub Actions workflow file or composite action file: \\.github\\workflows\\ci.yml",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "copyrightText": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceType": "cpe23Type",
+                    "referenceLocator": "cpe:2.3:a:dtolnay\\/rust-toolchain:dtolnay\\/rust-toolchain:1.71.0:*:*:*:*:*:*:*"
+                },
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceType": "cpe23Type",
+                    "referenceLocator": "cpe:2.3:a:dtolnay\\/rust-toolchain:dtolnay\\/rust_toolchain:1.71.0:*:*:*:*:*:*:*"
+                },
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceType": "cpe23Type",
+                    "referenceLocator": "cpe:2.3:a:dtolnay\\/rust_toolchain:dtolnay\\/rust-toolchain:1.71.0:*:*:*:*:*:*:*"
+                },
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceType": "cpe23Type",
+                    "referenceLocator": "cpe:2.3:a:dtolnay\\/rust_toolchain:dtolnay\\/rust_toolchain:1.71.0:*:*:*:*:*:*:*"
+                },
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceType": "cpe23Type",
+                    "referenceLocator": "cpe:2.3:a:dtolnay\\/rust:dtolnay\\/rust-toolchain:1.71.0:*:*:*:*:*:*:*"
+                },
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceType": "cpe23Type",
+                    "referenceLocator": "cpe:2.3:a:dtolnay\\/rust:dtolnay\\/rust_toolchain:1.71.0:*:*:*:*:*:*:*"
+                },
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:github/dtolnay/rust-toolchain@1.71.0"
+                }
+            ]
+        },
+        {
+            "name": "dtolnay/rust-toolchain",
+            "SPDXID": "SPDXRef-Package-github-action-dtolnay-rust-toolchain-b7c477c1e19e1b87",
+            "versionInfo": "clippy",
+            "supplier": "Organization: dtolnay",
+            "originator": "Organization: dtolnay",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "sourceInfo": "acquired package info from GitHub Actions workflow file or composite action file: \\.github\\workflows\\ci.yml",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "copyrightText": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceType": "cpe23Type",
+                    "referenceLocator": "cpe:2.3:a:dtolnay\\/rust-toolchain:dtolnay\\/rust-toolchain:clippy:*:*:*:*:*:*:*"
+                },
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceType": "cpe23Type",
+                    "referenceLocator": "cpe:2.3:a:dtolnay\\/rust-toolchain:dtolnay\\/rust_toolchain:clippy:*:*:*:*:*:*:*"
+                },
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceType": "cpe23Type",
+                    "referenceLocator": "cpe:2.3:a:dtolnay\\/rust_toolchain:dtolnay\\/rust-toolchain:clippy:*:*:*:*:*:*:*"
+                },
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceType": "cpe23Type",
+                    "referenceLocator": "cpe:2.3:a:dtolnay\\/rust_toolchain:dtolnay\\/rust_toolchain:clippy:*:*:*:*:*:*:*"
+                },
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceType": "cpe23Type",
+                    "referenceLocator": "cpe:2.3:a:dtolnay\\/rust:dtolnay\\/rust-toolchain:clippy:*:*:*:*:*:*:*"
+                },
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceType": "cpe23Type",
+                    "referenceLocator": "cpe:2.3:a:dtolnay\\/rust:dtolnay\\/rust_toolchain:clippy:*:*:*:*:*:*:*"
+                },
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:github/dtolnay/rust-toolchain@clippy"
+                }
+            ]
+        },
+        {
+            "name": "dtolnay/rust-toolchain",
+            "SPDXID": "SPDXRef-Package-github-action-dtolnay-rust-toolchain-777c3b547d198204",
+            "versionInfo": "master",
+            "supplier": "Organization: dtolnay",
+            "originator": "Organization: dtolnay",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "sourceInfo": "acquired package info from GitHub Actions workflow file or composite action file: \\.github\\workflows\\ci.yml",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "copyrightText": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceType": "cpe23Type",
+                    "referenceLocator": "cpe:2.3:a:dtolnay\\/rust-toolchain:dtolnay\\/rust-toolchain:master:*:*:*:*:*:*:*"
+                },
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceType": "cpe23Type",
+                    "referenceLocator": "cpe:2.3:a:dtolnay\\/rust-toolchain:dtolnay\\/rust_toolchain:master:*:*:*:*:*:*:*"
+                },
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceType": "cpe23Type",
+                    "referenceLocator": "cpe:2.3:a:dtolnay\\/rust_toolchain:dtolnay\\/rust-toolchain:master:*:*:*:*:*:*:*"
+                },
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceType": "cpe23Type",
+                    "referenceLocator": "cpe:2.3:a:dtolnay\\/rust_toolchain:dtolnay\\/rust_toolchain:master:*:*:*:*:*:*:*"
+                },
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceType": "cpe23Type",
+                    "referenceLocator": "cpe:2.3:a:dtolnay\\/rust:dtolnay\\/rust-toolchain:master:*:*:*:*:*:*:*"
+                },
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceType": "cpe23Type",
+                    "referenceLocator": "cpe:2.3:a:dtolnay\\/rust:dtolnay\\/rust_toolchain:master:*:*:*:*:*:*:*"
+                },
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:github/dtolnay/rust-toolchain@master"
+                }
+            ]
+        },
+        {
+            "name": "dtolnay/rust-toolchain",
+            "SPDXID": "SPDXRef-Package-github-action-dtolnay-rust-toolchain-c87304f43153091a",
+            "versionInfo": "miri",
+            "supplier": "Organization: dtolnay",
+            "originator": "Organization: dtolnay",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "sourceInfo": "acquired package info from GitHub Actions workflow file or composite action file: \\.github\\workflows\\ci.yml",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "copyrightText": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceType": "cpe23Type",
+                    "referenceLocator": "cpe:2.3:a:dtolnay\\/rust-toolchain:dtolnay\\/rust-toolchain:miri:*:*:*:*:*:*:*"
+                },
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceType": "cpe23Type",
+                    "referenceLocator": "cpe:2.3:a:dtolnay\\/rust-toolchain:dtolnay\\/rust_toolchain:miri:*:*:*:*:*:*:*"
+                },
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceType": "cpe23Type",
+                    "referenceLocator": "cpe:2.3:a:dtolnay\\/rust_toolchain:dtolnay\\/rust-toolchain:miri:*:*:*:*:*:*:*"
+                },
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceType": "cpe23Type",
+                    "referenceLocator": "cpe:2.3:a:dtolnay\\/rust_toolchain:dtolnay\\/rust_toolchain:miri:*:*:*:*:*:*:*"
+                },
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceType": "cpe23Type",
+                    "referenceLocator": "cpe:2.3:a:dtolnay\\/rust:dtolnay\\/rust-toolchain:miri:*:*:*:*:*:*:*"
+                },
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceType": "cpe23Type",
+                    "referenceLocator": "cpe:2.3:a:dtolnay\\/rust:dtolnay\\/rust_toolchain:miri:*:*:*:*:*:*:*"
+                },
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:github/dtolnay/rust-toolchain@miri"
+                }
+            ]
+        },
+        {
+            "name": "dtolnay/rust-toolchain",
+            "SPDXID": "SPDXRef-Package-github-action-dtolnay-rust-toolchain-b31e517318f6f581",
+            "versionInfo": "nightly",
+            "supplier": "Organization: dtolnay",
+            "originator": "Organization: dtolnay",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "sourceInfo": "acquired package info from GitHub Actions workflow file or composite action file: \\.github\\workflows\\ci.yml",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "copyrightText": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceType": "cpe23Type",
+                    "referenceLocator": "cpe:2.3:a:dtolnay\\/rust-toolchain:dtolnay\\/rust-toolchain:nightly:*:*:*:*:*:*:*"
+                },
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceType": "cpe23Type",
+                    "referenceLocator": "cpe:2.3:a:dtolnay\\/rust-toolchain:dtolnay\\/rust_toolchain:nightly:*:*:*:*:*:*:*"
+                },
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceType": "cpe23Type",
+                    "referenceLocator": "cpe:2.3:a:dtolnay\\/rust_toolchain:dtolnay\\/rust-toolchain:nightly:*:*:*:*:*:*:*"
+                },
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceType": "cpe23Type",
+                    "referenceLocator": "cpe:2.3:a:dtolnay\\/rust_toolchain:dtolnay\\/rust_toolchain:nightly:*:*:*:*:*:*:*"
+                },
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceType": "cpe23Type",
+                    "referenceLocator": "cpe:2.3:a:dtolnay\\/rust:dtolnay\\/rust-toolchain:nightly:*:*:*:*:*:*:*"
+                },
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceType": "cpe23Type",
+                    "referenceLocator": "cpe:2.3:a:dtolnay\\/rust:dtolnay\\/rust_toolchain:nightly:*:*:*:*:*:*:*"
+                },
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:github/dtolnay/rust-toolchain@nightly"
+                }
+            ]
+        },
+        {
+            "name": "dtolnay/rust-toolchain",
+            "SPDXID": "SPDXRef-Package-github-action-dtolnay-rust-toolchain-6c555ee35f01f732",
+            "versionInfo": "stable",
+            "supplier": "Organization: dtolnay",
+            "originator": "Organization: dtolnay",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "sourceInfo": "acquired package info from GitHub Actions workflow file or composite action file: \\.github\\workflows\\ci.yml",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "copyrightText": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceType": "cpe23Type",
+                    "referenceLocator": "cpe:2.3:a:dtolnay\\/rust-toolchain:dtolnay\\/rust-toolchain:stable:*:*:*:*:*:*:*"
+                },
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceType": "cpe23Type",
+                    "referenceLocator": "cpe:2.3:a:dtolnay\\/rust-toolchain:dtolnay\\/rust_toolchain:stable:*:*:*:*:*:*:*"
+                },
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceType": "cpe23Type",
+                    "referenceLocator": "cpe:2.3:a:dtolnay\\/rust_toolchain:dtolnay\\/rust-toolchain:stable:*:*:*:*:*:*:*"
+                },
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceType": "cpe23Type",
+                    "referenceLocator": "cpe:2.3:a:dtolnay\\/rust_toolchain:dtolnay\\/rust_toolchain:stable:*:*:*:*:*:*:*"
+                },
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceType": "cpe23Type",
+                    "referenceLocator": "cpe:2.3:a:dtolnay\\/rust:dtolnay\\/rust-toolchain:stable:*:*:*:*:*:*:*"
+                },
+                {
+                    "referenceCategory": "SECURITY",
+                    "referenceType": "cpe23Type",
+                    "referenceLocator": "cpe:2.3:a:dtolnay\\/rust:dtolnay\\/rust_toolchain:stable:*:*:*:*:*:*:*"
+                },
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:github/dtolnay/rust-toolchain@stable"
+                }
+            ]
+        },
+        {
+            "name": "repos\\serde",
+            "SPDXID": "SPDXRef-DocumentRoot-Directory-repos-serde",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "copyrightText": "NOASSERTION",
+            "primaryPackagePurpose": "FILE"
+        }
+    ],
+    "files": [
+        {
+            "fileName": "\\.github\\workflows\\ci.yml",
+            "SPDXID": "SPDXRef-File--.github-workflows-ci.yml-7f46309ca868cff9",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "0000000000000000000000000000000000000000"
+                }
+            ],
+            "licenseConcluded": "NOASSERTION",
+            "licenseInfoInFiles": [
+                "NOASSERTION"
+            ],
+            "copyrightText": "NOASSERTION"
+        }
+    ],
+    "relationships": [
+        {
+            "spdxElementId": "SPDXRef-Package-github-action-dtolnay-install-13b02fac1a72471d",
+            "relatedSpdxElement": "SPDXRef-File--.github-workflows-ci.yml-7f46309ca868cff9",
+            "relationshipType": "OTHER",
+            "comment": "evident-by: indicates the package's existence is evident by the given file"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-github-action-dtolnay-rust-toolchain-6c555ee35f01f732",
+            "relatedSpdxElement": "SPDXRef-File--.github-workflows-ci.yml-7f46309ca868cff9",
+            "relationshipType": "OTHER",
+            "comment": "evident-by: indicates the package's existence is evident by the given file"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-github-action-actions-upload-artifact-6d6282e812c8f1da",
+            "relatedSpdxElement": "SPDXRef-File--.github-workflows-ci.yml-7f46309ca868cff9",
+            "relationshipType": "OTHER",
+            "comment": "evident-by: indicates the package's existence is evident by the given file"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-github-action-dtolnay-rust-toolchain-777c3b547d198204",
+            "relatedSpdxElement": "SPDXRef-File--.github-workflows-ci.yml-7f46309ca868cff9",
+            "relationshipType": "OTHER",
+            "comment": "evident-by: indicates the package's existence is evident by the given file"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-github-action-dtolnay-rust-toolchain-b31e517318f6f581",
+            "relatedSpdxElement": "SPDXRef-File--.github-workflows-ci.yml-7f46309ca868cff9",
+            "relationshipType": "OTHER",
+            "comment": "evident-by: indicates the package's existence is evident by the given file"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-github-action-dtolnay-rust-toolchain-b7c477c1e19e1b87",
+            "relatedSpdxElement": "SPDXRef-File--.github-workflows-ci.yml-7f46309ca868cff9",
+            "relationshipType": "OTHER",
+            "comment": "evident-by: indicates the package's existence is evident by the given file"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-github-action-dtolnay-rust-toolchain-c87304f43153091a",
+            "relatedSpdxElement": "SPDXRef-File--.github-workflows-ci.yml-7f46309ca868cff9",
+            "relationshipType": "OTHER",
+            "comment": "evident-by: indicates the package's existence is evident by the given file"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-github-action-actions-checkout-d26bbe245f1b4daa",
+            "relatedSpdxElement": "SPDXRef-File--.github-workflows-ci.yml-7f46309ca868cff9",
+            "relationshipType": "OTHER",
+            "comment": "evident-by: indicates the package's existence is evident by the given file"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-github-action-dtolnay-install-d47b9a9b4f5c72b7",
+            "relatedSpdxElement": "SPDXRef-File--.github-workflows-ci.yml-7f46309ca868cff9",
+            "relationshipType": "OTHER",
+            "comment": "evident-by: indicates the package's existence is evident by the given file"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-github-action-dtolnay-rust-toolchain-d79dca1084dfa08c",
+            "relatedSpdxElement": "SPDXRef-File--.github-workflows-ci.yml-7f46309ca868cff9",
+            "relationshipType": "OTHER",
+            "comment": "evident-by: indicates the package's existence is evident by the given file"
+        },
+        {
+            "spdxElementId": "SPDXRef-DocumentRoot-Directory-repos-serde",
+            "relatedSpdxElement": "SPDXRef-Package-github-action-actions-checkout-d26bbe245f1b4daa",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-DocumentRoot-Directory-repos-serde",
+            "relatedSpdxElement": "SPDXRef-Package-github-action-actions-upload-artifact-6d6282e812c8f1da",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-DocumentRoot-Directory-repos-serde",
+            "relatedSpdxElement": "SPDXRef-Package-github-action-dtolnay-install-d47b9a9b4f5c72b7",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-DocumentRoot-Directory-repos-serde",
+            "relatedSpdxElement": "SPDXRef-Package-github-action-dtolnay-install-13b02fac1a72471d",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-DocumentRoot-Directory-repos-serde",
+            "relatedSpdxElement": "SPDXRef-Package-github-action-dtolnay-rust-toolchain-d79dca1084dfa08c",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-DocumentRoot-Directory-repos-serde",
+            "relatedSpdxElement": "SPDXRef-Package-github-action-dtolnay-rust-toolchain-b7c477c1e19e1b87",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-DocumentRoot-Directory-repos-serde",
+            "relatedSpdxElement": "SPDXRef-Package-github-action-dtolnay-rust-toolchain-777c3b547d198204",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-DocumentRoot-Directory-repos-serde",
+            "relatedSpdxElement": "SPDXRef-Package-github-action-dtolnay-rust-toolchain-c87304f43153091a",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-DocumentRoot-Directory-repos-serde",
+            "relatedSpdxElement": "SPDXRef-Package-github-action-dtolnay-rust-toolchain-b31e517318f6f581",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-DocumentRoot-Directory-repos-serde",
+            "relatedSpdxElement": "SPDXRef-Package-github-action-dtolnay-rust-toolchain-6c555ee35f01f732",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-DOCUMENT",
+            "relatedSpdxElement": "SPDXRef-DocumentRoot-Directory-repos-serde",
+            "relationshipType": "DESCRIBES"
+        }
+    ]
+}

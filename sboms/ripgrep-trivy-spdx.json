@@ -1,0 +1,3280 @@
+{
+    "spdxVersion": "SPDX-2.3",
+    "dataLicense": "CC0-1.0",
+    "SPDXID": "SPDXRef-DOCUMENT",
+    "name": "repos/ripgrep",
+    "documentNamespace": "http://trivy.dev/repository/repos/ripgrep-1425e4b9-c260-4a73-8294-a38e1de2d435",
+    "creationInfo": {
+        "creators": [
+            "Organization: aquasecurity",
+            "Tool: trivy-0.70.0"
+        ],
+        "created": "2026-05-21T12:41:09Z"
+    },
+    "packages": [
+        {
+            "name": "Cargo.lock",
+            "SPDXID": "SPDXRef-Application-e3e02950a537b746",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "primaryPackagePurpose": "APPLICATION",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "Class: lang-pkgs"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "Type: cargo"
+                }
+            ]
+        },
+        {
+            "name": "fuzz/Cargo.lock",
+            "SPDXID": "SPDXRef-Application-a6fff4c21b93a9d4",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "primaryPackagePurpose": "APPLICATION",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "Class: lang-pkgs"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "Type: cargo"
+                }
+            ]
+        },
+        {
+            "name": "aho-corasick",
+            "SPDXID": "SPDXRef-Package-39f20cf42ee8013b",
+            "versionInfo": "1.1.3",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/aho-corasick@1.1.3"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: aho-corasick@1.1.3"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "anyhow",
+            "SPDXID": "SPDXRef-Package-777700d1ee0dd4da",
+            "versionInfo": "1.0.100",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/anyhow@1.0.100"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: anyhow@1.0.100"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "arbitrary",
+            "SPDXID": "SPDXRef-Package-4bdc8fe6158fe914",
+            "versionInfo": "1.4.2",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/arbitrary@1.4.2"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: arbitrary@1.4.2"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "arbitrary",
+            "SPDXID": "SPDXRef-Package-536ef808e4f92326",
+            "versionInfo": "1.3.2",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: fuzz/Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/arbitrary@1.3.2"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: arbitrary@1.3.2"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "bstr",
+            "SPDXID": "SPDXRef-Package-73c6db7530ac8299",
+            "versionInfo": "1.12.0",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/bstr@1.12.0"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: bstr@1.12.0"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "cc",
+            "SPDXID": "SPDXRef-Package-cb1384e232836143",
+            "versionInfo": "1.0.83",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: fuzz/Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/cc@1.0.83"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: cc@1.0.83"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "cc",
+            "SPDXID": "SPDXRef-Package-e2879624eb5b925d",
+            "versionInfo": "1.2.41",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/cc@1.2.41"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: cc@1.2.41"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "cfg-if",
+            "SPDXID": "SPDXRef-Package-ea13156a01f347d9",
+            "versionInfo": "1.0.4",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/cfg-if@1.0.4"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: cfg-if@1.0.4"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "crossbeam-channel",
+            "SPDXID": "SPDXRef-Package-fb6dd5bb2a275d0a",
+            "versionInfo": "0.5.15",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/crossbeam-channel@0.5.15"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: crossbeam-channel@0.5.15"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "crossbeam-deque",
+            "SPDXID": "SPDXRef-Package-98093432e78c0c8c",
+            "versionInfo": "0.8.6",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/crossbeam-deque@0.8.6"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: crossbeam-deque@0.8.6"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "crossbeam-epoch",
+            "SPDXID": "SPDXRef-Package-f6b2bd28ccf24be1",
+            "versionInfo": "0.9.18",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/crossbeam-epoch@0.9.18"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: crossbeam-epoch@0.9.18"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "crossbeam-utils",
+            "SPDXID": "SPDXRef-Package-bd27cf2a57d0c5c7",
+            "versionInfo": "0.8.21",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/crossbeam-utils@0.8.21"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: crossbeam-utils@0.8.21"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "derive_arbitrary",
+            "SPDXID": "SPDXRef-Package-eee561802a14fcbe",
+            "versionInfo": "1.3.2",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: fuzz/Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/derive_arbitrary@1.3.2"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: derive_arbitrary@1.3.2"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "derive_arbitrary",
+            "SPDXID": "SPDXRef-Package-f87fec5f8e5f46b",
+            "versionInfo": "1.4.2",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/derive_arbitrary@1.4.2"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: derive_arbitrary@1.4.2"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "encoding_rs",
+            "SPDXID": "SPDXRef-Package-62185e974bec6811",
+            "versionInfo": "0.8.35",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/encoding_rs@0.8.35"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: encoding_rs@0.8.35"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "encoding_rs_io",
+            "SPDXID": "SPDXRef-Package-a8f43d7c52534c84",
+            "versionInfo": "0.1.7",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/encoding_rs_io@0.1.7"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: encoding_rs_io@0.1.7"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "find-msvc-tools",
+            "SPDXID": "SPDXRef-Package-275e5fd59065f35f",
+            "versionInfo": "0.1.4",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/find-msvc-tools@0.1.4"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: find-msvc-tools@0.1.4"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "fuzz",
+            "SPDXID": "SPDXRef-Package-c3f0d9309f07bb9c",
+            "versionInfo": "0.0.1",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: fuzz/Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/fuzz@0.0.1"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: fuzz@0.0.1"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "getrandom",
+            "SPDXID": "SPDXRef-Package-98cdc4c59908d044",
+            "versionInfo": "0.3.4",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/getrandom@0.3.4"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: getrandom@0.3.4"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "glob",
+            "SPDXID": "SPDXRef-Package-531869324d81e49d",
+            "versionInfo": "0.3.3",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/glob@0.3.3"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: glob@0.3.3"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "globset",
+            "SPDXID": "SPDXRef-Package-e35f161c24046011",
+            "versionInfo": "0.4.18",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/globset@0.4.18"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: globset@0.4.18"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "grep",
+            "SPDXID": "SPDXRef-Package-bdfa1c85734ab0f3",
+            "versionInfo": "0.4.1",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/grep@0.4.1"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: grep@0.4.1"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "grep-cli",
+            "SPDXID": "SPDXRef-Package-49034f268899e2d9",
+            "versionInfo": "0.1.12",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/grep-cli@0.1.12"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: grep-cli@0.1.12"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "grep-matcher",
+            "SPDXID": "SPDXRef-Package-e33a3ab47d1f2eae",
+            "versionInfo": "0.1.8",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/grep-matcher@0.1.8"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: grep-matcher@0.1.8"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "grep-pcre2",
+            "SPDXID": "SPDXRef-Package-64e9699ce2bee214",
+            "versionInfo": "0.1.9",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/grep-pcre2@0.1.9"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: grep-pcre2@0.1.9"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "grep-printer",
+            "SPDXID": "SPDXRef-Package-c9c5cf370f37cbd6",
+            "versionInfo": "0.3.1",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/grep-printer@0.3.1"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: grep-printer@0.3.1"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "grep-regex",
+            "SPDXID": "SPDXRef-Package-5ec70f8ee71a296f",
+            "versionInfo": "0.1.14",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/grep-regex@0.1.14"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: grep-regex@0.1.14"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "grep-searcher",
+            "SPDXID": "SPDXRef-Package-83e529d3f3acf28c",
+            "versionInfo": "0.1.16",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/grep-searcher@0.1.16"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: grep-searcher@0.1.16"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "ignore",
+            "SPDXID": "SPDXRef-Package-9654d777e13fd713",
+            "versionInfo": "0.4.25",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/ignore@0.4.25"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: ignore@0.4.25"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "itoa",
+            "SPDXID": "SPDXRef-Package-461d40c2d373ff4e",
+            "versionInfo": "1.0.15",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/itoa@1.0.15"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: itoa@1.0.15"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "jobserver",
+            "SPDXID": "SPDXRef-Package-7a2dd862978fd2ee",
+            "versionInfo": "0.1.27",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: fuzz/Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/jobserver@0.1.27"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: jobserver@0.1.27"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "jobserver",
+            "SPDXID": "SPDXRef-Package-954b15d2b13335c0",
+            "versionInfo": "0.1.34",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/jobserver@0.1.34"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: jobserver@0.1.34"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "lexopt",
+            "SPDXID": "SPDXRef-Package-31df1aa6d47e58e5",
+            "versionInfo": "0.3.1",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/lexopt@0.3.1"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: lexopt@0.3.1"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "libc",
+            "SPDXID": "SPDXRef-Package-8a0303dd28123f0e",
+            "versionInfo": "0.2.177",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/libc@0.2.177"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: libc@0.2.177"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "libc",
+            "SPDXID": "SPDXRef-Package-cd9c5ecd8cf8d94",
+            "versionInfo": "0.2.152",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: fuzz/Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/libc@0.2.152"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: libc@0.2.152"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "libfuzzer-sys",
+            "SPDXID": "SPDXRef-Package-f82adfeea8c6b265",
+            "versionInfo": "0.4.7",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: fuzz/Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/libfuzzer-sys@0.4.7"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: libfuzzer-sys@0.4.7"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "log",
+            "SPDXID": "SPDXRef-Package-66eeda9decb27060",
+            "versionInfo": "0.4.28",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/log@0.4.28"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: log@0.4.28"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "memchr",
+            "SPDXID": "SPDXRef-Package-97e913177641d581",
+            "versionInfo": "2.7.6",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/memchr@2.7.6"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: memchr@2.7.6"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "memmap2",
+            "SPDXID": "SPDXRef-Package-a8108776a03f9e49",
+            "versionInfo": "0.9.9",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/memmap2@0.9.9"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: memmap2@0.9.9"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "once_cell",
+            "SPDXID": "SPDXRef-Package-857e1e578119e1e5",
+            "versionInfo": "1.19.0",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: fuzz/Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/once_cell@1.19.0"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: once_cell@1.19.0"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "pcre2",
+            "SPDXID": "SPDXRef-Package-47207ba4d7bfde66",
+            "versionInfo": "0.2.11",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/pcre2@0.2.11"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: pcre2@0.2.11"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "pcre2-sys",
+            "SPDXID": "SPDXRef-Package-277b70036a402fab",
+            "versionInfo": "0.2.10",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/pcre2-sys@0.2.10"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: pcre2-sys@0.2.10"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "pkg-config",
+            "SPDXID": "SPDXRef-Package-6e4a2e72498dc423",
+            "versionInfo": "0.3.32",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/pkg-config@0.3.32"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: pkg-config@0.3.32"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "proc-macro2",
+            "SPDXID": "SPDXRef-Package-2611f7557ab09165",
+            "versionInfo": "1.0.101",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/proc-macro2@1.0.101"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: proc-macro2@1.0.101"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "proc-macro2",
+            "SPDXID": "SPDXRef-Package-c89b1e76a322cd75",
+            "versionInfo": "1.0.78",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: fuzz/Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/proc-macro2@1.0.78"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: proc-macro2@1.0.78"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "quote",
+            "SPDXID": "SPDXRef-Package-13456518481377be",
+            "versionInfo": "1.0.41",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/quote@1.0.41"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: quote@1.0.41"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "quote",
+            "SPDXID": "SPDXRef-Package-47f732d3a22d77f8",
+            "versionInfo": "1.0.35",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: fuzz/Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/quote@1.0.35"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: quote@1.0.35"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "r-efi",
+            "SPDXID": "SPDXRef-Package-2d3e9f2d9a166ef8",
+            "versionInfo": "5.3.0",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/r-efi@5.3.0"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: r-efi@5.3.0"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "regex",
+            "SPDXID": "SPDXRef-Package-94b425d0865af943",
+            "versionInfo": "1.12.2",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/regex@1.12.2"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: regex@1.12.2"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "regex-automata",
+            "SPDXID": "SPDXRef-Package-7e8ee7951b067df9",
+            "versionInfo": "0.4.13",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/regex-automata@0.4.13"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: regex-automata@0.4.13"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "regex-syntax",
+            "SPDXID": "SPDXRef-Package-2041fb63ce37ebd8",
+            "versionInfo": "0.8.8",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/regex-syntax@0.8.8"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: regex-syntax@0.8.8"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "ripgrep",
+            "SPDXID": "SPDXRef-Package-6a74d175dd57ff85",
+            "versionInfo": "15.1.0",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/ripgrep@15.1.0"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: ripgrep@15.1.0"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "ryu",
+            "SPDXID": "SPDXRef-Package-801f8881e43b6d6d",
+            "versionInfo": "1.0.20",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/ryu@1.0.20"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: ryu@1.0.20"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "same-file",
+            "SPDXID": "SPDXRef-Package-f4abdacbe37d716e",
+            "versionInfo": "1.0.6",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/same-file@1.0.6"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: same-file@1.0.6"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "serde",
+            "SPDXID": "SPDXRef-Package-16ded3a0b537e4fb",
+            "versionInfo": "1.0.228",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/serde@1.0.228"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: serde@1.0.228"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "serde_core",
+            "SPDXID": "SPDXRef-Package-7c49ee16d7c6b6bd",
+            "versionInfo": "1.0.228",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/serde_core@1.0.228"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: serde_core@1.0.228"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "serde_derive",
+            "SPDXID": "SPDXRef-Package-a3281caa1bc16587",
+            "versionInfo": "1.0.228",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/serde_derive@1.0.228"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: serde_derive@1.0.228"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "serde_json",
+            "SPDXID": "SPDXRef-Package-6c9ec2aaf7162b7",
+            "versionInfo": "1.0.145",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/serde_json@1.0.145"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: serde_json@1.0.145"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "shlex",
+            "SPDXID": "SPDXRef-Package-79f445456681095f",
+            "versionInfo": "1.3.0",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/shlex@1.3.0"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: shlex@1.3.0"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "syn",
+            "SPDXID": "SPDXRef-Package-55a76defe5b472b4",
+            "versionInfo": "2.0.48",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: fuzz/Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/syn@2.0.48"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: syn@2.0.48"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "syn",
+            "SPDXID": "SPDXRef-Package-7d49db208e39d45a",
+            "versionInfo": "2.0.107",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/syn@2.0.107"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: syn@2.0.107"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "termcolor",
+            "SPDXID": "SPDXRef-Package-ae6c8be1c7a4ad3d",
+            "versionInfo": "1.4.1",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/termcolor@1.4.1"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: termcolor@1.4.1"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "textwrap",
+            "SPDXID": "SPDXRef-Package-54cdce5fd779bc64",
+            "versionInfo": "0.16.2",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/textwrap@0.16.2"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: textwrap@0.16.2"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "tikv-jemalloc-sys",
+            "SPDXID": "SPDXRef-Package-d1ab54a993335c46",
+            "versionInfo": "0.6.1+5.3.0-1-ge13ca993e8ccb9ba9847cc330696e02839f328f7",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/tikv-jemalloc-sys@0.6.1%2B5.3.0-1-ge13ca993e8ccb9ba9847cc330696e02839f328f7"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: tikv-jemalloc-sys@0.6.1+5.3.0-1-ge13ca993e8ccb9ba9847cc330696e02839f328f7"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "tikv-jemallocator",
+            "SPDXID": "SPDXRef-Package-813495284c989185",
+            "versionInfo": "0.6.1",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/tikv-jemallocator@0.6.1"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: tikv-jemallocator@0.6.1"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "unicode-ident",
+            "SPDXID": "SPDXRef-Package-43deb9b078666f31",
+            "versionInfo": "1.0.12",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: fuzz/Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/unicode-ident@1.0.12"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: unicode-ident@1.0.12"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "unicode-ident",
+            "SPDXID": "SPDXRef-Package-d1a988b6ac27ef0b",
+            "versionInfo": "1.0.20",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/unicode-ident@1.0.20"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: unicode-ident@1.0.20"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "walkdir",
+            "SPDXID": "SPDXRef-Package-36ea4136a25b3b14",
+            "versionInfo": "2.5.0",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/walkdir@2.5.0"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: walkdir@2.5.0"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "wasip2",
+            "SPDXID": "SPDXRef-Package-bf7855c04b379e22",
+            "versionInfo": "1.0.1+wasi-0.2.4",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/wasip2@1.0.1%2Bwasi-0.2.4"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: wasip2@1.0.1+wasi-0.2.4"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "winapi-util",
+            "SPDXID": "SPDXRef-Package-ad7af90ae2f1398c",
+            "versionInfo": "0.1.11",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/winapi-util@0.1.11"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: winapi-util@0.1.11"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "windows-link",
+            "SPDXID": "SPDXRef-Package-669628511175e6d",
+            "versionInfo": "0.2.1",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/windows-link@0.2.1"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: windows-link@0.2.1"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "windows-sys",
+            "SPDXID": "SPDXRef-Package-2d68288f1ccab5f4",
+            "versionInfo": "0.61.2",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/windows-sys@0.61.2"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: windows-sys@0.61.2"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "wit-bindgen",
+            "SPDXID": "SPDXRef-Package-4e649837f175d30c",
+            "versionInfo": "0.46.0",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: Cargo.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:cargo/wit-bindgen@0.46.0"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: wit-bindgen@0.46.0"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: cargo"
+                }
+            ]
+        },
+        {
+            "name": "repos/ripgrep",
+            "SPDXID": "SPDXRef-Repository-ea3587a5c103ede1",
+            "downloadLocation": "git+repos/ripgrep",
+            "filesAnalyzed": false,
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "primaryPackagePurpose": "SOURCE",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:41:09Z",
+                    "annotationType": "OTHER",
+                    "comment": "SchemaVersion: 2"
+                }
+            ]
+        }
+    ],
+    "relationships": [
+        {
+            "spdxElementId": "SPDXRef-Application-a6fff4c21b93a9d4",
+            "relatedSpdxElement": "SPDXRef-Package-c3f0d9309f07bb9c",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Application-e3e02950a537b746",
+            "relatedSpdxElement": "SPDXRef-Package-6a74d175dd57ff85",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-DOCUMENT",
+            "relatedSpdxElement": "SPDXRef-Repository-ea3587a5c103ede1",
+            "relationshipType": "DESCRIBES"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-13456518481377be",
+            "relatedSpdxElement": "SPDXRef-Package-2611f7557ab09165",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-16ded3a0b537e4fb",
+            "relatedSpdxElement": "SPDXRef-Package-7c49ee16d7c6b6bd",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-2611f7557ab09165",
+            "relatedSpdxElement": "SPDXRef-Package-d1a988b6ac27ef0b",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-277b70036a402fab",
+            "relatedSpdxElement": "SPDXRef-Package-6e4a2e72498dc423",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-277b70036a402fab",
+            "relatedSpdxElement": "SPDXRef-Package-8a0303dd28123f0e",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-277b70036a402fab",
+            "relatedSpdxElement": "SPDXRef-Package-e2879624eb5b925d",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-2d68288f1ccab5f4",
+            "relatedSpdxElement": "SPDXRef-Package-669628511175e6d",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-36ea4136a25b3b14",
+            "relatedSpdxElement": "SPDXRef-Package-ad7af90ae2f1398c",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-36ea4136a25b3b14",
+            "relatedSpdxElement": "SPDXRef-Package-f4abdacbe37d716e",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-39f20cf42ee8013b",
+            "relatedSpdxElement": "SPDXRef-Package-97e913177641d581",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-47207ba4d7bfde66",
+            "relatedSpdxElement": "SPDXRef-Package-277b70036a402fab",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-47207ba4d7bfde66",
+            "relatedSpdxElement": "SPDXRef-Package-66eeda9decb27060",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-47207ba4d7bfde66",
+            "relatedSpdxElement": "SPDXRef-Package-8a0303dd28123f0e",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-47f732d3a22d77f8",
+            "relatedSpdxElement": "SPDXRef-Package-c89b1e76a322cd75",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-49034f268899e2d9",
+            "relatedSpdxElement": "SPDXRef-Package-66eeda9decb27060",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-49034f268899e2d9",
+            "relatedSpdxElement": "SPDXRef-Package-73c6db7530ac8299",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-49034f268899e2d9",
+            "relatedSpdxElement": "SPDXRef-Package-8a0303dd28123f0e",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-49034f268899e2d9",
+            "relatedSpdxElement": "SPDXRef-Package-ad7af90ae2f1398c",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-49034f268899e2d9",
+            "relatedSpdxElement": "SPDXRef-Package-ae6c8be1c7a4ad3d",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-49034f268899e2d9",
+            "relatedSpdxElement": "SPDXRef-Package-e35f161c24046011",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-4bdc8fe6158fe914",
+            "relatedSpdxElement": "SPDXRef-Package-f87fec5f8e5f46b",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-536ef808e4f92326",
+            "relatedSpdxElement": "SPDXRef-Package-eee561802a14fcbe",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-55a76defe5b472b4",
+            "relatedSpdxElement": "SPDXRef-Package-43deb9b078666f31",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-55a76defe5b472b4",
+            "relatedSpdxElement": "SPDXRef-Package-47f732d3a22d77f8",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-55a76defe5b472b4",
+            "relatedSpdxElement": "SPDXRef-Package-c89b1e76a322cd75",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-5ec70f8ee71a296f",
+            "relatedSpdxElement": "SPDXRef-Package-2041fb63ce37ebd8",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-5ec70f8ee71a296f",
+            "relatedSpdxElement": "SPDXRef-Package-66eeda9decb27060",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-5ec70f8ee71a296f",
+            "relatedSpdxElement": "SPDXRef-Package-73c6db7530ac8299",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-5ec70f8ee71a296f",
+            "relatedSpdxElement": "SPDXRef-Package-7e8ee7951b067df9",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-5ec70f8ee71a296f",
+            "relatedSpdxElement": "SPDXRef-Package-e33a3ab47d1f2eae",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-62185e974bec6811",
+            "relatedSpdxElement": "SPDXRef-Package-ea13156a01f347d9",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-64e9699ce2bee214",
+            "relatedSpdxElement": "SPDXRef-Package-47207ba4d7bfde66",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-64e9699ce2bee214",
+            "relatedSpdxElement": "SPDXRef-Package-66eeda9decb27060",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-64e9699ce2bee214",
+            "relatedSpdxElement": "SPDXRef-Package-e33a3ab47d1f2eae",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-6a74d175dd57ff85",
+            "relatedSpdxElement": "SPDXRef-Package-16ded3a0b537e4fb",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-6a74d175dd57ff85",
+            "relatedSpdxElement": "SPDXRef-Package-31df1aa6d47e58e5",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-6a74d175dd57ff85",
+            "relatedSpdxElement": "SPDXRef-Package-36ea4136a25b3b14",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-6a74d175dd57ff85",
+            "relatedSpdxElement": "SPDXRef-Package-54cdce5fd779bc64",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-6a74d175dd57ff85",
+            "relatedSpdxElement": "SPDXRef-Package-66eeda9decb27060",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-6a74d175dd57ff85",
+            "relatedSpdxElement": "SPDXRef-Package-6c9ec2aaf7162b7",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-6a74d175dd57ff85",
+            "relatedSpdxElement": "SPDXRef-Package-73c6db7530ac8299",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-6a74d175dd57ff85",
+            "relatedSpdxElement": "SPDXRef-Package-777700d1ee0dd4da",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-6a74d175dd57ff85",
+            "relatedSpdxElement": "SPDXRef-Package-813495284c989185",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-6a74d175dd57ff85",
+            "relatedSpdxElement": "SPDXRef-Package-9654d777e13fd713",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-6a74d175dd57ff85",
+            "relatedSpdxElement": "SPDXRef-Package-a3281caa1bc16587",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-6a74d175dd57ff85",
+            "relatedSpdxElement": "SPDXRef-Package-ae6c8be1c7a4ad3d",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-6a74d175dd57ff85",
+            "relatedSpdxElement": "SPDXRef-Package-bdfa1c85734ab0f3",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-6c9ec2aaf7162b7",
+            "relatedSpdxElement": "SPDXRef-Package-16ded3a0b537e4fb",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-6c9ec2aaf7162b7",
+            "relatedSpdxElement": "SPDXRef-Package-461d40c2d373ff4e",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-6c9ec2aaf7162b7",
+            "relatedSpdxElement": "SPDXRef-Package-7c49ee16d7c6b6bd",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-6c9ec2aaf7162b7",
+            "relatedSpdxElement": "SPDXRef-Package-801f8881e43b6d6d",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-6c9ec2aaf7162b7",
+            "relatedSpdxElement": "SPDXRef-Package-97e913177641d581",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-73c6db7530ac8299",
+            "relatedSpdxElement": "SPDXRef-Package-16ded3a0b537e4fb",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-73c6db7530ac8299",
+            "relatedSpdxElement": "SPDXRef-Package-7e8ee7951b067df9",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-73c6db7530ac8299",
+            "relatedSpdxElement": "SPDXRef-Package-97e913177641d581",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-7a2dd862978fd2ee",
+            "relatedSpdxElement": "SPDXRef-Package-cd9c5ecd8cf8d94",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-7c49ee16d7c6b6bd",
+            "relatedSpdxElement": "SPDXRef-Package-a3281caa1bc16587",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-7d49db208e39d45a",
+            "relatedSpdxElement": "SPDXRef-Package-13456518481377be",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-7d49db208e39d45a",
+            "relatedSpdxElement": "SPDXRef-Package-2611f7557ab09165",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-7d49db208e39d45a",
+            "relatedSpdxElement": "SPDXRef-Package-d1a988b6ac27ef0b",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-7e8ee7951b067df9",
+            "relatedSpdxElement": "SPDXRef-Package-2041fb63ce37ebd8",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-7e8ee7951b067df9",
+            "relatedSpdxElement": "SPDXRef-Package-39f20cf42ee8013b",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-7e8ee7951b067df9",
+            "relatedSpdxElement": "SPDXRef-Package-97e913177641d581",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-813495284c989185",
+            "relatedSpdxElement": "SPDXRef-Package-8a0303dd28123f0e",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-813495284c989185",
+            "relatedSpdxElement": "SPDXRef-Package-d1ab54a993335c46",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-83e529d3f3acf28c",
+            "relatedSpdxElement": "SPDXRef-Package-5ec70f8ee71a296f",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-83e529d3f3acf28c",
+            "relatedSpdxElement": "SPDXRef-Package-62185e974bec6811",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-83e529d3f3acf28c",
+            "relatedSpdxElement": "SPDXRef-Package-66eeda9decb27060",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-83e529d3f3acf28c",
+            "relatedSpdxElement": "SPDXRef-Package-73c6db7530ac8299",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-83e529d3f3acf28c",
+            "relatedSpdxElement": "SPDXRef-Package-94b425d0865af943",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-83e529d3f3acf28c",
+            "relatedSpdxElement": "SPDXRef-Package-97e913177641d581",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-83e529d3f3acf28c",
+            "relatedSpdxElement": "SPDXRef-Package-a8108776a03f9e49",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-83e529d3f3acf28c",
+            "relatedSpdxElement": "SPDXRef-Package-a8f43d7c52534c84",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-83e529d3f3acf28c",
+            "relatedSpdxElement": "SPDXRef-Package-e33a3ab47d1f2eae",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-94b425d0865af943",
+            "relatedSpdxElement": "SPDXRef-Package-2041fb63ce37ebd8",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-94b425d0865af943",
+            "relatedSpdxElement": "SPDXRef-Package-39f20cf42ee8013b",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-94b425d0865af943",
+            "relatedSpdxElement": "SPDXRef-Package-7e8ee7951b067df9",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-94b425d0865af943",
+            "relatedSpdxElement": "SPDXRef-Package-97e913177641d581",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-954b15d2b13335c0",
+            "relatedSpdxElement": "SPDXRef-Package-8a0303dd28123f0e",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-954b15d2b13335c0",
+            "relatedSpdxElement": "SPDXRef-Package-98cdc4c59908d044",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-9654d777e13fd713",
+            "relatedSpdxElement": "SPDXRef-Package-36ea4136a25b3b14",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-9654d777e13fd713",
+            "relatedSpdxElement": "SPDXRef-Package-66eeda9decb27060",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-9654d777e13fd713",
+            "relatedSpdxElement": "SPDXRef-Package-73c6db7530ac8299",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-9654d777e13fd713",
+            "relatedSpdxElement": "SPDXRef-Package-7e8ee7951b067df9",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-9654d777e13fd713",
+            "relatedSpdxElement": "SPDXRef-Package-97e913177641d581",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-9654d777e13fd713",
+            "relatedSpdxElement": "SPDXRef-Package-98093432e78c0c8c",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-9654d777e13fd713",
+            "relatedSpdxElement": "SPDXRef-Package-ad7af90ae2f1398c",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-9654d777e13fd713",
+            "relatedSpdxElement": "SPDXRef-Package-e35f161c24046011",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-9654d777e13fd713",
+            "relatedSpdxElement": "SPDXRef-Package-f4abdacbe37d716e",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-9654d777e13fd713",
+            "relatedSpdxElement": "SPDXRef-Package-fb6dd5bb2a275d0a",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-98093432e78c0c8c",
+            "relatedSpdxElement": "SPDXRef-Package-bd27cf2a57d0c5c7",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-98093432e78c0c8c",
+            "relatedSpdxElement": "SPDXRef-Package-f6b2bd28ccf24be1",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-98cdc4c59908d044",
+            "relatedSpdxElement": "SPDXRef-Package-2d3e9f2d9a166ef8",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-98cdc4c59908d044",
+            "relatedSpdxElement": "SPDXRef-Package-8a0303dd28123f0e",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-98cdc4c59908d044",
+            "relatedSpdxElement": "SPDXRef-Package-bf7855c04b379e22",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-98cdc4c59908d044",
+            "relatedSpdxElement": "SPDXRef-Package-ea13156a01f347d9",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-a3281caa1bc16587",
+            "relatedSpdxElement": "SPDXRef-Package-13456518481377be",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-a3281caa1bc16587",
+            "relatedSpdxElement": "SPDXRef-Package-2611f7557ab09165",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-a3281caa1bc16587",
+            "relatedSpdxElement": "SPDXRef-Package-7d49db208e39d45a",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-a8108776a03f9e49",
+            "relatedSpdxElement": "SPDXRef-Package-8a0303dd28123f0e",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-a8f43d7c52534c84",
+            "relatedSpdxElement": "SPDXRef-Package-62185e974bec6811",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-ad7af90ae2f1398c",
+            "relatedSpdxElement": "SPDXRef-Package-2d68288f1ccab5f4",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-ae6c8be1c7a4ad3d",
+            "relatedSpdxElement": "SPDXRef-Package-ad7af90ae2f1398c",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-bdfa1c85734ab0f3",
+            "relatedSpdxElement": "SPDXRef-Package-36ea4136a25b3b14",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-bdfa1c85734ab0f3",
+            "relatedSpdxElement": "SPDXRef-Package-49034f268899e2d9",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-bdfa1c85734ab0f3",
+            "relatedSpdxElement": "SPDXRef-Package-5ec70f8ee71a296f",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-bdfa1c85734ab0f3",
+            "relatedSpdxElement": "SPDXRef-Package-64e9699ce2bee214",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-bdfa1c85734ab0f3",
+            "relatedSpdxElement": "SPDXRef-Package-83e529d3f3acf28c",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-bdfa1c85734ab0f3",
+            "relatedSpdxElement": "SPDXRef-Package-ae6c8be1c7a4ad3d",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-bdfa1c85734ab0f3",
+            "relatedSpdxElement": "SPDXRef-Package-c9c5cf370f37cbd6",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-bdfa1c85734ab0f3",
+            "relatedSpdxElement": "SPDXRef-Package-e33a3ab47d1f2eae",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-bf7855c04b379e22",
+            "relatedSpdxElement": "SPDXRef-Package-4e649837f175d30c",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-c3f0d9309f07bb9c",
+            "relatedSpdxElement": "SPDXRef-Package-f82adfeea8c6b265",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-c89b1e76a322cd75",
+            "relatedSpdxElement": "SPDXRef-Package-43deb9b078666f31",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-c9c5cf370f37cbd6",
+            "relatedSpdxElement": "SPDXRef-Package-16ded3a0b537e4fb",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-c9c5cf370f37cbd6",
+            "relatedSpdxElement": "SPDXRef-Package-5ec70f8ee71a296f",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-c9c5cf370f37cbd6",
+            "relatedSpdxElement": "SPDXRef-Package-66eeda9decb27060",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-c9c5cf370f37cbd6",
+            "relatedSpdxElement": "SPDXRef-Package-6c9ec2aaf7162b7",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-c9c5cf370f37cbd6",
+            "relatedSpdxElement": "SPDXRef-Package-73c6db7530ac8299",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-c9c5cf370f37cbd6",
+            "relatedSpdxElement": "SPDXRef-Package-83e529d3f3acf28c",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-c9c5cf370f37cbd6",
+            "relatedSpdxElement": "SPDXRef-Package-ae6c8be1c7a4ad3d",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-c9c5cf370f37cbd6",
+            "relatedSpdxElement": "SPDXRef-Package-e33a3ab47d1f2eae",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-cb1384e232836143",
+            "relatedSpdxElement": "SPDXRef-Package-7a2dd862978fd2ee",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-cb1384e232836143",
+            "relatedSpdxElement": "SPDXRef-Package-cd9c5ecd8cf8d94",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-d1ab54a993335c46",
+            "relatedSpdxElement": "SPDXRef-Package-8a0303dd28123f0e",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-d1ab54a993335c46",
+            "relatedSpdxElement": "SPDXRef-Package-e2879624eb5b925d",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-e2879624eb5b925d",
+            "relatedSpdxElement": "SPDXRef-Package-275e5fd59065f35f",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-e2879624eb5b925d",
+            "relatedSpdxElement": "SPDXRef-Package-79f445456681095f",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-e2879624eb5b925d",
+            "relatedSpdxElement": "SPDXRef-Package-8a0303dd28123f0e",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-e2879624eb5b925d",
+            "relatedSpdxElement": "SPDXRef-Package-954b15d2b13335c0",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-e33a3ab47d1f2eae",
+            "relatedSpdxElement": "SPDXRef-Package-94b425d0865af943",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-e33a3ab47d1f2eae",
+            "relatedSpdxElement": "SPDXRef-Package-97e913177641d581",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-e35f161c24046011",
+            "relatedSpdxElement": "SPDXRef-Package-16ded3a0b537e4fb",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-e35f161c24046011",
+            "relatedSpdxElement": "SPDXRef-Package-2041fb63ce37ebd8",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-e35f161c24046011",
+            "relatedSpdxElement": "SPDXRef-Package-39f20cf42ee8013b",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-e35f161c24046011",
+            "relatedSpdxElement": "SPDXRef-Package-4bdc8fe6158fe914",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-e35f161c24046011",
+            "relatedSpdxElement": "SPDXRef-Package-531869324d81e49d",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-e35f161c24046011",
+            "relatedSpdxElement": "SPDXRef-Package-66eeda9decb27060",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-e35f161c24046011",
+            "relatedSpdxElement": "SPDXRef-Package-6c9ec2aaf7162b7",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-e35f161c24046011",
+            "relatedSpdxElement": "SPDXRef-Package-73c6db7530ac8299",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-e35f161c24046011",
+            "relatedSpdxElement": "SPDXRef-Package-7e8ee7951b067df9",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-eee561802a14fcbe",
+            "relatedSpdxElement": "SPDXRef-Package-47f732d3a22d77f8",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-eee561802a14fcbe",
+            "relatedSpdxElement": "SPDXRef-Package-55a76defe5b472b4",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-eee561802a14fcbe",
+            "relatedSpdxElement": "SPDXRef-Package-c89b1e76a322cd75",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-f4abdacbe37d716e",
+            "relatedSpdxElement": "SPDXRef-Package-ad7af90ae2f1398c",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-f6b2bd28ccf24be1",
+            "relatedSpdxElement": "SPDXRef-Package-bd27cf2a57d0c5c7",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-f82adfeea8c6b265",
+            "relatedSpdxElement": "SPDXRef-Package-536ef808e4f92326",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-f82adfeea8c6b265",
+            "relatedSpdxElement": "SPDXRef-Package-857e1e578119e1e5",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-f82adfeea8c6b265",
+            "relatedSpdxElement": "SPDXRef-Package-cb1384e232836143",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-f87fec5f8e5f46b",
+            "relatedSpdxElement": "SPDXRef-Package-13456518481377be",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-f87fec5f8e5f46b",
+            "relatedSpdxElement": "SPDXRef-Package-2611f7557ab09165",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-f87fec5f8e5f46b",
+            "relatedSpdxElement": "SPDXRef-Package-7d49db208e39d45a",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-fb6dd5bb2a275d0a",
+            "relatedSpdxElement": "SPDXRef-Package-bd27cf2a57d0c5c7",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Repository-ea3587a5c103ede1",
+            "relatedSpdxElement": "SPDXRef-Application-a6fff4c21b93a9d4",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Repository-ea3587a5c103ede1",
+            "relatedSpdxElement": "SPDXRef-Application-e3e02950a537b746",
+            "relationshipType": "CONTAINS"
+        }
+    ]
+}

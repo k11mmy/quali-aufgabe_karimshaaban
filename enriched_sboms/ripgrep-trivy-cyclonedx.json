@@ -1,0 +1,5487 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:d8d08050-bf5f-482b-a864-d93a07d55e19",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-05-21T12:41:08+00:00",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "manufacturer": {
+            "name": "Aqua Security Software Ltd."
+          },
+          "group": "aquasecurity",
+          "name": "trivy",
+          "version": "0.70.0"
+        }
+      ]
+    },
+    "component": {
+      "bom-ref": "189af57a-6f0a-48b1-9ed3-be4dd6b5848a",
+      "type": "application",
+      "name": "repos/ripgrep",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:SchemaVersion",
+          "value": "2"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "bom-ref": "cd7bea61-2cc9-4eb5-962c-3475dfbe65e6",
+      "type": "application",
+      "name": "fuzz/Cargo.lock",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "cargo"
+        }
+      ]
+    },
+    {
+      "bom-ref": "f6fa2953-c173-48ca-9e39-64ba4b443673",
+      "type": "application",
+      "name": "Cargo.lock",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "cargo"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/aho-corasick@1.1.3",
+      "type": "library",
+      "supplier": {
+        "name": "Andrew Gallant",
+        "url": [
+          "https://burntsushi.net"
+        ]
+      },
+      "author": "Andrew Gallant",
+      "name": "aho-corasick",
+      "version": "1.1.3",
+      "description": "Fast multiple substring searching.",
+      "licenses": [
+        {
+          "expression": "(Unlicense OR MIT)"
+        }
+      ],
+      "purl": "pkg:cargo/aho-corasick@1.1.3",
+      "externalReferences": [
+        {
+          "url": "https://github.com/BurntSushi/aho-corasick",
+          "type": "website"
+        },
+        {
+          "url": "https://crates.io/crates/aho-corasick/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/BurntSushi/aho-corasick",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/aho-corasick/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "aho-corasick@1.1.3"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2015-06-12T01:15:54Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2025-10-28T21:09:48Z"
+        },
+        {
+          "name": "ecosystems:owner_location",
+          "value": "Marlborough, MA"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "aho-corasick"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "finite-state-machine"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "search"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "substring-matching"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "text-processing"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/anyhow@1.0.100",
+      "type": "library",
+      "supplier": {
+        "name": "David Tolnay"
+      },
+      "author": "David Tolnay",
+      "name": "anyhow",
+      "version": "1.0.100",
+      "description": "Flexible concrete Error type built on std::error::Error",
+      "licenses": [
+        {
+          "expression": "(MIT OR Apache-2.0)"
+        }
+      ],
+      "purl": "pkg:cargo/anyhow@1.0.100",
+      "externalReferences": [
+        {
+          "url": "https://crates.io/crates/anyhow/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/dtolnay/anyhow",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/anyhow/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "anyhow@1.0.100"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2019-10-05T19:52:26Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2026-02-20T02:37:14Z"
+        },
+        {
+          "name": "ecosystems:owner_location",
+          "value": "Redwood City, California"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/arbitrary@1.3.2",
+      "type": "library",
+      "name": "arbitrary",
+      "version": "1.3.2",
+      "description": "The trait for generating structured data from unstructured data",
+      "licenses": [
+        {
+          "expression": "(MIT OR Apache-2.0)"
+        }
+      ],
+      "purl": "pkg:cargo/arbitrary@1.3.2",
+      "externalReferences": [
+        {
+          "url": "https://crates.io/crates/arbitrary/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/rust-fuzz/arbitrary",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/arbitrary/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "arbitrary@1.3.2"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2017-05-08T05:52:54Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2025-08-14T18:20:10Z"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/arbitrary@1.4.2",
+      "type": "library",
+      "name": "arbitrary",
+      "version": "1.4.2",
+      "description": "The trait for generating structured data from unstructured data",
+      "licenses": [
+        {
+          "expression": "(MIT OR Apache-2.0)"
+        }
+      ],
+      "purl": "pkg:cargo/arbitrary@1.4.2",
+      "externalReferences": [
+        {
+          "url": "https://crates.io/crates/arbitrary/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/rust-fuzz/arbitrary",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/arbitrary/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "arbitrary@1.4.2"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2017-05-08T05:52:54Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2025-08-14T18:20:10Z"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/bstr@1.12.0",
+      "type": "library",
+      "supplier": {
+        "name": "Andrew Gallant",
+        "url": [
+          "https://burntsushi.net"
+        ]
+      },
+      "author": "Andrew Gallant",
+      "name": "bstr",
+      "version": "1.12.0",
+      "description": "A string type that is not required to be valid UTF-8.",
+      "licenses": [
+        {
+          "expression": "(MIT OR Apache-2.0)"
+        }
+      ],
+      "purl": "pkg:cargo/bstr@1.12.0",
+      "externalReferences": [
+        {
+          "url": "https://github.com/BurntSushi/bstr",
+          "type": "website"
+        },
+        {
+          "url": "https://crates.io/crates/bstr/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/BurntSushi/bstr",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/bstr/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "bstr@1.12.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2018-10-09T22:14:04Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2025-10-26T19:10:51Z"
+        },
+        {
+          "name": "ecosystems:owner_location",
+          "value": "Marlborough, MA"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "byte-string"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "bytes"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "graphemes"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "substring"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "substring-search"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "unicode"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "utf-8"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/cc@1.0.83",
+      "type": "library",
+      "supplier": {
+        "name": "The Rust Programming Language",
+        "url": [
+          "https://www.rust-lang.org"
+        ]
+      },
+      "author": "The Rust Programming Language",
+      "name": "cc",
+      "version": "1.0.83",
+      "description": "A build-time dependency for Cargo build scripts to assist in invoking the native\nC compiler to compile native C code into a static archive to be linked into Rust\ncode.\n",
+      "licenses": [
+        {
+          "expression": "(MIT OR Apache-2.0)"
+        }
+      ],
+      "purl": "pkg:cargo/cc@1.0.83",
+      "externalReferences": [
+        {
+          "url": "https://github.com/rust-lang/cc-rs",
+          "type": "website"
+        },
+        {
+          "url": "https://crates.io/crates/cc/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/rust-lang/cc-rs",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/cc/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "cc@1.0.83"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2014-12-16T05:26:51Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2026-04-10T09:02:18Z"
+        },
+        {
+          "name": "ecosystems:owner_location",
+          "value": "United States of America"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/cc@1.2.41",
+      "type": "library",
+      "supplier": {
+        "name": "The Rust Programming Language",
+        "url": [
+          "https://www.rust-lang.org"
+        ]
+      },
+      "author": "The Rust Programming Language",
+      "name": "cc",
+      "version": "1.2.41",
+      "description": "A build-time dependency for Cargo build scripts to assist in invoking the native\nC compiler to compile native C code into a static archive to be linked into Rust\ncode.\n",
+      "licenses": [
+        {
+          "expression": "(MIT OR Apache-2.0)"
+        }
+      ],
+      "purl": "pkg:cargo/cc@1.2.41",
+      "externalReferences": [
+        {
+          "url": "https://github.com/rust-lang/cc-rs",
+          "type": "website"
+        },
+        {
+          "url": "https://crates.io/crates/cc/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/rust-lang/cc-rs",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/cc/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "cc@1.2.41"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2014-12-16T05:26:51Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2026-04-10T09:02:18Z"
+        },
+        {
+          "name": "ecosystems:owner_location",
+          "value": "United States of America"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/cfg-if@1.0.4",
+      "type": "library",
+      "supplier": {
+        "name": "The Rust Programming Language",
+        "url": [
+          "https://www.rust-lang.org"
+        ]
+      },
+      "author": "The Rust Programming Language",
+      "name": "cfg-if",
+      "version": "1.0.4",
+      "description": "A macro to ergonomically define an item depending on a large number of #[cfg]\nparameters. Structured like an if-else chain, the first matching branch is the\nitem that gets emitted.\n",
+      "licenses": [
+        {
+          "expression": "(MIT OR Apache-2.0)"
+        }
+      ],
+      "purl": "pkg:cargo/cfg-if@1.0.4",
+      "externalReferences": [
+        {
+          "url": "https://crates.io/crates/cfg-if/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/rust-lang/cfg-if",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/cfg-if/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "cfg-if@1.0.4"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2015-07-08T01:11:24Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2025-10-15T08:12:46Z"
+        },
+        {
+          "name": "ecosystems:owner_location",
+          "value": "United States of America"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/crossbeam-channel@0.5.15",
+      "type": "library",
+      "supplier": {
+        "name": "Crossbeam"
+      },
+      "author": "Crossbeam",
+      "name": "crossbeam-channel",
+      "version": "0.5.15",
+      "description": "Multi-producer multi-consumer channels for message passing",
+      "licenses": [
+        {
+          "expression": "(MIT OR Apache-2.0)"
+        }
+      ],
+      "purl": "pkg:cargo/crossbeam-channel@0.5.15",
+      "externalReferences": [
+        {
+          "url": "https://github.com/crossbeam-rs/crossbeam/tree/master/crossbeam-channel",
+          "type": "website"
+        },
+        {
+          "url": "https://crates.io/crates/crossbeam-channel/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/crossbeam-rs/crossbeam",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/crossbeam-channel/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "crossbeam-channel@0.5.15"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2017-11-26T19:20:24Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2025-04-08T21:27:41Z"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "concurrency"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "data-structures"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "lock-free"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "parallelism"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "rust"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "synchronization"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "threads"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/crossbeam-deque@0.8.6",
+      "type": "library",
+      "supplier": {
+        "name": "Crossbeam"
+      },
+      "author": "Crossbeam",
+      "name": "crossbeam-deque",
+      "version": "0.8.6",
+      "description": "Concurrent work-stealing deque",
+      "licenses": [
+        {
+          "expression": "(MIT OR Apache-2.0)"
+        }
+      ],
+      "purl": "pkg:cargo/crossbeam-deque@0.8.6",
+      "externalReferences": [
+        {
+          "url": "https://github.com/crossbeam-rs/crossbeam/tree/master/crossbeam-deque",
+          "type": "website"
+        },
+        {
+          "url": "https://crates.io/crates/crossbeam-deque/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/crossbeam-rs/crossbeam",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/crossbeam-deque/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "crossbeam-deque@0.8.6"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2017-11-26T18:02:02Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2024-12-15T15:29:28Z"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "concurrency"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "data-structures"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "lock-free"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "parallelism"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "rust"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "synchronization"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "threads"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/crossbeam-epoch@0.9.18",
+      "type": "library",
+      "supplier": {
+        "name": "Crossbeam"
+      },
+      "author": "Crossbeam",
+      "name": "crossbeam-epoch",
+      "version": "0.9.18",
+      "description": "Epoch-based garbage collection",
+      "licenses": [
+        {
+          "expression": "(MIT OR Apache-2.0)"
+        }
+      ],
+      "purl": "pkg:cargo/crossbeam-epoch@0.9.18",
+      "externalReferences": [
+        {
+          "url": "https://github.com/crossbeam-rs/crossbeam/tree/master/crossbeam-epoch",
+          "type": "website"
+        },
+        {
+          "url": "https://crates.io/crates/crossbeam-epoch/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/crossbeam-rs/crossbeam",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/crossbeam-epoch/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "crossbeam-epoch@0.9.18"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2017-11-26T17:32:53Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2024-01-08T12:56:47Z"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "concurrency"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "data-structures"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "lock-free"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "parallelism"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "rust"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "synchronization"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "threads"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/crossbeam-utils@0.8.21",
+      "type": "library",
+      "supplier": {
+        "name": "Crossbeam"
+      },
+      "author": "Crossbeam",
+      "name": "crossbeam-utils",
+      "version": "0.8.21",
+      "description": "Utilities for concurrent programming",
+      "licenses": [
+        {
+          "expression": "(MIT OR Apache-2.0)"
+        }
+      ],
+      "purl": "pkg:cargo/crossbeam-utils@0.8.21",
+      "externalReferences": [
+        {
+          "url": "https://github.com/crossbeam-rs/crossbeam/tree/master/crossbeam-utils",
+          "type": "website"
+        },
+        {
+          "url": "https://crates.io/crates/crossbeam-utils/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/crossbeam-rs/crossbeam",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/crossbeam-utils/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "crossbeam-utils@0.8.21"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2017-08-28T12:20:45Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2024-12-15T15:26:01Z"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "concurrency"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "data-structures"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "lock-free"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "parallelism"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "rust"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "synchronization"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "threads"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/derive_arbitrary@1.3.2",
+      "type": "library",
+      "name": "derive_arbitrary",
+      "version": "1.3.2",
+      "description": "Derives arbitrary traits",
+      "licenses": [
+        {
+          "expression": "(MIT OR Apache-2.0)"
+        }
+      ],
+      "purl": "pkg:cargo/derive_arbitrary@1.3.2",
+      "externalReferences": [
+        {
+          "url": "https://crates.io/crates/derive_arbitrary/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/rust-fuzz/arbitrary",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/derive_arbitrary/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "derive_arbitrary@1.3.2"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2018-10-13T06:40:29Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2025-08-14T18:20:00Z"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/derive_arbitrary@1.4.2",
+      "type": "library",
+      "name": "derive_arbitrary",
+      "version": "1.4.2",
+      "description": "Derives arbitrary traits",
+      "licenses": [
+        {
+          "expression": "(MIT OR Apache-2.0)"
+        }
+      ],
+      "purl": "pkg:cargo/derive_arbitrary@1.4.2",
+      "externalReferences": [
+        {
+          "url": "https://crates.io/crates/derive_arbitrary/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/rust-fuzz/arbitrary",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/derive_arbitrary/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "derive_arbitrary@1.4.2"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2018-10-13T06:40:29Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2025-08-14T18:20:00Z"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/encoding_rs@0.8.35",
+      "type": "library",
+      "name": "encoding_rs",
+      "version": "0.8.35",
+      "description": "A Gecko-oriented implementation of the Encoding Standard",
+      "licenses": [
+        {
+          "expression": "(Apache-2.0 OR MIT OR BSD-3-Clause)"
+        }
+      ],
+      "purl": "pkg:cargo/encoding_rs@0.8.35",
+      "externalReferences": [
+        {
+          "url": "https://docs.rs/encoding_rs/",
+          "type": "website"
+        },
+        {
+          "url": "https://crates.io/crates/encoding_rs/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/hsivonen/encoding_rs",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/encoding_rs/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "encoding_rs@0.8.35"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2016-07-09T12:27:23Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2024-10-24T09:22:44Z"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "charset"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "encoding"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "rust"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "unicode"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "web"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/encoding_rs_io@0.1.7",
+      "type": "library",
+      "supplier": {
+        "name": "Andrew Gallant",
+        "url": [
+          "https://burntsushi.net"
+        ]
+      },
+      "author": "Andrew Gallant",
+      "name": "encoding_rs_io",
+      "version": "0.1.7",
+      "description": "Streaming transcoding for encoding_rs",
+      "licenses": [
+        {
+          "expression": "(MIT OR Apache-2.0)"
+        }
+      ],
+      "purl": "pkg:cargo/encoding_rs_io@0.1.7",
+      "externalReferences": [
+        {
+          "url": "https://crates.io/crates/encoding_rs_io/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/BurntSushi/encoding_rs_io",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/encoding_rs_io/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "encoding_rs_io@0.1.7"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2018-07-22T00:34:13Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2020-02-07T13:38:43Z"
+        },
+        {
+          "name": "ecosystems:owner_location",
+          "value": "Marlborough, MA"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/find-msvc-tools@0.1.4",
+      "type": "library",
+      "supplier": {
+        "name": "The Rust Programming Language",
+        "url": [
+          "https://www.rust-lang.org"
+        ]
+      },
+      "author": "The Rust Programming Language",
+      "name": "find-msvc-tools",
+      "version": "0.1.4",
+      "description": "Find windows-specific tools, read MSVC versions from the registry and from COM interfaces",
+      "licenses": [
+        {
+          "expression": "(MIT OR Apache-2.0)"
+        }
+      ],
+      "purl": "pkg:cargo/find-msvc-tools@0.1.4",
+      "externalReferences": [
+        {
+          "url": "https://crates.io/crates/find-msvc-tools/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/rust-lang/cc-rs",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/find-msvc-tools/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "find-msvc-tools@0.1.4"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2025-08-29T16:44:18Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2026-01-30T06:51:20Z"
+        },
+        {
+          "name": "ecosystems:owner_location",
+          "value": "United States of America"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/fuzz@0.0.1",
+      "type": "library",
+      "supplier": {
+        "name": "Sam",
+        "url": [
+          "s-mc.io"
+        ]
+      },
+      "author": "Sam",
+      "name": "fuzz",
+      "version": "0.0.1",
+      "description": "Rust fuzzer/buster.",
+      "purl": "pkg:cargo/fuzz@0.0.1",
+      "externalReferences": [
+        {
+          "url": "https://crates.io/crates/fuzz/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/pigeonhands/fuzz-rs",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/fuzz/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "fuzz@0.0.1"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2020-04-21T11:33:40Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2020-04-21T12:37:33Z"
+        },
+        {
+          "name": "ecosystems:owner_location",
+          "value": "New Zealand"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "buster"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "fuzzing"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "pentesting"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "rust-lang"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "tool"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "web"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/getrandom@0.3.4",
+      "type": "library",
+      "supplier": {
+        "name": "rust-random"
+      },
+      "author": "rust-random",
+      "name": "getrandom",
+      "version": "0.3.4",
+      "description": "A small cross-platform library for retrieving random data from system source",
+      "licenses": [
+        {
+          "expression": "(MIT OR Apache-2.0)"
+        }
+      ],
+      "purl": "pkg:cargo/getrandom@0.3.4",
+      "externalReferences": [
+        {
+          "url": "https://crates.io/crates/getrandom/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/rust-random/getrandom",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/getrandom/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "getrandom@0.3.4"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2019-01-19T12:56:49Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2026-03-03T11:54:42Z"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/glob@0.3.3",
+      "type": "library",
+      "supplier": {
+        "name": "The Rust Programming Language",
+        "url": [
+          "https://www.rust-lang.org"
+        ]
+      },
+      "author": "The Rust Programming Language",
+      "name": "glob",
+      "version": "0.3.3",
+      "description": "Support for matching file paths against Unix shell style patterns.\n",
+      "licenses": [
+        {
+          "expression": "(MIT OR Apache-2.0)"
+        }
+      ],
+      "purl": "pkg:cargo/glob@0.3.3",
+      "externalReferences": [
+        {
+          "url": "https://github.com/rust-lang/glob",
+          "type": "website"
+        },
+        {
+          "url": "https://crates.io/crates/glob/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/rust-lang/glob",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/glob/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "glob@0.3.3"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2014-11-11T05:37:15Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2025-08-11T09:47:13Z"
+        },
+        {
+          "name": "ecosystems:owner_location",
+          "value": "United States of America"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/globset@0.4.18",
+      "type": "library",
+      "supplier": {
+        "name": "Andrew Gallant",
+        "url": [
+          "https://burntsushi.net"
+        ]
+      },
+      "author": "Andrew Gallant",
+      "name": "globset",
+      "version": "0.4.18",
+      "description": "Cross platform single glob and glob set matching. Glob set matching is the\nprocess of matching one or more glob patterns against a single candidate path\nsimultaneously, and returning all of the globs that matched.\n",
+      "licenses": [
+        {
+          "expression": "(Unlicense OR MIT)"
+        }
+      ],
+      "purl": "pkg:cargo/globset@0.4.18",
+      "externalReferences": [
+        {
+          "url": "https://github.com/BurntSushi/ripgrep/tree/master/crates/globset",
+          "type": "website"
+        },
+        {
+          "url": "https://crates.io/crates/globset/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/BurntSushi/ripgrep",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/globset/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "globset@0.4.18"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2016-10-11T00:07:33Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2025-10-22T12:23:59Z"
+        },
+        {
+          "name": "ecosystems:owner_location",
+          "value": "Marlborough, MA"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "cli"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "command-line"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "command-line-tool"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "gitignore"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "grep"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "recursively-search"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "regex"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "ripgrep"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "rust"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "search"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/grep-cli@0.1.12",
+      "type": "library",
+      "supplier": {
+        "name": "Andrew Gallant",
+        "url": [
+          "https://burntsushi.net"
+        ]
+      },
+      "author": "Andrew Gallant",
+      "name": "grep-cli",
+      "version": "0.1.12",
+      "description": "Utilities for search oriented command line applications.\n",
+      "licenses": [
+        {
+          "expression": "(Unlicense OR MIT)"
+        }
+      ],
+      "purl": "pkg:cargo/grep-cli@0.1.12",
+      "externalReferences": [
+        {
+          "url": "https://github.com/BurntSushi/ripgrep/tree/master/crates/cli",
+          "type": "website"
+        },
+        {
+          "url": "https://crates.io/crates/grep-cli/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/BurntSushi/ripgrep",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/grep-cli/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "grep-cli@0.1.12"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2018-09-05T03:25:00Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2025-10-16T02:58:44Z"
+        },
+        {
+          "name": "ecosystems:owner_location",
+          "value": "Marlborough, MA"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "cli"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "command-line"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "command-line-tool"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "gitignore"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "grep"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "recursively-search"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "regex"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "ripgrep"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "rust"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "search"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/grep-matcher@0.1.8",
+      "type": "library",
+      "supplier": {
+        "name": "Andrew Gallant",
+        "url": [
+          "https://burntsushi.net"
+        ]
+      },
+      "author": "Andrew Gallant",
+      "name": "grep-matcher",
+      "version": "0.1.8",
+      "description": "A trait for regular expressions, with a focus on line oriented search.\n",
+      "licenses": [
+        {
+          "expression": "(Unlicense OR MIT)"
+        }
+      ],
+      "purl": "pkg:cargo/grep-matcher@0.1.8",
+      "externalReferences": [
+        {
+          "url": "https://github.com/BurntSushi/ripgrep/tree/master/crates/matcher",
+          "type": "website"
+        },
+        {
+          "url": "https://crates.io/crates/grep-matcher/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/BurntSushi/ripgrep",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/grep-matcher/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "grep-matcher@0.1.8"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2018-08-08T21:06:23Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2025-10-16T02:59:36Z"
+        },
+        {
+          "name": "ecosystems:owner_location",
+          "value": "Marlborough, MA"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "cli"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "command-line"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "command-line-tool"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "gitignore"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "grep"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "recursively-search"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "regex"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "ripgrep"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "rust"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "search"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/grep-pcre2@0.1.9",
+      "type": "library",
+      "supplier": {
+        "name": "Andrew Gallant",
+        "url": [
+          "https://burntsushi.net"
+        ]
+      },
+      "author": "Andrew Gallant",
+      "name": "grep-pcre2",
+      "version": "0.1.9",
+      "description": "Use PCRE2 with the 'grep' crate.\n",
+      "licenses": [
+        {
+          "expression": "(Unlicense OR MIT)"
+        }
+      ],
+      "purl": "pkg:cargo/grep-pcre2@0.1.9",
+      "externalReferences": [
+        {
+          "url": "https://github.com/BurntSushi/ripgrep/tree/master/crates/pcre2",
+          "type": "website"
+        },
+        {
+          "url": "https://crates.io/crates/grep-pcre2/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/BurntSushi/ripgrep",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/grep-pcre2/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "grep-pcre2@0.1.9"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2018-08-20T21:36:13Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2025-10-16T03:01:08Z"
+        },
+        {
+          "name": "ecosystems:owner_location",
+          "value": "Marlborough, MA"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "cli"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "command-line"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "command-line-tool"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "gitignore"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "grep"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "recursively-search"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "regex"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "ripgrep"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "rust"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "search"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/grep-printer@0.3.1",
+      "type": "library",
+      "supplier": {
+        "name": "Andrew Gallant",
+        "url": [
+          "https://burntsushi.net"
+        ]
+      },
+      "author": "Andrew Gallant",
+      "name": "grep-printer",
+      "version": "0.3.1",
+      "description": "An implementation of the grep crate's Sink trait that provides standard\nprinting of search results, similar to grep itself.\n",
+      "licenses": [
+        {
+          "expression": "(Unlicense OR MIT)"
+        }
+      ],
+      "purl": "pkg:cargo/grep-printer@0.3.1",
+      "externalReferences": [
+        {
+          "url": "https://github.com/BurntSushi/ripgrep/tree/master/crates/printer",
+          "type": "website"
+        },
+        {
+          "url": "https://crates.io/crates/grep-printer/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/BurntSushi/ripgrep",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/grep-printer/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "grep-printer@0.3.1"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2018-08-08T21:07:01Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2025-10-22T12:28:08Z"
+        },
+        {
+          "name": "ecosystems:owner_location",
+          "value": "Marlborough, MA"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "cli"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "command-line"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "command-line-tool"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "gitignore"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "grep"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "recursively-search"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "regex"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "ripgrep"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "rust"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "search"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/grep-regex@0.1.14",
+      "type": "library",
+      "supplier": {
+        "name": "Andrew Gallant",
+        "url": [
+          "https://burntsushi.net"
+        ]
+      },
+      "author": "Andrew Gallant",
+      "name": "grep-regex",
+      "version": "0.1.14",
+      "description": "Use Rust's regex library with the 'grep' crate.\n",
+      "licenses": [
+        {
+          "expression": "(Unlicense OR MIT)"
+        }
+      ],
+      "purl": "pkg:cargo/grep-regex@0.1.14",
+      "externalReferences": [
+        {
+          "url": "https://github.com/BurntSushi/ripgrep/tree/master/crates/regex",
+          "type": "website"
+        },
+        {
+          "url": "https://crates.io/crates/grep-regex/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/BurntSushi/ripgrep",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/grep-regex/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "grep-regex@0.1.14"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2018-08-08T21:07:19Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2025-10-16T03:00:25Z"
+        },
+        {
+          "name": "ecosystems:owner_location",
+          "value": "Marlborough, MA"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "cli"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "command-line"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "command-line-tool"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "gitignore"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "grep"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "recursively-search"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "regex"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "ripgrep"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "rust"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "search"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/grep-searcher@0.1.16",
+      "type": "library",
+      "supplier": {
+        "name": "Andrew Gallant",
+        "url": [
+          "https://burntsushi.net"
+        ]
+      },
+      "author": "Andrew Gallant",
+      "name": "grep-searcher",
+      "version": "0.1.16",
+      "description": "Fast line oriented regex searching as a library.\n",
+      "licenses": [
+        {
+          "expression": "(Unlicense OR MIT)"
+        }
+      ],
+      "purl": "pkg:cargo/grep-searcher@0.1.16",
+      "externalReferences": [
+        {
+          "url": "https://github.com/BurntSushi/ripgrep/tree/master/crates/searcher",
+          "type": "website"
+        },
+        {
+          "url": "https://crates.io/crates/grep-searcher/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/BurntSushi/ripgrep",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/grep-searcher/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "grep-searcher@0.1.16"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2018-08-08T21:07:12Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2025-10-22T12:25:02Z"
+        },
+        {
+          "name": "ecosystems:owner_location",
+          "value": "Marlborough, MA"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "cli"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "command-line"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "command-line-tool"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "gitignore"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "grep"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "recursively-search"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "regex"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "ripgrep"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "rust"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "search"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/grep@0.4.1",
+      "type": "library",
+      "supplier": {
+        "name": "Andrew Gallant",
+        "url": [
+          "https://burntsushi.net"
+        ]
+      },
+      "author": "Andrew Gallant",
+      "name": "grep",
+      "version": "0.4.1",
+      "description": "Fast line oriented regex searching as a library.\n",
+      "licenses": [
+        {
+          "expression": "(Unlicense OR MIT)"
+        }
+      ],
+      "purl": "pkg:cargo/grep@0.4.1",
+      "externalReferences": [
+        {
+          "url": "https://github.com/BurntSushi/ripgrep/tree/master/crates/grep",
+          "type": "website"
+        },
+        {
+          "url": "https://crates.io/crates/grep/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/BurntSushi/ripgrep",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/grep/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "grep@0.4.1"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2016-09-14T01:15:27Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2025-10-22T12:28:55Z"
+        },
+        {
+          "name": "ecosystems:owner_location",
+          "value": "Marlborough, MA"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "cli"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "command-line"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "command-line-tool"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "gitignore"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "grep"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "recursively-search"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "regex"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "ripgrep"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "rust"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "search"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/ignore@0.4.25",
+      "type": "library",
+      "supplier": {
+        "name": "Andrew Gallant",
+        "url": [
+          "https://burntsushi.net"
+        ]
+      },
+      "author": "Andrew Gallant",
+      "name": "ignore",
+      "version": "0.4.25",
+      "description": "A fast library for efficiently matching ignore files such as `.gitignore`\nagainst file paths.\n",
+      "licenses": [
+        {
+          "expression": "(Unlicense OR MIT)"
+        }
+      ],
+      "purl": "pkg:cargo/ignore@0.4.25",
+      "externalReferences": [
+        {
+          "url": "https://github.com/BurntSushi/ripgrep/tree/master/crates/ignore",
+          "type": "website"
+        },
+        {
+          "url": "https://crates.io/crates/ignore/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/BurntSushi/ripgrep",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/ignore/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "ignore@0.4.25"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2016-10-30T02:14:00Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2025-10-30T17:30:16Z"
+        },
+        {
+          "name": "ecosystems:owner_location",
+          "value": "Marlborough, MA"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "cli"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "command-line"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "command-line-tool"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "gitignore"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "grep"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "recursively-search"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "regex"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "ripgrep"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "rust"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "search"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/itoa@1.0.15",
+      "type": "library",
+      "name": "itoa",
+      "version": "1.0.15",
+      "description": "Fast integer primitive to string conversion",
+      "licenses": [
+        {
+          "expression": "(MIT OR Apache-2.0)"
+        }
+      ],
+      "purl": "pkg:cargo/itoa@1.0.15",
+      "externalReferences": [
+        {
+          "url": "https://crates.io/crates/itoa/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/dtolnay/itoa",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/itoa/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "itoa@1.0.15"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2016-06-25T21:50:33Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2026-03-20T00:12:37Z"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "performance"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "rust"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/jobserver@0.1.27",
+      "type": "library",
+      "supplier": {
+        "name": "The Rust Programming Language",
+        "url": [
+          "https://www.rust-lang.org"
+        ]
+      },
+      "author": "The Rust Programming Language",
+      "name": "jobserver",
+      "version": "0.1.27",
+      "description": "An implementation of the GNU Make jobserver for Rust.\n",
+      "licenses": [
+        {
+          "expression": "(MIT OR Apache-2.0)"
+        }
+      ],
+      "purl": "pkg:cargo/jobserver@0.1.27",
+      "externalReferences": [
+        {
+          "url": "https://github.com/rust-lang/jobserver-rs",
+          "type": "website"
+        },
+        {
+          "url": "https://crates.io/crates/jobserver/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/rust-lang/jobserver-rs",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/jobserver/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "jobserver@0.1.27"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2017-05-28T20:12:06Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2025-08-23T22:28:04Z"
+        },
+        {
+          "name": "ecosystems:owner_location",
+          "value": "United States of America"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/jobserver@0.1.34",
+      "type": "library",
+      "supplier": {
+        "name": "The Rust Programming Language",
+        "url": [
+          "https://www.rust-lang.org"
+        ]
+      },
+      "author": "The Rust Programming Language",
+      "name": "jobserver",
+      "version": "0.1.34",
+      "description": "An implementation of the GNU Make jobserver for Rust.\n",
+      "licenses": [
+        {
+          "expression": "(MIT OR Apache-2.0)"
+        }
+      ],
+      "purl": "pkg:cargo/jobserver@0.1.34",
+      "externalReferences": [
+        {
+          "url": "https://github.com/rust-lang/jobserver-rs",
+          "type": "website"
+        },
+        {
+          "url": "https://crates.io/crates/jobserver/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/rust-lang/jobserver-rs",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/jobserver/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "jobserver@0.1.34"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2017-05-28T20:12:06Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2025-08-23T22:28:04Z"
+        },
+        {
+          "name": "ecosystems:owner_location",
+          "value": "United States of America"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/lexopt@0.3.1",
+      "type": "library",
+      "name": "lexopt",
+      "version": "0.3.1",
+      "description": "Minimalist pedantic command line parser",
+      "licenses": [
+        {
+          "expression": "(MIT)"
+        }
+      ],
+      "purl": "pkg:cargo/lexopt@0.3.1",
+      "externalReferences": [
+        {
+          "url": "https://crates.io/crates/lexopt/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/blyxxyz/lexopt",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/lexopt/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "lexopt@0.3.1"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2021-07-16T09:43:43Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2026-02-28T22:31:39Z"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "argument-parser"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "command-line"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "getopt"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "rust"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/libc@0.2.152",
+      "type": "library",
+      "supplier": {
+        "name": "The Rust Programming Language",
+        "url": [
+          "https://www.rust-lang.org"
+        ]
+      },
+      "author": "The Rust Programming Language",
+      "name": "libc",
+      "version": "0.2.152",
+      "description": "Raw FFI bindings to platform libraries like libc.",
+      "licenses": [
+        {
+          "expression": "(MIT OR Apache-2.0)"
+        }
+      ],
+      "purl": "pkg:cargo/libc@0.2.152",
+      "externalReferences": [
+        {
+          "url": "https://crates.io/crates/libc/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/rust-lang/libc",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/libc/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "libc@0.2.152"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2015-01-15T20:22:13Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2026-03-08T07:43:56Z"
+        },
+        {
+          "name": "ecosystems:owner_location",
+          "value": "United States of America"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/libc@0.2.177",
+      "type": "library",
+      "supplier": {
+        "name": "The Rust Programming Language",
+        "url": [
+          "https://www.rust-lang.org"
+        ]
+      },
+      "author": "The Rust Programming Language",
+      "name": "libc",
+      "version": "0.2.177",
+      "description": "Raw FFI bindings to platform libraries like libc.",
+      "licenses": [
+        {
+          "expression": "(MIT OR Apache-2.0)"
+        }
+      ],
+      "purl": "pkg:cargo/libc@0.2.177",
+      "externalReferences": [
+        {
+          "url": "https://crates.io/crates/libc/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/rust-lang/libc",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/libc/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "libc@0.2.177"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2015-01-15T20:22:13Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2026-03-08T07:43:56Z"
+        },
+        {
+          "name": "ecosystems:owner_location",
+          "value": "United States of America"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/libfuzzer-sys@0.4.7",
+      "type": "library",
+      "name": "libfuzzer-sys",
+      "version": "0.4.7",
+      "description": "A wrapper around LLVM's libFuzzer runtime.",
+      "licenses": [
+        {
+          "expression": "(MIT OR Apache-2.0 OR NCSA)"
+        }
+      ],
+      "purl": "pkg:cargo/libfuzzer-sys@0.4.7",
+      "externalReferences": [
+        {
+          "url": "https://crates.io/crates/libfuzzer-sys/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/rust-fuzz/libfuzzer",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/libfuzzer-sys/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "libfuzzer-sys@0.4.7"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2019-09-10T21:47:52Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2026-02-10T16:37:59Z"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "fuzz-testing"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "fuzzing"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "libfuzzer"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "rust"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/log@0.4.28",
+      "type": "library",
+      "supplier": {
+        "name": "The Rust Programming Language",
+        "url": [
+          "https://www.rust-lang.org"
+        ]
+      },
+      "author": "The Rust Programming Language",
+      "name": "log",
+      "version": "0.4.28",
+      "description": "A lightweight logging facade for Rust\n",
+      "licenses": [
+        {
+          "expression": "(MIT OR Apache-2.0)"
+        }
+      ],
+      "purl": "pkg:cargo/log@0.4.28",
+      "externalReferences": [
+        {
+          "url": "https://crates.io/crates/log/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/rust-lang/log",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/log/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "log@0.4.28"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2014-12-13T22:10:19Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2025-12-02T22:06:36Z"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "logging"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "rust-library"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/memchr@2.7.6",
+      "type": "library",
+      "name": "memchr",
+      "version": "2.7.6",
+      "description": "Provides extremely fast (uses SIMD on x86_64, aarch64 and wasm32) routines for\n1, 2 or 3 byte search and single substring search.\n",
+      "licenses": [
+        {
+          "expression": "(Unlicense OR MIT)"
+        }
+      ],
+      "purl": "pkg:cargo/memchr@2.7.6",
+      "externalReferences": [
+        {
+          "url": "https://github.com/BurntSushi/memchr",
+          "type": "website"
+        },
+        {
+          "url": "https://crates.io/crates/memchr/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/BurntSushi/memchr",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/memchr/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "memchr@2.7.6"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2015-06-11T23:00:13Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2026-02-06T19:39:00Z"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "bytes"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "memchr"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "rabin-karp"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "rust"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "simd"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "string"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "string-searching"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "twoway"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/memmap2@0.9.9",
+      "type": "library",
+      "name": "memmap2",
+      "version": "0.9.9",
+      "description": "Cross-platform Rust API for memory-mapped file IO",
+      "licenses": [
+        {
+          "expression": "(MIT OR Apache-2.0)"
+        }
+      ],
+      "purl": "pkg:cargo/memmap2@0.9.9",
+      "externalReferences": [
+        {
+          "url": "https://crates.io/crates/memmap2/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/RazrFalcon/memmap2-rs",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/memmap2/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "memmap2@0.9.9"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2020-01-18T14:19:42Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2026-02-15T10:52:52Z"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/once_cell@1.19.0",
+      "type": "library",
+      "supplier": {
+        "name": "Alex Kladov",
+        "url": [
+          "https://matklad.github.io/"
+        ]
+      },
+      "author": "Alex Kladov",
+      "name": "once_cell",
+      "version": "1.19.0",
+      "description": "Single assignment cells and lazy values.",
+      "licenses": [
+        {
+          "expression": "(MIT OR Apache-2.0)"
+        }
+      ],
+      "purl": "pkg:cargo/once_cell@1.19.0",
+      "externalReferences": [
+        {
+          "url": "https://crates.io/crates/once_cell/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/matklad/once_cell",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/once_cell/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "once_cell@1.19.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2018-08-02T00:12:48Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2026-03-12T10:59:52Z"
+        },
+        {
+          "name": "ecosystems:owner_location",
+          "value": "Lisbon"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "lazy-evaluation"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "rust"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/pcre2-sys@0.2.10",
+      "type": "library",
+      "name": "pcre2-sys",
+      "version": "0.2.10",
+      "description": "Low level bindings to PCRE2.",
+      "licenses": [
+        {
+          "expression": "(Unlicense OR MIT)"
+        }
+      ],
+      "purl": "pkg:cargo/pcre2-sys@0.2.10",
+      "externalReferences": [
+        {
+          "url": "https://github.com/BurntSushi/rust-pcre2",
+          "type": "website"
+        },
+        {
+          "url": "https://crates.io/crates/pcre2-sys/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/BurntSushi/rust-pcre2",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/pcre2-sys/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "pcre2-sys@0.2.10"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2018-08-18T22:16:36Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2025-09-21T15:28:41Z"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/pcre2@0.2.11",
+      "type": "library",
+      "supplier": {
+        "name": "Andrew Gallant",
+        "url": [
+          "https://burntsushi.net"
+        ]
+      },
+      "author": "Andrew Gallant",
+      "name": "pcre2",
+      "version": "0.2.11",
+      "description": "High level wrapper library for PCRE2.",
+      "licenses": [
+        {
+          "expression": "(Unlicense OR MIT)"
+        }
+      ],
+      "purl": "pkg:cargo/pcre2@0.2.11",
+      "externalReferences": [
+        {
+          "url": "https://github.com/BurntSushi/rust-pcre2",
+          "type": "website"
+        },
+        {
+          "url": "https://crates.io/crates/pcre2/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/BurntSushi/rust-pcre2",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/pcre2/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "pcre2@0.2.11"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2018-08-18T22:16:54Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2025-09-25T18:28:09Z"
+        },
+        {
+          "name": "ecosystems:owner_location",
+          "value": "Marlborough, MA"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/pkg-config@0.3.32",
+      "type": "library",
+      "name": "pkg-config",
+      "version": "0.3.32",
+      "description": "A library to run the pkg-config system tool at build time in order to be used in\nCargo build scripts.\n",
+      "licenses": [
+        {
+          "expression": "(MIT OR Apache-2.0)"
+        }
+      ],
+      "purl": "pkg:cargo/pkg-config@0.3.32",
+      "externalReferences": [
+        {
+          "url": "https://crates.io/crates/pkg-config/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/rust-lang/pkg-config-rs",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/pkg-config/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "pkg-config@0.3.32"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2014-11-11T06:37:31Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2026-04-12T09:24:38Z"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/proc-macro2@1.0.101",
+      "type": "library",
+      "supplier": {
+        "name": "David Tolnay"
+      },
+      "author": "David Tolnay",
+      "name": "proc-macro2",
+      "version": "1.0.101",
+      "description": "A substitute implementation of the compiler's `proc_macro` API to decouple token-based libraries from the procedural macro use case.",
+      "licenses": [
+        {
+          "expression": "(MIT OR Apache-2.0)"
+        }
+      ],
+      "purl": "pkg:cargo/proc-macro2@1.0.101",
+      "externalReferences": [
+        {
+          "url": "https://crates.io/crates/proc-macro2/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/dtolnay/proc-macro2",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/proc-macro2/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "proc-macro2@1.0.101"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2017-07-06T01:01:58Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2026-01-21T22:08:20Z"
+        },
+        {
+          "name": "ecosystems:owner_location",
+          "value": "Redwood City, California"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/proc-macro2@1.0.78",
+      "type": "library",
+      "supplier": {
+        "name": "David Tolnay"
+      },
+      "author": "David Tolnay",
+      "name": "proc-macro2",
+      "version": "1.0.78",
+      "description": "A substitute implementation of the compiler's `proc_macro` API to decouple token-based libraries from the procedural macro use case.",
+      "licenses": [
+        {
+          "expression": "(MIT OR Apache-2.0)"
+        }
+      ],
+      "purl": "pkg:cargo/proc-macro2@1.0.78",
+      "externalReferences": [
+        {
+          "url": "https://crates.io/crates/proc-macro2/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/dtolnay/proc-macro2",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/proc-macro2/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "proc-macro2@1.0.78"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2017-07-06T01:01:58Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2026-01-21T22:08:20Z"
+        },
+        {
+          "name": "ecosystems:owner_location",
+          "value": "Redwood City, California"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/quote@1.0.35",
+      "type": "library",
+      "supplier": {
+        "name": "David Tolnay"
+      },
+      "author": "David Tolnay",
+      "name": "quote",
+      "version": "1.0.35",
+      "description": "Quasi-quoting macro quote!(...)",
+      "licenses": [
+        {
+          "expression": "(MIT OR Apache-2.0)"
+        }
+      ],
+      "purl": "pkg:cargo/quote@1.0.35",
+      "externalReferences": [
+        {
+          "url": "https://crates.io/crates/quote/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/dtolnay/quote",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/quote/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "quote@1.0.35"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2016-09-03T05:42:05Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2026-01-23T03:28:45Z"
+        },
+        {
+          "name": "ecosystems:owner_location",
+          "value": "Redwood City, California"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "proc-macro"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "rust"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "syn"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/quote@1.0.41",
+      "type": "library",
+      "supplier": {
+        "name": "David Tolnay"
+      },
+      "author": "David Tolnay",
+      "name": "quote",
+      "version": "1.0.41",
+      "description": "Quasi-quoting macro quote!(...)",
+      "licenses": [
+        {
+          "expression": "(MIT OR Apache-2.0)"
+        }
+      ],
+      "purl": "pkg:cargo/quote@1.0.41",
+      "externalReferences": [
+        {
+          "url": "https://crates.io/crates/quote/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/dtolnay/quote",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/quote/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "quote@1.0.41"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2016-09-03T05:42:05Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2026-01-23T03:28:45Z"
+        },
+        {
+          "name": "ecosystems:owner_location",
+          "value": "Redwood City, California"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "proc-macro"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "rust"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "syn"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/r-efi@5.3.0",
+      "type": "library",
+      "name": "r-efi",
+      "version": "5.3.0",
+      "description": "UEFI Reference Specification Protocol Constants and Definitions",
+      "licenses": [
+        {
+          "expression": "(MIT OR Apache-2.0 OR LGPL-2.1-or-later)"
+        }
+      ],
+      "purl": "pkg:cargo/r-efi@5.3.0",
+      "externalReferences": [
+        {
+          "url": "https://github.com/r-efi/r-efi/wiki",
+          "type": "website"
+        },
+        {
+          "url": "https://crates.io/crates/r-efi/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/r-efi/r-efi",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/r-efi/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "r-efi@5.3.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2018-12-10T12:27:07Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2026-02-03T09:53:46Z"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/regex-automata@0.4.13",
+      "type": "library",
+      "supplier": {
+        "name": "The Rust Programming Language",
+        "url": [
+          "https://www.rust-lang.org"
+        ]
+      },
+      "author": "The Rust Programming Language",
+      "name": "regex-automata",
+      "version": "0.4.13",
+      "description": "Automata construction and matching using regular expressions.",
+      "licenses": [
+        {
+          "expression": "(MIT OR Apache-2.0)"
+        }
+      ],
+      "purl": "pkg:cargo/regex-automata@0.4.13",
+      "externalReferences": [
+        {
+          "url": "https://github.com/rust-lang/regex/tree/master/regex-automata",
+          "type": "website"
+        },
+        {
+          "url": "https://crates.io/crates/regex-automata/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/rust-lang/regex",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/regex-automata/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "regex-automata@0.4.13"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2019-01-02T22:11:41Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2026-02-03T13:48:23Z"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "automata"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "automaton"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "dfa"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "nfa"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "regex"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "regex-engine"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "regex-parser"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "regex-syntax"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "regexp"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "regular-expressions"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "rust"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/regex-syntax@0.8.8",
+      "type": "library",
+      "supplier": {
+        "name": "The Rust Programming Language",
+        "url": [
+          "https://www.rust-lang.org"
+        ]
+      },
+      "author": "The Rust Programming Language",
+      "name": "regex-syntax",
+      "version": "0.8.8",
+      "description": "A regular expression parser.",
+      "licenses": [
+        {
+          "expression": "(MIT OR Apache-2.0)"
+        }
+      ],
+      "purl": "pkg:cargo/regex-syntax@0.8.8",
+      "externalReferences": [
+        {
+          "url": "https://github.com/rust-lang/regex/tree/master/regex-syntax",
+          "type": "website"
+        },
+        {
+          "url": "https://crates.io/crates/regex-syntax/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/rust-lang/regex",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/regex-syntax/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "regex-syntax@0.8.8"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2015-05-27T23:19:16Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2026-02-24T15:41:07Z"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "automata"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "automaton"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "dfa"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "nfa"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "regex"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "regex-engine"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "regex-parser"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "regex-syntax"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "regexp"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "regular-expressions"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "rust"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/regex@1.12.2",
+      "type": "library",
+      "supplier": {
+        "name": "The Rust Programming Language",
+        "url": [
+          "https://www.rust-lang.org"
+        ]
+      },
+      "author": "The Rust Programming Language",
+      "name": "regex",
+      "version": "1.12.2",
+      "description": "An implementation of regular expressions for Rust. This implementation uses\nfinite automata and guarantees linear time matching on all inputs.\n",
+      "licenses": [
+        {
+          "expression": "(MIT OR Apache-2.0)"
+        }
+      ],
+      "purl": "pkg:cargo/regex@1.12.2",
+      "externalReferences": [
+        {
+          "url": "https://github.com/rust-lang/regex",
+          "type": "website"
+        },
+        {
+          "url": "https://crates.io/crates/regex/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/rust-lang/regex",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/regex/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "regex@1.12.2"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2014-12-13T22:10:11Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2026-02-03T13:48:35Z"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "automata"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "automaton"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "dfa"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "nfa"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "regex"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "regex-engine"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "regex-parser"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "regex-syntax"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "regexp"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "regular-expressions"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "rust"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/ripgrep@15.1.0",
+      "type": "library",
+      "supplier": {
+        "name": "Andrew Gallant",
+        "url": [
+          "https://burntsushi.net"
+        ]
+      },
+      "author": "Andrew Gallant",
+      "name": "ripgrep",
+      "version": "15.1.0",
+      "description": "ripgrep is a line-oriented search tool that recursively searches the current\ndirectory for a regex pattern while respecting gitignore rules. ripgrep has\nfirst class support on Windows, macOS and Linux.\n",
+      "licenses": [
+        {
+          "expression": "(Unlicense OR MIT)"
+        }
+      ],
+      "purl": "pkg:cargo/ripgrep@15.1.0",
+      "externalReferences": [
+        {
+          "url": "https://github.com/BurntSushi/ripgrep",
+          "type": "website"
+        },
+        {
+          "url": "https://crates.io/crates/ripgrep/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/BurntSushi/ripgrep",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/ripgrep/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "ripgrep@15.1.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2016-09-14T01:16:59Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2025-10-22T13:00:06Z"
+        },
+        {
+          "name": "ecosystems:owner_location",
+          "value": "Marlborough, MA"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "cli"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "command-line"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "command-line-tool"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "gitignore"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "grep"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "recursively-search"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "regex"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "ripgrep"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "rust"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "search"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/ryu@1.0.20",
+      "type": "library",
+      "supplier": {
+        "name": "David Tolnay"
+      },
+      "author": "David Tolnay",
+      "name": "ryu",
+      "version": "1.0.20",
+      "description": "Fast floating point to string conversion",
+      "licenses": [
+        {
+          "expression": "(Apache-2.0 OR BSL-1.0)"
+        }
+      ],
+      "purl": "pkg:cargo/ryu@1.0.20",
+      "externalReferences": [
+        {
+          "url": "https://crates.io/crates/ryu/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/dtolnay/ryu",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/ryu/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "ryu@1.0.20"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2018-07-28T17:12:43Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2026-02-08T20:34:03Z"
+        },
+        {
+          "name": "ecosystems:owner_location",
+          "value": "Redwood City, California"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/same-file@1.0.6",
+      "type": "library",
+      "name": "same-file",
+      "version": "1.0.6",
+      "description": "A simple crate for determining whether two file paths point to the same file.\n",
+      "licenses": [
+        {
+          "expression": "(Unlicense OR MIT)"
+        }
+      ],
+      "purl": "pkg:cargo/same-file@1.0.6",
+      "externalReferences": [
+        {
+          "url": "https://github.com/BurntSushi/same-file",
+          "type": "website"
+        },
+        {
+          "url": "https://crates.io/crates/same-file/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/BurntSushi/same-file",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/same-file/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "same-file@1.0.6"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2017-01-08T23:00:41Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2020-01-11T17:02:30Z"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/serde@1.0.228",
+      "type": "library",
+      "supplier": {
+        "name": "serde-rs",
+        "url": [
+          "https://serde.rs"
+        ]
+      },
+      "author": "serde-rs",
+      "name": "serde",
+      "version": "1.0.228",
+      "description": "A generic serialization/deserialization framework",
+      "licenses": [
+        {
+          "expression": "(MIT OR Apache-2.0)"
+        }
+      ],
+      "purl": "pkg:cargo/serde@1.0.228",
+      "externalReferences": [
+        {
+          "url": "https://serde.rs",
+          "type": "website"
+        },
+        {
+          "url": "https://crates.io/crates/serde/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/serde-rs/serde",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/serde/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "serde@1.0.228"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2014-12-05T20:20:39Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2025-09-27T16:51:35Z"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "derive"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "no-std"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "rust"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "serde"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/serde_core@1.0.228",
+      "type": "library",
+      "supplier": {
+        "name": "serde-rs",
+        "url": [
+          "https://serde.rs"
+        ]
+      },
+      "author": "serde-rs",
+      "name": "serde_core",
+      "version": "1.0.228",
+      "description": "Serde traits only, with no support for derive -- use the `serde` crate instead",
+      "licenses": [
+        {
+          "expression": "(MIT OR Apache-2.0)"
+        }
+      ],
+      "purl": "pkg:cargo/serde_core@1.0.228",
+      "externalReferences": [
+        {
+          "url": "https://serde.rs",
+          "type": "website"
+        },
+        {
+          "url": "https://crates.io/crates/serde_core/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/serde-rs/serde",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/serde_core/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "serde_core@1.0.228"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2025-09-13T21:46:48Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2025-09-27T16:51:25Z"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "derive"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "no-std"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "rust"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "serde"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/serde_derive@1.0.228",
+      "type": "library",
+      "supplier": {
+        "name": "serde-rs",
+        "url": [
+          "https://serde.rs"
+        ]
+      },
+      "author": "serde-rs",
+      "name": "serde_derive",
+      "version": "1.0.228",
+      "description": "Macros 1.1 implementation of #[derive(Serialize, Deserialize)]",
+      "licenses": [
+        {
+          "expression": "(MIT OR Apache-2.0)"
+        }
+      ],
+      "purl": "pkg:cargo/serde_derive@1.0.228",
+      "externalReferences": [
+        {
+          "url": "https://serde.rs",
+          "type": "website"
+        },
+        {
+          "url": "https://crates.io/crates/serde_derive/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/serde-rs/serde",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/serde_derive/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "serde_derive@1.0.228"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2016-08-29T05:22:31Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2025-09-27T16:51:16Z"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "derive"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "no-std"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "rust"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "serde"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/serde_json@1.0.145",
+      "type": "library",
+      "supplier": {
+        "name": "serde-rs",
+        "url": [
+          "https://serde.rs"
+        ]
+      },
+      "author": "serde-rs",
+      "name": "serde_json",
+      "version": "1.0.145",
+      "description": "A JSON serialization file format",
+      "licenses": [
+        {
+          "expression": "(MIT OR Apache-2.0)"
+        }
+      ],
+      "purl": "pkg:cargo/serde_json@1.0.145",
+      "externalReferences": [
+        {
+          "url": "https://crates.io/crates/serde_json/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/serde-rs/json",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/serde_json/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "serde_json@1.0.145"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2015-08-07T19:04:18Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2026-05-21T20:26:09Z"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "json"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "rust"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "serde"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/shlex@1.3.0",
+      "type": "library",
+      "name": "shlex",
+      "version": "1.3.0",
+      "description": "Split a string into shell words, like Python's shlex.",
+      "licenses": [
+        {
+          "expression": "(MIT OR Apache-2.0)"
+        }
+      ],
+      "purl": "pkg:cargo/shlex@1.3.0",
+      "externalReferences": [
+        {
+          "url": "https://crates.io/crates/shlex/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/comex/rust-shlex",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/shlex/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "shlex@1.3.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2015-06-22T23:35:40Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2026-05-17T18:56:12Z"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/syn@2.0.107",
+      "type": "library",
+      "supplier": {
+        "name": "David Tolnay"
+      },
+      "author": "David Tolnay",
+      "name": "syn",
+      "version": "2.0.107",
+      "description": "Parser for Rust source code",
+      "licenses": [
+        {
+          "expression": "(MIT OR Apache-2.0)"
+        }
+      ],
+      "purl": "pkg:cargo/syn@2.0.107",
+      "externalReferences": [
+        {
+          "url": "https://crates.io/crates/syn/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/dtolnay/syn",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/syn/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "syn@2.0.107"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2016-09-07T15:22:40Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2026-01-07T02:35:57Z"
+        },
+        {
+          "name": "ecosystems:owner_location",
+          "value": "Redwood City, California"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "proc-macro"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/syn@2.0.48",
+      "type": "library",
+      "supplier": {
+        "name": "David Tolnay"
+      },
+      "author": "David Tolnay",
+      "name": "syn",
+      "version": "2.0.48",
+      "description": "Parser for Rust source code",
+      "licenses": [
+        {
+          "expression": "(MIT OR Apache-2.0)"
+        }
+      ],
+      "purl": "pkg:cargo/syn@2.0.48",
+      "externalReferences": [
+        {
+          "url": "https://crates.io/crates/syn/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/dtolnay/syn",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/syn/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "syn@2.0.48"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2016-09-07T15:22:40Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2026-01-07T02:35:57Z"
+        },
+        {
+          "name": "ecosystems:owner_location",
+          "value": "Redwood City, California"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "proc-macro"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/termcolor@1.4.1",
+      "type": "library",
+      "name": "termcolor",
+      "version": "1.4.1",
+      "description": "A simple cross platform library for writing colored text to a terminal.\n",
+      "licenses": [
+        {
+          "expression": "(Unlicense OR MIT)"
+        }
+      ],
+      "purl": "pkg:cargo/termcolor@1.4.1",
+      "externalReferences": [
+        {
+          "url": "https://github.com/BurntSushi/termcolor",
+          "type": "website"
+        },
+        {
+          "url": "https://crates.io/crates/termcolor/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/BurntSushi/termcolor",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/termcolor/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "termcolor@1.4.1"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2016-11-20T20:45:01Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2024-01-10T12:40:32Z"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/textwrap@0.16.2",
+      "type": "library",
+      "name": "textwrap",
+      "version": "0.16.2",
+      "description": "Library for word wrapping, indenting, and dedenting strings. Has optional support for Unicode and emojis as well as machine hyphenation.",
+      "licenses": [
+        {
+          "expression": "(MIT)"
+        }
+      ],
+      "purl": "pkg:cargo/textwrap@0.16.2",
+      "externalReferences": [
+        {
+          "url": "https://crates.io/crates/textwrap/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/mgeisler/textwrap",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/textwrap/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "textwrap@0.16.2"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2016-12-17T01:34:45Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2025-03-03T17:01:53Z"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "formatting"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "hyphenation"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "rust"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "text"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "textwrap"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "unicode"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "wrapping"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/tikv-jemalloc-sys@0.6.1%2B5.3.0-1-ge13ca993e8ccb9ba9847cc330696e02839f328f7",
+      "type": "library",
+      "name": "tikv-jemalloc-sys",
+      "version": "0.6.1+5.3.0-1-ge13ca993e8ccb9ba9847cc330696e02839f328f7",
+      "description": "Rust FFI bindings to jemalloc\n",
+      "licenses": [
+        {
+          "expression": "(MIT OR Apache-2.0)"
+        }
+      ],
+      "purl": "pkg:cargo/tikv-jemalloc-sys@0.6.1%2B5.3.0-1-ge13ca993e8ccb9ba9847cc330696e02839f328f7",
+      "externalReferences": [
+        {
+          "url": "https://github.com/tikv/jemallocator",
+          "type": "website"
+        },
+        {
+          "url": "https://crates.io/crates/tikv-jemalloc-sys/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/tikv/jemallocator",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/tikv-jemalloc-sys/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "tikv-jemalloc-sys@0.6.1+5.3.0-1-ge13ca993e8ccb9ba9847cc330696e02839f328f7"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2020-07-21T11:43:42Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2025-10-16T17:25:57Z"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/tikv-jemallocator@0.6.1",
+      "type": "library",
+      "name": "tikv-jemallocator",
+      "version": "0.6.1",
+      "description": "A Rust allocator backed by jemalloc\n",
+      "licenses": [
+        {
+          "expression": "(MIT OR Apache-2.0)"
+        }
+      ],
+      "purl": "pkg:cargo/tikv-jemallocator@0.6.1",
+      "externalReferences": [
+        {
+          "url": "https://github.com/tikv/jemallocator",
+          "type": "website"
+        },
+        {
+          "url": "https://crates.io/crates/tikv-jemallocator/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/tikv/jemallocator",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/tikv-jemallocator/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "tikv-jemallocator@0.6.1"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2020-07-21T11:46:51Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2025-10-16T17:33:32Z"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/unicode-ident@1.0.12",
+      "type": "library",
+      "supplier": {
+        "name": "David Tolnay"
+      },
+      "author": "David Tolnay",
+      "name": "unicode-ident",
+      "version": "1.0.12",
+      "description": "Determine whether characters have the XID_Start or XID_Continue properties according to Unicode Standard Annex #31",
+      "licenses": [
+        {
+          "expression": "(MIT OR Apache-2.0 OR Unicode-TOU)"
+        }
+      ],
+      "purl": "pkg:cargo/unicode-ident@1.0.12",
+      "externalReferences": [
+        {
+          "url": "https://crates.io/crates/unicode-ident/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/dtolnay/unicode-ident",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/unicode-ident/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "unicode-ident@1.0.12"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2021-10-02T05:15:24Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2026-02-16T02:46:44Z"
+        },
+        {
+          "name": "ecosystems:owner_location",
+          "value": "Redwood City, California"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/unicode-ident@1.0.20",
+      "type": "library",
+      "supplier": {
+        "name": "David Tolnay"
+      },
+      "author": "David Tolnay",
+      "name": "unicode-ident",
+      "version": "1.0.20",
+      "description": "Determine whether characters have the XID_Start or XID_Continue properties according to Unicode Standard Annex #31",
+      "licenses": [
+        {
+          "expression": "(MIT OR Apache-2.0 OR Unicode-TOU)"
+        }
+      ],
+      "purl": "pkg:cargo/unicode-ident@1.0.20",
+      "externalReferences": [
+        {
+          "url": "https://crates.io/crates/unicode-ident/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/dtolnay/unicode-ident",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/unicode-ident/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "unicode-ident@1.0.20"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2021-10-02T05:15:24Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2026-02-16T02:46:44Z"
+        },
+        {
+          "name": "ecosystems:owner_location",
+          "value": "Redwood City, California"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/walkdir@2.5.0",
+      "type": "library",
+      "supplier": {
+        "name": "Andrew Gallant",
+        "url": [
+          "https://burntsushi.net"
+        ]
+      },
+      "author": "Andrew Gallant",
+      "name": "walkdir",
+      "version": "2.5.0",
+      "description": "Recursively walk a directory.",
+      "licenses": [
+        {
+          "expression": "(Unlicense OR MIT)"
+        }
+      ],
+      "purl": "pkg:cargo/walkdir@2.5.0",
+      "externalReferences": [
+        {
+          "url": "https://github.com/BurntSushi/walkdir",
+          "type": "website"
+        },
+        {
+          "url": "https://crates.io/crates/walkdir/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/BurntSushi/walkdir",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/walkdir/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "walkdir@2.5.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2015-09-27T05:01:40Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2024-03-01T17:55:09Z"
+        },
+        {
+          "name": "ecosystems:owner_location",
+          "value": "Marlborough, MA"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/wasip2@1.0.1%2Bwasi-0.2.4",
+      "type": "library",
+      "name": "wasip2",
+      "version": "1.0.1+wasi-0.2.4",
+      "description": "WASIp2 API bindings for Rust",
+      "licenses": [
+        {
+          "expression": "(Apache-2.0 OR MIT)"
+        }
+      ],
+      "purl": "pkg:cargo/wasip2@1.0.1%2Bwasi-0.2.4",
+      "externalReferences": [
+        {
+          "url": "https://crates.io/crates/wasip2/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/bytecodealliance/wasi-rs",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/wasip2/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "wasip2@1.0.1+wasi-0.2.4"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2025-09-09T20:06:40Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2026-04-17T22:17:32Z"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "rust"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "wasi"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/winapi-util@0.1.11",
+      "type": "library",
+      "supplier": {
+        "name": "Andrew Gallant",
+        "url": [
+          "https://burntsushi.net"
+        ]
+      },
+      "author": "Andrew Gallant",
+      "name": "winapi-util",
+      "version": "0.1.11",
+      "description": "A dumping ground for high level safe wrappers over windows-sys.",
+      "licenses": [
+        {
+          "expression": "(Unlicense OR MIT)"
+        }
+      ],
+      "purl": "pkg:cargo/winapi-util@0.1.11",
+      "externalReferences": [
+        {
+          "url": "https://github.com/BurntSushi/winapi-util",
+          "type": "website"
+        },
+        {
+          "url": "https://crates.io/crates/winapi-util/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/BurntSushi/winapi-util",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/winapi-util/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "winapi-util@0.1.11"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2018-08-25T02:49:16Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2025-09-07T12:24:31Z"
+        },
+        {
+          "name": "ecosystems:owner_location",
+          "value": "Marlborough, MA"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/windows-link@0.2.1",
+      "type": "library",
+      "supplier": {
+        "name": "Microsoft",
+        "url": [
+          "https://opensource.microsoft.com"
+        ]
+      },
+      "author": "Microsoft",
+      "name": "windows-link",
+      "version": "0.2.1",
+      "description": "Linking for Windows",
+      "licenses": [
+        {
+          "expression": "(MIT OR Apache-2.0)"
+        }
+      ],
+      "purl": "pkg:cargo/windows-link@0.2.1",
+      "externalReferences": [
+        {
+          "url": "https://crates.io/crates/windows-link/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/microsoft/windows-rs",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/windows-link/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "windows-link@0.2.1"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2024-07-17T14:18:37Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2025-10-06T17:35:08Z"
+        },
+        {
+          "name": "ecosystems:owner_location",
+          "value": "Redmond, WA"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "rust"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "windows"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/windows-sys@0.61.2",
+      "type": "library",
+      "supplier": {
+        "name": "Microsoft",
+        "url": [
+          "https://opensource.microsoft.com"
+        ]
+      },
+      "author": "Microsoft",
+      "name": "windows-sys",
+      "version": "0.61.2",
+      "description": "Rust for Windows",
+      "licenses": [
+        {
+          "expression": "(MIT OR Apache-2.0)"
+        }
+      ],
+      "purl": "pkg:cargo/windows-sys@0.61.2",
+      "externalReferences": [
+        {
+          "url": "https://crates.io/crates/windows-sys/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/microsoft/windows-rs",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/windows-sys/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "windows-sys@0.61.2"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2021-10-18T14:47:07Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2025-10-06T19:18:30Z"
+        },
+        {
+          "name": "ecosystems:owner_location",
+          "value": "Redmond, WA"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "rust"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "windows"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:cargo/wit-bindgen@0.46.0",
+      "type": "library",
+      "name": "wit-bindgen",
+      "version": "0.46.0",
+      "description": "Rust bindings generator and runtime support for WIT and the component model.\nUsed when compiling Rust programs to the component model.\n",
+      "licenses": [
+        {
+          "expression": "(Apache-2.0 OR MIT)"
+        }
+      ],
+      "purl": "pkg:cargo/wit-bindgen@0.46.0",
+      "externalReferences": [
+        {
+          "url": "https://github.com/bytecodealliance/wit-bindgen",
+          "type": "website"
+        },
+        {
+          "url": "https://crates.io/crates/wit-bindgen/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/bytecodealliance/wit-bindgen",
+          "type": "vcs"
+        },
+        {
+          "url": "https://docs.rs/wit-bindgen/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "wit-bindgen@0.46.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "cargo"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2021-11-16T19:50:30Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2026-04-17T17:49:55Z"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "interface-types"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "module-linking"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "rust"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "wasi"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "wasmtime"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "webassembly"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "189af57a-6f0a-48b1-9ed3-be4dd6b5848a",
+      "dependsOn": [
+        "cd7bea61-2cc9-4eb5-962c-3475dfbe65e6",
+        "f6fa2953-c173-48ca-9e39-64ba4b443673"
+      ]
+    },
+    {
+      "ref": "cd7bea61-2cc9-4eb5-962c-3475dfbe65e6",
+      "dependsOn": [
+        "pkg:cargo/fuzz@0.0.1"
+      ]
+    },
+    {
+      "ref": "f6fa2953-c173-48ca-9e39-64ba4b443673",
+      "dependsOn": [
+        "pkg:cargo/ripgrep@15.1.0"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/aho-corasick@1.1.3",
+      "dependsOn": [
+        "pkg:cargo/memchr@2.7.6"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/anyhow@1.0.100",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/arbitrary@1.3.2",
+      "dependsOn": [
+        "pkg:cargo/derive_arbitrary@1.3.2"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/arbitrary@1.4.2",
+      "dependsOn": [
+        "pkg:cargo/derive_arbitrary@1.4.2"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/bstr@1.12.0",
+      "dependsOn": [
+        "pkg:cargo/memchr@2.7.6",
+        "pkg:cargo/regex-automata@0.4.13",
+        "pkg:cargo/serde@1.0.228"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/cc@1.0.83",
+      "dependsOn": [
+        "pkg:cargo/jobserver@0.1.27",
+        "pkg:cargo/libc@0.2.152"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/cc@1.2.41",
+      "dependsOn": [
+        "pkg:cargo/find-msvc-tools@0.1.4",
+        "pkg:cargo/jobserver@0.1.34",
+        "pkg:cargo/libc@0.2.177",
+        "pkg:cargo/shlex@1.3.0"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/cfg-if@1.0.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/crossbeam-channel@0.5.15",
+      "dependsOn": [
+        "pkg:cargo/crossbeam-utils@0.8.21"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/crossbeam-deque@0.8.6",
+      "dependsOn": [
+        "pkg:cargo/crossbeam-epoch@0.9.18",
+        "pkg:cargo/crossbeam-utils@0.8.21"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/crossbeam-epoch@0.9.18",
+      "dependsOn": [
+        "pkg:cargo/crossbeam-utils@0.8.21"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/crossbeam-utils@0.8.21",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/derive_arbitrary@1.3.2",
+      "dependsOn": [
+        "pkg:cargo/proc-macro2@1.0.78",
+        "pkg:cargo/quote@1.0.35",
+        "pkg:cargo/syn@2.0.48"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/derive_arbitrary@1.4.2",
+      "dependsOn": [
+        "pkg:cargo/proc-macro2@1.0.101",
+        "pkg:cargo/quote@1.0.41",
+        "pkg:cargo/syn@2.0.107"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/encoding_rs@0.8.35",
+      "dependsOn": [
+        "pkg:cargo/cfg-if@1.0.4"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/encoding_rs_io@0.1.7",
+      "dependsOn": [
+        "pkg:cargo/encoding_rs@0.8.35"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/find-msvc-tools@0.1.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/fuzz@0.0.1",
+      "dependsOn": [
+        "pkg:cargo/libfuzzer-sys@0.4.7"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/getrandom@0.3.4",
+      "dependsOn": [
+        "pkg:cargo/cfg-if@1.0.4",
+        "pkg:cargo/libc@0.2.177",
+        "pkg:cargo/r-efi@5.3.0",
+        "pkg:cargo/wasip2@1.0.1%2Bwasi-0.2.4"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/glob@0.3.3",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/globset@0.4.18",
+      "dependsOn": [
+        "pkg:cargo/aho-corasick@1.1.3",
+        "pkg:cargo/arbitrary@1.4.2",
+        "pkg:cargo/bstr@1.12.0",
+        "pkg:cargo/glob@0.3.3",
+        "pkg:cargo/log@0.4.28",
+        "pkg:cargo/regex-automata@0.4.13",
+        "pkg:cargo/regex-syntax@0.8.8",
+        "pkg:cargo/serde@1.0.228",
+        "pkg:cargo/serde_json@1.0.145"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/grep-cli@0.1.12",
+      "dependsOn": [
+        "pkg:cargo/bstr@1.12.0",
+        "pkg:cargo/globset@0.4.18",
+        "pkg:cargo/libc@0.2.177",
+        "pkg:cargo/log@0.4.28",
+        "pkg:cargo/termcolor@1.4.1",
+        "pkg:cargo/winapi-util@0.1.11"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/grep-matcher@0.1.8",
+      "dependsOn": [
+        "pkg:cargo/memchr@2.7.6",
+        "pkg:cargo/regex@1.12.2"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/grep-pcre2@0.1.9",
+      "dependsOn": [
+        "pkg:cargo/grep-matcher@0.1.8",
+        "pkg:cargo/log@0.4.28",
+        "pkg:cargo/pcre2@0.2.11"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/grep-printer@0.3.1",
+      "dependsOn": [
+        "pkg:cargo/bstr@1.12.0",
+        "pkg:cargo/grep-matcher@0.1.8",
+        "pkg:cargo/grep-regex@0.1.14",
+        "pkg:cargo/grep-searcher@0.1.16",
+        "pkg:cargo/log@0.4.28",
+        "pkg:cargo/serde@1.0.228",
+        "pkg:cargo/serde_json@1.0.145",
+        "pkg:cargo/termcolor@1.4.1"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/grep-regex@0.1.14",
+      "dependsOn": [
+        "pkg:cargo/bstr@1.12.0",
+        "pkg:cargo/grep-matcher@0.1.8",
+        "pkg:cargo/log@0.4.28",
+        "pkg:cargo/regex-automata@0.4.13",
+        "pkg:cargo/regex-syntax@0.8.8"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/grep-searcher@0.1.16",
+      "dependsOn": [
+        "pkg:cargo/bstr@1.12.0",
+        "pkg:cargo/encoding_rs@0.8.35",
+        "pkg:cargo/encoding_rs_io@0.1.7",
+        "pkg:cargo/grep-matcher@0.1.8",
+        "pkg:cargo/grep-regex@0.1.14",
+        "pkg:cargo/log@0.4.28",
+        "pkg:cargo/memchr@2.7.6",
+        "pkg:cargo/memmap2@0.9.9",
+        "pkg:cargo/regex@1.12.2"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/grep@0.4.1",
+      "dependsOn": [
+        "pkg:cargo/grep-cli@0.1.12",
+        "pkg:cargo/grep-matcher@0.1.8",
+        "pkg:cargo/grep-pcre2@0.1.9",
+        "pkg:cargo/grep-printer@0.3.1",
+        "pkg:cargo/grep-regex@0.1.14",
+        "pkg:cargo/grep-searcher@0.1.16",
+        "pkg:cargo/termcolor@1.4.1",
+        "pkg:cargo/walkdir@2.5.0"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/ignore@0.4.25",
+      "dependsOn": [
+        "pkg:cargo/bstr@1.12.0",
+        "pkg:cargo/crossbeam-channel@0.5.15",
+        "pkg:cargo/crossbeam-deque@0.8.6",
+        "pkg:cargo/globset@0.4.18",
+        "pkg:cargo/log@0.4.28",
+        "pkg:cargo/memchr@2.7.6",
+        "pkg:cargo/regex-automata@0.4.13",
+        "pkg:cargo/same-file@1.0.6",
+        "pkg:cargo/walkdir@2.5.0",
+        "pkg:cargo/winapi-util@0.1.11"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/itoa@1.0.15",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/jobserver@0.1.27",
+      "dependsOn": [
+        "pkg:cargo/libc@0.2.152"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/jobserver@0.1.34",
+      "dependsOn": [
+        "pkg:cargo/getrandom@0.3.4",
+        "pkg:cargo/libc@0.2.177"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/lexopt@0.3.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/libc@0.2.152",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/libc@0.2.177",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/libfuzzer-sys@0.4.7",
+      "dependsOn": [
+        "pkg:cargo/arbitrary@1.3.2",
+        "pkg:cargo/cc@1.0.83",
+        "pkg:cargo/once_cell@1.19.0"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/log@0.4.28",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/memchr@2.7.6",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/memmap2@0.9.9",
+      "dependsOn": [
+        "pkg:cargo/libc@0.2.177"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/once_cell@1.19.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/pcre2-sys@0.2.10",
+      "dependsOn": [
+        "pkg:cargo/cc@1.2.41",
+        "pkg:cargo/libc@0.2.177",
+        "pkg:cargo/pkg-config@0.3.32"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/pcre2@0.2.11",
+      "dependsOn": [
+        "pkg:cargo/libc@0.2.177",
+        "pkg:cargo/log@0.4.28",
+        "pkg:cargo/pcre2-sys@0.2.10"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/pkg-config@0.3.32",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/proc-macro2@1.0.101",
+      "dependsOn": [
+        "pkg:cargo/unicode-ident@1.0.20"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/proc-macro2@1.0.78",
+      "dependsOn": [
+        "pkg:cargo/unicode-ident@1.0.12"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/quote@1.0.35",
+      "dependsOn": [
+        "pkg:cargo/proc-macro2@1.0.78"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/quote@1.0.41",
+      "dependsOn": [
+        "pkg:cargo/proc-macro2@1.0.101"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/r-efi@5.3.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/regex-automata@0.4.13",
+      "dependsOn": [
+        "pkg:cargo/aho-corasick@1.1.3",
+        "pkg:cargo/memchr@2.7.6",
+        "pkg:cargo/regex-syntax@0.8.8"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/regex-syntax@0.8.8",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/regex@1.12.2",
+      "dependsOn": [
+        "pkg:cargo/aho-corasick@1.1.3",
+        "pkg:cargo/memchr@2.7.6",
+        "pkg:cargo/regex-automata@0.4.13",
+        "pkg:cargo/regex-syntax@0.8.8"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/ripgrep@15.1.0",
+      "dependsOn": [
+        "pkg:cargo/anyhow@1.0.100",
+        "pkg:cargo/bstr@1.12.0",
+        "pkg:cargo/grep@0.4.1",
+        "pkg:cargo/ignore@0.4.25",
+        "pkg:cargo/lexopt@0.3.1",
+        "pkg:cargo/log@0.4.28",
+        "pkg:cargo/serde@1.0.228",
+        "pkg:cargo/serde_derive@1.0.228",
+        "pkg:cargo/serde_json@1.0.145",
+        "pkg:cargo/termcolor@1.4.1",
+        "pkg:cargo/textwrap@0.16.2",
+        "pkg:cargo/tikv-jemallocator@0.6.1",
+        "pkg:cargo/walkdir@2.5.0"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/ryu@1.0.20",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/same-file@1.0.6",
+      "dependsOn": [
+        "pkg:cargo/winapi-util@0.1.11"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/serde@1.0.228",
+      "dependsOn": [
+        "pkg:cargo/serde_core@1.0.228"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/serde_core@1.0.228",
+      "dependsOn": [
+        "pkg:cargo/serde_derive@1.0.228"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/serde_derive@1.0.228",
+      "dependsOn": [
+        "pkg:cargo/proc-macro2@1.0.101",
+        "pkg:cargo/quote@1.0.41",
+        "pkg:cargo/syn@2.0.107"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/serde_json@1.0.145",
+      "dependsOn": [
+        "pkg:cargo/itoa@1.0.15",
+        "pkg:cargo/memchr@2.7.6",
+        "pkg:cargo/ryu@1.0.20",
+        "pkg:cargo/serde@1.0.228",
+        "pkg:cargo/serde_core@1.0.228"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/shlex@1.3.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/syn@2.0.107",
+      "dependsOn": [
+        "pkg:cargo/proc-macro2@1.0.101",
+        "pkg:cargo/quote@1.0.41",
+        "pkg:cargo/unicode-ident@1.0.20"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/syn@2.0.48",
+      "dependsOn": [
+        "pkg:cargo/proc-macro2@1.0.78",
+        "pkg:cargo/quote@1.0.35",
+        "pkg:cargo/unicode-ident@1.0.12"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/termcolor@1.4.1",
+      "dependsOn": [
+        "pkg:cargo/winapi-util@0.1.11"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/textwrap@0.16.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/tikv-jemalloc-sys@0.6.1%2B5.3.0-1-ge13ca993e8ccb9ba9847cc330696e02839f328f7",
+      "dependsOn": [
+        "pkg:cargo/cc@1.2.41",
+        "pkg:cargo/libc@0.2.177"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/tikv-jemallocator@0.6.1",
+      "dependsOn": [
+        "pkg:cargo/libc@0.2.177",
+        "pkg:cargo/tikv-jemalloc-sys@0.6.1%2B5.3.0-1-ge13ca993e8ccb9ba9847cc330696e02839f328f7"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/unicode-ident@1.0.12",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/unicode-ident@1.0.20",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/walkdir@2.5.0",
+      "dependsOn": [
+        "pkg:cargo/same-file@1.0.6",
+        "pkg:cargo/winapi-util@0.1.11"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/wasip2@1.0.1%2Bwasi-0.2.4",
+      "dependsOn": [
+        "pkg:cargo/wit-bindgen@0.46.0"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/winapi-util@0.1.11",
+      "dependsOn": [
+        "pkg:cargo/windows-sys@0.61.2"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/windows-link@0.2.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:cargo/windows-sys@0.61.2",
+      "dependsOn": [
+        "pkg:cargo/windows-link@0.2.1"
+      ]
+    },
+    {
+      "ref": "pkg:cargo/wit-bindgen@0.46.0",
+      "dependsOn": []
+    }
+  ],
+  "vulnerabilities": []
+}

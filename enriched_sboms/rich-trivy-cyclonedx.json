@@ -1,0 +1,2030 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:a645a8da-7757-4b78-963e-ef3e6e0306fd",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-05-21T12:40:56+00:00",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "manufacturer": {
+            "name": "Aqua Security Software Ltd."
+          },
+          "group": "aquasecurity",
+          "name": "trivy",
+          "version": "0.70.0"
+        }
+      ]
+    },
+    "component": {
+      "bom-ref": "8ed4be37-785f-4c87-a89e-1a4cebb57587",
+      "type": "application",
+      "name": "repos/rich",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:SchemaVersion",
+          "value": "2"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "bom-ref": "0ad50503-4f2f-4b62-a821-c80fec08c861",
+      "type": "application",
+      "name": "docs/requirements.txt",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pip"
+        }
+      ]
+    },
+    {
+      "bom-ref": "c2c926d5-26c5-4e2d-8140-b430ac273a10",
+      "type": "application",
+      "name": "poetry.lock",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "poetry"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/alabaster@1.0.0",
+      "type": "library",
+      "supplier": {
+        "name": "Sphinx",
+        "url": [
+          "https://www.sphinx-doc.org"
+        ]
+      },
+      "author": "Sphinx",
+      "name": "alabaster",
+      "version": "1.0.0",
+      "description": "A light, configurable Sphinx theme",
+      "licenses": [
+        {
+          "expression": "(BSD-3-Clause)"
+        }
+      ],
+      "purl": "pkg:pypi/alabaster@1.0.0",
+      "externalReferences": [
+        {
+          "url": "https://alabaster.readthedocs.io/",
+          "type": "website"
+        },
+        {
+          "url": "https://pypi.org/project/alabaster/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/sphinx-doc/alabaster",
+          "type": "vcs"
+        },
+        {
+          "url": "https://alabaster.readthedocs.io/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pip"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2023-08-20T14:40:34Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2024-07-26T18:15:02Z"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/appnope@0.1.4",
+      "type": "library",
+      "name": "appnope",
+      "version": "0.1.4",
+      "description": "Disable App Nap on macOS >= 10.9",
+      "licenses": [
+        {
+          "expression": "(BSD-3-Clause)"
+        }
+      ],
+      "purl": "pkg:pypi/appnope@0.1.4",
+      "externalReferences": [
+        {
+          "url": "http://github.com/minrk/appnope",
+          "type": "website"
+        },
+        {
+          "url": "https://pypi.org/project/appnope/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/minrk/appnope",
+          "type": "vcs"
+        },
+        {
+          "url": "https://appnope.readthedocs.io/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "appnope@0.1.4"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "poetry"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2013-10-29T05:52:37Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2024-02-06T09:43:09Z"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/asttokens@3.0.0",
+      "type": "library",
+      "supplier": {
+        "name": "Grist Labs",
+        "url": [
+          "getgrist.com"
+        ]
+      },
+      "author": "Grist Labs",
+      "name": "asttokens",
+      "version": "3.0.0",
+      "description": "Annotate AST trees with source code positions",
+      "licenses": [
+        {
+          "expression": "(Apache-2.0)"
+        }
+      ],
+      "purl": "pkg:pypi/asttokens@3.0.0",
+      "externalReferences": [
+        {
+          "url": "https://github.com/gristlabs/asttokens",
+          "type": "website"
+        },
+        {
+          "url": "https://pypi.org/project/asttokens/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/gristlabs/asttokens",
+          "type": "vcs"
+        },
+        {
+          "url": "https://asttokens.readthedocs.io/en/latest/index.html",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "asttokens@3.0.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "poetry"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2016-12-10T06:57:46Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2025-11-15T16:43:16Z"
+        },
+        {
+          "name": "ecosystems:owner_location",
+          "value": "New York, NY, USA"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/backcall@0.2.0",
+      "type": "library",
+      "supplier": {
+        "name": "Thomas Kluyver"
+      },
+      "author": "Thomas Kluyver",
+      "name": "backcall",
+      "version": "0.2.0",
+      "description": "Specifications for callback functions passed in to an API",
+      "licenses": [
+        {
+          "expression": "(BSD-3-Clause)"
+        }
+      ],
+      "purl": "pkg:pypi/backcall@0.2.0",
+      "externalReferences": [
+        {
+          "url": "https://github.com/takluyver/backcall",
+          "type": "website"
+        },
+        {
+          "url": "https://pypi.org/project/backcall/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/takluyver/backcall",
+          "type": "vcs"
+        },
+        {
+          "url": "https://backcall.readthedocs.io/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "backcall@0.2.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "poetry"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2014-02-13T23:14:12Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2020-06-09T15:11:30Z"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/colorama@0.4.6",
+      "type": "library",
+      "supplier": {
+        "name": "Jonathan Hartley",
+        "url": [
+          "https://www.tartley.com"
+        ]
+      },
+      "author": "Jonathan Hartley",
+      "name": "colorama",
+      "version": "0.4.6",
+      "description": "Cross-platform colored terminal text.",
+      "licenses": [
+        {
+          "expression": "(BSD-3-Clause)"
+        }
+      ],
+      "purl": "pkg:pypi/colorama@0.4.6",
+      "externalReferences": [
+        {
+          "url": "https://github.com/tartley/colorama",
+          "type": "website"
+        },
+        {
+          "url": "https://pypi.org/project/colorama/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/tartley/colorama",
+          "type": "vcs"
+        },
+        {
+          "url": "https://colorama.readthedocs.io/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "colorama@0.4.6"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "poetry"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2010-04-20T02:02:19Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2022-10-25T02:36:20Z"
+        },
+        {
+          "name": "ecosystems:owner_location",
+          "value": "Rochester, MN, USA"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/comm@0.2.3",
+      "type": "library",
+      "name": "comm",
+      "version": "0.2.3",
+      "description": "Jupyter Python Comm implementation, for usage in ipykernel, xeus-python etc.",
+      "licenses": [
+        {
+          "expression": "(Other)"
+        }
+      ],
+      "purl": "pkg:pypi/comm@0.2.3",
+      "externalReferences": [
+        {
+          "url": "https://github.com/ipython/comm",
+          "type": "website"
+        },
+        {
+          "url": "https://pypi.org/project/comm/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/ipython/comm",
+          "type": "vcs"
+        },
+        {
+          "url": "https://comm.readthedocs.io/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "comm@0.2.3"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "poetry"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2020-11-02T17:34:49Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2025-07-25T14:02:02Z"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/decorator@5.2.1",
+      "type": "library",
+      "supplier": {
+        "name": "Michele Simionato"
+      },
+      "author": "Michele Simionato",
+      "name": "decorator",
+      "version": "5.2.1",
+      "description": "Decorators for Humans",
+      "licenses": [
+        {
+          "expression": "(BSD-2-Clause)"
+        }
+      ],
+      "purl": "pkg:pypi/decorator@5.2.1",
+      "externalReferences": [
+        {
+          "url": "https://pypi.org/project/decorator/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/micheles/decorator",
+          "type": "vcs"
+        },
+        {
+          "url": "https://decorator.readthedocs.io/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "decorator@5.2.1"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "poetry"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2011-04-22T14:36:49Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2026-05-18T06:03:26Z"
+        },
+        {
+          "name": "ecosystems:owner_location",
+          "value": "Milan, Italy"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "metaprogramming"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "python"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/executing@2.2.1",
+      "type": "library",
+      "supplier": {
+        "name": "Alex Hall",
+        "url": [
+          "https://futurecoder.io/"
+        ]
+      },
+      "author": "Alex Hall",
+      "name": "executing",
+      "version": "2.2.1",
+      "description": "Get the currently executing AST node of a frame, and other information",
+      "licenses": [
+        {
+          "expression": "(MIT)"
+        }
+      ],
+      "purl": "pkg:pypi/executing@2.2.1",
+      "externalReferences": [
+        {
+          "url": "https://github.com/alexmojaki/executing",
+          "type": "website"
+        },
+        {
+          "url": "https://pypi.org/project/executing/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/alexmojaki/executing",
+          "type": "vcs"
+        },
+        {
+          "url": "https://executing.readthedocs.io/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "executing@2.2.1"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "poetry"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2019-06-16T14:29:21Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2025-09-01T09:48:08Z"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "python"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/ipython@8.12.3",
+      "type": "library",
+      "supplier": {
+        "name": "IPython",
+        "url": [
+          "https://ipython.org"
+        ]
+      },
+      "author": "IPython",
+      "name": "ipython",
+      "version": "8.12.3",
+      "description": "IPython: Productive Interactive Computing",
+      "licenses": [
+        {
+          "expression": "(BSD-3-Clause)"
+        }
+      ],
+      "purl": "pkg:pypi/ipython@8.12.3",
+      "externalReferences": [
+        {
+          "url": "https://ipython.org",
+          "type": "website"
+        },
+        {
+          "url": "https://pypi.org/project/ipython/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/ipython/ipython",
+          "type": "vcs"
+        },
+        {
+          "url": "https://ipython.readthedocs.io/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "ipython@8.12.3"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "poetry"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2007-01-05T08:33:22Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2026-04-24T12:24:53Z"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "closember"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "data-science"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "hacktoberfest"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "ipython"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "jupyter"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "notebook"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "python"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "repl"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "spec-0"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/ipywidgets@8.1.7",
+      "type": "library",
+      "supplier": {
+        "name": "Jupyter Widgets",
+        "url": [
+          "https://jupyter.org/"
+        ]
+      },
+      "author": "Jupyter Widgets",
+      "name": "ipywidgets",
+      "version": "8.1.7",
+      "description": "Jupyter interactive widgets",
+      "licenses": [
+        {
+          "expression": "(BSD-1-Clause)"
+        }
+      ],
+      "purl": "pkg:pypi/ipywidgets@8.1.7",
+      "externalReferences": [
+        {
+          "url": "http://jupyter.org",
+          "type": "website"
+        },
+        {
+          "url": "https://pypi.org/project/ipywidgets/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/jupyter-widgets/ipywidgets",
+          "type": "vcs"
+        },
+        {
+          "url": "https://ipywidgets.readthedocs.io/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "ipywidgets@8.1.7"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "poetry"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2016-04-15T00:48:30Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2025-11-01T21:18:10Z"
+        },
+        {
+          "name": "ecosystems:owner_location",
+          "value": "Earth"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "jupyter-notebooks"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "jupyterlab-extension"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/jedi@0.19.2",
+      "type": "library",
+      "supplier": {
+        "name": "Dave Halter"
+      },
+      "author": "Dave Halter",
+      "name": "jedi",
+      "version": "0.19.2",
+      "description": "An autocompletion tool for Python that can be used for text editors.",
+      "licenses": [
+        {
+          "expression": "(MIT)"
+        }
+      ],
+      "purl": "pkg:pypi/jedi@0.19.2",
+      "externalReferences": [
+        {
+          "url": "https://github.com/davidhalter/jedi",
+          "type": "website"
+        },
+        {
+          "url": "https://pypi.org/project/jedi/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/davidhalter/jedi",
+          "type": "vcs"
+        },
+        {
+          "url": "https://jedi.readthedocs.io/en/latest/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "jedi@0.19.2"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "poetry"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2012-10-14T14:43:44Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2026-05-01T23:38:43Z"
+        },
+        {
+          "name": "ecosystems:owner_location",
+          "value": "Switzerland"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "auto-complete"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "python"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "refactoring"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "static-analysis"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "type-inference"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/jupyterlab-widgets@3.0.15",
+      "type": "library",
+      "supplier": {
+        "name": "Jupyter Widgets",
+        "url": [
+          "https://jupyter.org/"
+        ]
+      },
+      "author": "Jupyter Widgets",
+      "name": "jupyterlab-widgets",
+      "version": "3.0.15",
+      "description": "Jupyter interactive widgets for JupyterLab",
+      "licenses": [
+        {
+          "expression": "(Other)"
+        }
+      ],
+      "purl": "pkg:pypi/jupyterlab-widgets@3.0.15",
+      "externalReferences": [
+        {
+          "url": "https://github.com/jupyter-widgets/ipywidgets",
+          "type": "website"
+        },
+        {
+          "url": "https://pypi.org/project/jupyterlab-widgets/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/jupyter-widgets/ipywidgets",
+          "type": "vcs"
+        },
+        {
+          "url": "https://jupyterlab-widgets.readthedocs.io/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "jupyterlab-widgets@3.0.15"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "poetry"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2016-10-08T02:31:52Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2025-11-01T21:11:28Z"
+        },
+        {
+          "name": "ecosystems:owner_location",
+          "value": "Earth"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "jupyter-notebooks"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "jupyterlab-extension"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/markdown-it-py@3.0.0",
+      "type": "library",
+      "supplier": {
+        "name": "Executable Books",
+        "url": [
+          "https://executablebooks.org"
+        ]
+      },
+      "author": "Executable Books",
+      "name": "markdown-it-py",
+      "version": "3.0.0",
+      "description": "Python port of markdown-it. Markdown parsing, done right!",
+      "licenses": [
+        {
+          "expression": "(MIT)"
+        }
+      ],
+      "purl": "pkg:pypi/markdown-it-py@3.0.0",
+      "externalReferences": [
+        {
+          "url": "https://github.com/executablebooks/markdown-it-py",
+          "type": "website"
+        },
+        {
+          "url": "https://pypi.org/project/markdown-it-py/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/executablebooks/markdown-it-py",
+          "type": "vcs"
+        },
+        {
+          "url": "https://markdown-it-py.readthedocs.io",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "markdown-it-py@3.0.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "poetry"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2020-03-25T17:41:23Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2026-05-07T12:08:27Z"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "markdown"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "markdown-it"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "markdown-parser"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/matplotlib-inline@0.1.7",
+      "type": "library",
+      "name": "matplotlib-inline",
+      "version": "0.1.7",
+      "description": "Inline Matplotlib backend for Jupyter",
+      "licenses": [
+        {
+          "expression": "(BSD-3-Clause)"
+        }
+      ],
+      "purl": "pkg:pypi/matplotlib-inline@0.1.7",
+      "externalReferences": [
+        {
+          "url": "https://github.com/ipython/matplotlib-inline",
+          "type": "website"
+        },
+        {
+          "url": "https://pypi.org/project/matplotlib-inline/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/ipython/matplotlib-inline",
+          "type": "vcs"
+        },
+        {
+          "url": "https://matplotlib-inline.readthedocs.io/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "matplotlib-inline@0.1.7"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "poetry"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2021-02-12T11:22:07Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2026-05-08T17:33:32Z"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/mdurl@0.1.2",
+      "type": "library",
+      "name": "mdurl",
+      "version": "0.1.2",
+      "description": "Markdown URL utilities",
+      "licenses": [
+        {
+          "expression": "(MIT)"
+        }
+      ],
+      "purl": "pkg:pypi/mdurl@0.1.2",
+      "externalReferences": [
+        {
+          "url": "https://github.com/executablebooks/mdurl",
+          "type": "website"
+        },
+        {
+          "url": "https://pypi.org/project/mdurl/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/executablebooks/mdurl",
+          "type": "vcs"
+        },
+        {
+          "url": "https://mdurl.readthedocs.io/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "mdurl@0.1.2"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "poetry"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2021-07-20T16:01:55Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2022-08-14T12:40:09Z"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "commonmark"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "markdown"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "markdown-it"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "url"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/parso@0.8.5",
+      "type": "library",
+      "supplier": {
+        "name": "Dave Halter"
+      },
+      "author": "Dave Halter",
+      "name": "parso",
+      "version": "0.8.5",
+      "description": "A Python Parser",
+      "licenses": [
+        {
+          "expression": "(MIT)"
+        }
+      ],
+      "purl": "pkg:pypi/parso@0.8.5",
+      "externalReferences": [
+        {
+          "url": "https://github.com/davidhalter/parso",
+          "type": "website"
+        },
+        {
+          "url": "https://pypi.org/project/parso/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/davidhalter/parso",
+          "type": "vcs"
+        },
+        {
+          "url": "https://parso.readthedocs.io/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "parso@0.8.5"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "poetry"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2017-05-20T18:43:10Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2026-05-01T23:12:58Z"
+        },
+        {
+          "name": "ecosystems:owner_location",
+          "value": "Switzerland"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/pexpect@4.9.0",
+      "type": "library",
+      "supplier": {
+        "name": "pexpect"
+      },
+      "author": "pexpect",
+      "name": "pexpect",
+      "version": "4.9.0",
+      "description": "Pexpect allows easy control of interactive console applications.",
+      "licenses": [
+        {
+          "expression": "(ISC)"
+        }
+      ],
+      "purl": "pkg:pypi/pexpect@4.9.0",
+      "externalReferences": [
+        {
+          "url": "https://pexpect.readthedocs.io/",
+          "type": "website"
+        },
+        {
+          "url": "https://pypi.org/project/pexpect/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/pexpect/pexpect",
+          "type": "vcs"
+        },
+        {
+          "url": "https://pexpect.readthedocs.io/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "pexpect@4.9.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "poetry"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2008-08-18T23:31:55Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2023-11-25T06:56:14Z"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/pickleshare@0.7.5",
+      "type": "library",
+      "supplier": {
+        "name": "IPython",
+        "url": [
+          "https://ipython.org"
+        ]
+      },
+      "author": "IPython",
+      "name": "pickleshare",
+      "version": "0.7.5",
+      "description": "Tiny 'shelve'-like database with concurrency support",
+      "licenses": [
+        {
+          "expression": "(MIT)"
+        }
+      ],
+      "purl": "pkg:pypi/pickleshare@0.7.5",
+      "externalReferences": [
+        {
+          "url": "https://github.com/pickleshare/pickleshare",
+          "type": "website"
+        },
+        {
+          "url": "https://pypi.org/project/pickleshare/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/pickleshare/pickleshare",
+          "type": "vcs"
+        },
+        {
+          "url": "https://pickleshare.readthedocs.io/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "pickleshare@0.7.5"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "poetry"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2006-01-28T15:02:59Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2018-09-25T19:17:35Z"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/prompt-toolkit@3.0.52",
+      "type": "library",
+      "supplier": {
+        "name": "prompt-toolkit"
+      },
+      "author": "prompt-toolkit",
+      "name": "prompt-toolkit",
+      "version": "3.0.52",
+      "description": "Library for building powerful interactive command lines in Python",
+      "licenses": [
+        {
+          "expression": "(BSD-3-Clause)"
+        }
+      ],
+      "purl": "pkg:pypi/prompt-toolkit@3.0.52",
+      "externalReferences": [
+        {
+          "url": "https://github.com/prompt-toolkit/python-prompt-toolkit",
+          "type": "website"
+        },
+        {
+          "url": "https://pypi.org/project/prompt-toolkit/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/prompt-toolkit/python-prompt-toolkit",
+          "type": "vcs"
+        },
+        {
+          "url": "https://python-prompt-toolkit.readthedocs.io/en/stable/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "prompt-toolkit@3.0.52"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "poetry"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2014-08-01T20:12:17Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2025-08-27T15:23:59Z"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/ptyprocess@0.7.0",
+      "type": "library",
+      "supplier": {
+        "name": "pexpect"
+      },
+      "author": "pexpect",
+      "name": "ptyprocess",
+      "version": "0.7.0",
+      "description": "Run a subprocess in a pseudo terminal",
+      "licenses": [
+        {
+          "expression": "(ISC)"
+        }
+      ],
+      "purl": "pkg:pypi/ptyprocess@0.7.0",
+      "externalReferences": [
+        {
+          "url": "https://github.com/pexpect/ptyprocess",
+          "type": "website"
+        },
+        {
+          "url": "https://pypi.org/project/ptyprocess/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/pexpect/ptyprocess",
+          "type": "vcs"
+        },
+        {
+          "url": "https://ptyprocess.readthedocs.io/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "ptyprocess@0.7.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "poetry"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2014-10-03T22:35:47Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2020-12-28T15:15:28Z"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/pure-eval@0.2.3",
+      "type": "library",
+      "name": "pure-eval",
+      "version": "0.2.3",
+      "description": "Safely evaluate AST nodes without side effects",
+      "licenses": [
+        {
+          "expression": "(MIT)"
+        }
+      ],
+      "purl": "pkg:pypi/pure-eval@0.2.3",
+      "externalReferences": [
+        {
+          "url": "http://github.com/alexmojaki/pure_eval",
+          "type": "website"
+        },
+        {
+          "url": "https://pypi.org/project/pure-eval/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/alexmojaki/pure_eval",
+          "type": "vcs"
+        },
+        {
+          "url": "https://pure-eval.readthedocs.io/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "pure-eval@0.2.3"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "poetry"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2019-12-17T19:14:38Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2024-07-21T12:58:20Z"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/pygments@2.19.2",
+      "type": "library",
+      "supplier": {
+        "name": "pygments"
+      },
+      "author": "pygments",
+      "name": "pygments",
+      "version": "2.19.2",
+      "description": "Pygments is a syntax highlighting package written in Python.",
+      "licenses": [
+        {
+          "expression": "(BSD-2-Clause)"
+        }
+      ],
+      "purl": "pkg:pypi/pygments@2.19.2",
+      "externalReferences": [
+        {
+          "url": "https://pygments.org",
+          "type": "website"
+        },
+        {
+          "url": "https://pypi.org/project/pygments/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/pygments/pygments",
+          "type": "vcs"
+        },
+        {
+          "url": "https://pygments.org/docs",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "pygments@2.19.2"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "poetry"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2006-10-30T10:29:59Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2026-03-29T13:29:30Z"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "python"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "syntax-highlighting"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/sphinx-copybutton@0.5.2",
+      "type": "library",
+      "supplier": {
+        "name": "Executable Books",
+        "url": [
+          "https://executablebooks.org"
+        ]
+      },
+      "author": "Executable Books",
+      "name": "sphinx-copybutton",
+      "version": "0.5.2",
+      "description": "Add a copy button to each of your code cells.",
+      "licenses": [
+        {
+          "expression": "(MIT)"
+        }
+      ],
+      "purl": "pkg:pypi/sphinx-copybutton@0.5.2",
+      "externalReferences": [
+        {
+          "url": "https://github.com/executablebooks/sphinx-copybutton",
+          "type": "website"
+        },
+        {
+          "url": "https://pypi.org/project/sphinx-copybutton/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/executablebooks/sphinx-copybutton",
+          "type": "vcs"
+        },
+        {
+          "url": "https://sphinx-copybutton.readthedocs.io/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pip"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2018-07-06T22:38:08Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2023-04-14T08:10:20Z"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "sphinx-extension"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/sphinx-rtd-theme@3.0.2",
+      "type": "library",
+      "supplier": {
+        "name": "Read the Docs",
+        "url": [
+          "http://readthedocs.org"
+        ]
+      },
+      "author": "Read the Docs",
+      "name": "sphinx-rtd-theme",
+      "version": "3.0.2",
+      "description": "Read the Docs theme for Sphinx",
+      "licenses": [
+        {
+          "expression": "(MIT)"
+        }
+      ],
+      "purl": "pkg:pypi/sphinx-rtd-theme@3.0.2",
+      "externalReferences": [
+        {
+          "url": "https://github.com/readthedocs/sphinx_rtd_theme",
+          "type": "website"
+        },
+        {
+          "url": "https://pypi.org/project/sphinx-rtd-theme/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/readthedocs/sphinx_rtd_theme",
+          "type": "vcs"
+        },
+        {
+          "url": "https://sphinx-rtd-theme.readthedocs.io/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pip"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2013-11-04T19:00:33Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2026-01-12T16:03:28Z"
+        },
+        {
+          "name": "ecosystems:owner_location",
+          "value": "Oregon & Worldwide"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "sphinx-doc"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "sphinx-theme"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/sphinx@8.2.3",
+      "type": "library",
+      "supplier": {
+        "name": "Sphinx",
+        "url": [
+          "https://www.sphinx-doc.org"
+        ]
+      },
+      "author": "Sphinx",
+      "name": "Sphinx",
+      "version": "8.2.3",
+      "description": "Python documentation generator",
+      "licenses": [
+        {
+          "expression": "(BSD-2-Clause)"
+        }
+      ],
+      "purl": "pkg:pypi/sphinx@8.2.3",
+      "externalReferences": [
+        {
+          "url": "https://www.sphinx-doc.org/",
+          "type": "website"
+        },
+        {
+          "url": "https://pypi.org/project/sphinx/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/sphinx-doc/sphinx",
+          "type": "vcs"
+        },
+        {
+          "url": "https://www.sphinx-doc.org/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pip"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2008-03-21T17:25:27Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2025-12-31T15:09:25Z"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "docs"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "documentation"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "documentation-tool"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "markdown"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "python"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "restructuredtext"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "sphinx"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/stack-data@0.6.3",
+      "type": "library",
+      "name": "stack-data",
+      "version": "0.6.3",
+      "description": "Extract data from python stack frames and tracebacks for informative displays",
+      "licenses": [
+        {
+          "expression": "(MIT)"
+        }
+      ],
+      "purl": "pkg:pypi/stack-data@0.6.3",
+      "externalReferences": [
+        {
+          "url": "http://github.com/alexmojaki/stack_data",
+          "type": "website"
+        },
+        {
+          "url": "https://pypi.org/project/stack-data/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/alexmojaki/stack_data",
+          "type": "vcs"
+        },
+        {
+          "url": "https://stack-data.readthedocs.io/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "stack-data@0.6.3"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "poetry"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2019-12-17T20:06:54Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2023-09-30T13:58:03Z"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/traitlets@5.14.3",
+      "type": "library",
+      "supplier": {
+        "name": "IPython",
+        "url": [
+          "https://ipython.org"
+        ]
+      },
+      "author": "IPython",
+      "name": "traitlets",
+      "version": "5.14.3",
+      "description": "Traitlets Python configuration system",
+      "licenses": [
+        {
+          "expression": "(Other)"
+        }
+      ],
+      "purl": "pkg:pypi/traitlets@5.14.3",
+      "externalReferences": [
+        {
+          "url": "https://github.com/ipython/traitlets",
+          "type": "website"
+        },
+        {
+          "url": "https://pypi.org/project/traitlets/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/ipython/traitlets",
+          "type": "vcs"
+        },
+        {
+          "url": "https://traitlets.readthedocs.io",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "traitlets@5.14.3"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "poetry"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2013-12-07T14:26:23Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2026-05-06T08:05:55Z"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "closember"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/typing-extensions@4.13.2",
+      "type": "library",
+      "supplier": {
+        "name": "Python",
+        "url": [
+          "https://www.python.org/"
+        ]
+      },
+      "author": "Python",
+      "name": "typing-extensions",
+      "version": "4.13.2",
+      "description": "Backported and Experimental Type Hints for Python 3.9+",
+      "licenses": [
+        {
+          "expression": "(PSF-2.0)"
+        }
+      ],
+      "purl": "pkg:pypi/typing-extensions@4.13.2",
+      "externalReferences": [
+        {
+          "url": "https://github.com/python/typing_extensions",
+          "type": "website"
+        },
+        {
+          "url": "https://pypi.org/project/typing-extensions/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/python/typing_extensions",
+          "type": "vcs"
+        },
+        {
+          "url": "https://typing-extensions.readthedocs.io/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "typing-extensions@4.13.2"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "poetry"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2017-09-17T12:25:17Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2025-08-25T13:49:24Z"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/wcwidth@0.2.14",
+      "type": "library",
+      "supplier": {
+        "name": "Jeff Quast",
+        "url": [
+          "https://jeffquast.com"
+        ]
+      },
+      "author": "Jeff Quast",
+      "name": "wcwidth",
+      "version": "0.2.14",
+      "description": "Measures the displayed width of unicode strings in a terminal",
+      "licenses": [
+        {
+          "expression": "(MIT)"
+        }
+      ],
+      "purl": "pkg:pypi/wcwidth@0.2.14",
+      "externalReferences": [
+        {
+          "url": "https://github.com/jquast/wcwidth",
+          "type": "website"
+        },
+        {
+          "url": "https://pypi.org/project/wcwidth/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/jquast/wcwidth",
+          "type": "vcs"
+        },
+        {
+          "url": "https://wcwidth.readthedocs.io/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "wcwidth@0.2.14"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "poetry"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2014-05-05T02:00:07Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2026-05-02T16:04:11Z"
+        },
+        {
+          "name": "ecosystems:topic",
+          "value": "wcwidth"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/widgetsnbextension@4.0.14",
+      "type": "library",
+      "name": "widgetsnbextension",
+      "version": "4.0.14",
+      "description": "Jupyter interactive widgets for Jupyter Notebook",
+      "licenses": [
+        {
+          "expression": "(BSD-1-Clause)"
+        }
+      ],
+      "purl": "pkg:pypi/widgetsnbextension@4.0.14",
+      "externalReferences": [
+        {
+          "url": "http://jupyter.org",
+          "type": "website"
+        },
+        {
+          "url": "https://pypi.org/project/widgetsnbextension/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://widgetsnbextension.readthedocs.io/",
+          "type": "documentation"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "widgetsnbextension@4.0.14"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "poetry"
+        },
+        {
+          "name": "ecosystems:first_release_published_at",
+          "value": "2016-04-15T01:18:03Z"
+        },
+        {
+          "name": "ecosystems:latest_release_published_at",
+          "value": "2025-11-01T21:15:53Z"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "0ad50503-4f2f-4b62-a821-c80fec08c861",
+      "dependsOn": [
+        "pkg:pypi/alabaster@1.0.0",
+        "pkg:pypi/sphinx-copybutton@0.5.2",
+        "pkg:pypi/sphinx-rtd-theme@3.0.2",
+        "pkg:pypi/sphinx@8.2.3"
+      ]
+    },
+    {
+      "ref": "8ed4be37-785f-4c87-a89e-1a4cebb57587",
+      "dependsOn": [
+        "0ad50503-4f2f-4b62-a821-c80fec08c861",
+        "c2c926d5-26c5-4e2d-8140-b430ac273a10"
+      ]
+    },
+    {
+      "ref": "c2c926d5-26c5-4e2d-8140-b430ac273a10",
+      "dependsOn": [
+        "pkg:pypi/ipywidgets@8.1.7",
+        "pkg:pypi/markdown-it-py@3.0.0",
+        "pkg:pypi/pygments@2.19.2"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/alabaster@1.0.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/appnope@0.1.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/asttokens@3.0.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/backcall@0.2.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/colorama@0.4.6",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/comm@0.2.3",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/decorator@5.2.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/executing@2.2.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/ipython@8.12.3",
+      "dependsOn": [
+        "pkg:pypi/appnope@0.1.4",
+        "pkg:pypi/backcall@0.2.0",
+        "pkg:pypi/colorama@0.4.6",
+        "pkg:pypi/decorator@5.2.1",
+        "pkg:pypi/jedi@0.19.2",
+        "pkg:pypi/matplotlib-inline@0.1.7",
+        "pkg:pypi/pexpect@4.9.0",
+        "pkg:pypi/pickleshare@0.7.5",
+        "pkg:pypi/prompt-toolkit@3.0.52",
+        "pkg:pypi/pygments@2.19.2",
+        "pkg:pypi/stack-data@0.6.3",
+        "pkg:pypi/traitlets@5.14.3",
+        "pkg:pypi/typing-extensions@4.13.2"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/ipywidgets@8.1.7",
+      "dependsOn": [
+        "pkg:pypi/comm@0.2.3",
+        "pkg:pypi/ipython@8.12.3",
+        "pkg:pypi/jupyterlab-widgets@3.0.15",
+        "pkg:pypi/traitlets@5.14.3",
+        "pkg:pypi/widgetsnbextension@4.0.14"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/jedi@0.19.2",
+      "dependsOn": [
+        "pkg:pypi/parso@0.8.5"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/jupyterlab-widgets@3.0.15",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/markdown-it-py@3.0.0",
+      "dependsOn": [
+        "pkg:pypi/mdurl@0.1.2"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/matplotlib-inline@0.1.7",
+      "dependsOn": [
+        "pkg:pypi/traitlets@5.14.3"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/mdurl@0.1.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/parso@0.8.5",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/pexpect@4.9.0",
+      "dependsOn": [
+        "pkg:pypi/ptyprocess@0.7.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/pickleshare@0.7.5",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/prompt-toolkit@3.0.52",
+      "dependsOn": [
+        "pkg:pypi/wcwidth@0.2.14"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/ptyprocess@0.7.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/pure-eval@0.2.3",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/pygments@2.19.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/sphinx-copybutton@0.5.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/sphinx-rtd-theme@3.0.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/sphinx@8.2.3",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/stack-data@0.6.3",
+      "dependsOn": [
+        "pkg:pypi/asttokens@3.0.0",
+        "pkg:pypi/executing@2.2.1",
+        "pkg:pypi/pure-eval@0.2.3"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/traitlets@5.14.3",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/typing-extensions@4.13.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/wcwidth@0.2.14",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/widgetsnbextension@4.0.14",
+      "dependsOn": []
+    }
+  ],
+  "vulnerabilities": []
+}

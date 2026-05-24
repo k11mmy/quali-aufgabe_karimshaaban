@@ -1,0 +1,83 @@
+{
+    "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+    "bomFormat": "CycloneDX",
+    "specVersion": "1.6",
+    "serialNumber": "urn:uuid:0c82e654-5ea2-4496-a4d1-e2af3203811c",
+    "version": 1,
+    "metadata": {
+        "timestamp": "2026-05-21T12:36:27+00:00",
+        "tools": {
+            "components": [
+                {
+                    "type": "application",
+                    "manufacturer": {
+                        "name": "Aqua Security Software Ltd."
+                    },
+                    "group": "aquasecurity",
+                    "name": "trivy",
+                    "version": "0.70.0"
+                }
+            ]
+        },
+        "component": {
+            "bom-ref": "9ef3084f-0f17-4d0c-8a40-b6350736b0ed",
+            "type": "application",
+            "name": "repos/requests",
+            "properties": [
+                {
+                    "name": "aquasecurity:trivy:SchemaVersion",
+                    "value": "2"
+                }
+            ]
+        }
+    },
+    "components": [
+        {
+            "bom-ref": "4079a01f-a392-43b6-84c0-0d2df218ff3a",
+            "type": "application",
+            "name": "docs/requirements.txt",
+            "properties": [
+                {
+                    "name": "aquasecurity:trivy:Class",
+                    "value": "lang-pkgs"
+                },
+                {
+                    "name": "aquasecurity:trivy:Type",
+                    "value": "pip"
+                }
+            ]
+        },
+        {
+            "bom-ref": "pkg:pypi/sphinx@7.2.6",
+            "type": "library",
+            "name": "Sphinx",
+            "version": "7.2.6",
+            "purl": "pkg:pypi/sphinx@7.2.6",
+            "properties": [
+                {
+                    "name": "aquasecurity:trivy:PkgType",
+                    "value": "pip"
+                }
+            ]
+        }
+    ],
+    "dependencies": [
+        {
+            "ref": "4079a01f-a392-43b6-84c0-0d2df218ff3a",
+            "dependsOn": [
+                "pkg:pypi/sphinx@7.2.6"
+            ]
+        },
+        {
+            "ref": "9ef3084f-0f17-4d0c-8a40-b6350736b0ed",
+            "dependsOn": [
+                "4079a01f-a392-43b6-84c0-0d2df218ff3a"
+            ]
+        },
+        {
+            "ref": "pkg:pypi/sphinx@7.2.6",
+            "dependsOn": []
+        }
+    ],
+    "vulnerabilities": []
+}

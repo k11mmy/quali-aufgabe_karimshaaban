@@ -1,0 +1,100 @@
+{
+    "spdxVersion": "SPDX-2.3",
+    "dataLicense": "CC0-1.0",
+    "SPDXID": "SPDXRef-DOCUMENT",
+    "name": "repos/requests",
+    "documentNamespace": "http://trivy.dev/repository/repos/requests-052d547a-46e3-4340-8da1-15070e0db80a",
+    "creationInfo": {
+        "creators": [
+            "Organization: aquasecurity",
+            "Tool: trivy-0.70.0"
+        ],
+        "created": "2026-05-21T12:36:28Z"
+    },
+    "packages": [
+        {
+            "name": "docs/requirements.txt",
+            "SPDXID": "SPDXRef-Application-c348539fc8e977ca",
+            "downloadLocation": "git+repos/requests",
+            "filesAnalyzed": false,
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "primaryPackagePurpose": "APPLICATION",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:36:28Z",
+                    "annotationType": "OTHER",
+                    "comment": "Class: lang-pkgs"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:36:28Z",
+                    "annotationType": "OTHER",
+                    "comment": "Type: pip"
+                }
+            ]
+        },
+        {
+            "name": "Sphinx",
+            "SPDXID": "SPDXRef-Package-31d1727ee02e7097",
+            "versionInfo": "7.2.6",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/requests",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: docs/requirements.txt",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:pypi/sphinx@7.2.6"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:36:28Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: pip"
+                }
+            ]
+        },
+        {
+            "name": "repos/requests",
+            "SPDXID": "SPDXRef-Repository-f9e0bc3aef169c7a",
+            "downloadLocation": "git+repos/requests",
+            "filesAnalyzed": false,
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "primaryPackagePurpose": "SOURCE",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:36:28Z",
+                    "annotationType": "OTHER",
+                    "comment": "SchemaVersion: 2"
+                }
+            ]
+        }
+    ],
+    "relationships": [
+        {
+            "spdxElementId": "SPDXRef-Application-c348539fc8e977ca",
+            "relatedSpdxElement": "SPDXRef-Package-31d1727ee02e7097",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-DOCUMENT",
+            "relatedSpdxElement": "SPDXRef-Repository-f9e0bc3aef169c7a",
+            "relationshipType": "DESCRIBES"
+        },
+        {
+            "spdxElementId": "SPDXRef-Repository-f9e0bc3aef169c7a",
+            "relatedSpdxElement": "SPDXRef-Application-c348539fc8e977ca",
+            "relationshipType": "CONTAINS"
+        }
+    ]
+}

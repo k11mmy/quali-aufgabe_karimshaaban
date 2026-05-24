@@ -1,0 +1,40 @@
+{
+    "spdxVersion": "SPDX-2.3",
+    "dataLicense": "CC0-1.0",
+    "SPDXID": "SPDXRef-DOCUMENT",
+    "name": "repos/serde",
+    "documentNamespace": "http://trivy.dev/repository/repos/serde-c8eb1348-b1f8-4a4d-8ebe-79afda550126",
+    "creationInfo": {
+        "creators": [
+            "Organization: aquasecurity",
+            "Tool: trivy-0.70.0"
+        ],
+        "created": "2026-05-21T12:42:00Z"
+    },
+    "packages": [
+        {
+            "name": "repos/serde",
+            "SPDXID": "SPDXRef-Repository-696bbf4b9e7b74ab",
+            "downloadLocation": "git+repos/serde",
+            "filesAnalyzed": false,
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "primaryPackagePurpose": "SOURCE",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:42:00Z",
+                    "annotationType": "OTHER",
+                    "comment": "SchemaVersion: 2"
+                }
+            ]
+        }
+    ],
+    "relationships": [
+        {
+            "spdxElementId": "SPDXRef-DOCUMENT",
+            "relatedSpdxElement": "SPDXRef-Repository-696bbf4b9e7b74ab",
+            "relationshipType": "DESCRIBES"
+        }
+    ]
+}

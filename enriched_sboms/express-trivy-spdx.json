@@ -1,0 +1,40 @@
+{
+  "spdxVersion": "SPDX-2.3",
+  "dataLicense": "CC0-1.0",
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "name": "repos/express",
+  "documentNamespace": "http://trivy.dev/repository/repos/express-426c9a32-0e96-4848-a620-5b1c42fbf386",
+  "creationInfo": {
+    "creators": [
+      "Organization: aquasecurity",
+      "Tool: trivy-0.70.0"
+    ],
+    "created": "2026-05-21T12:29:59Z"
+  },
+  "packages": [
+    {
+      "name": "repos/express",
+      "SPDXID": "SPDXRef-Repository-3212bc2bf333f9a6",
+      "downloadLocation": "git+repos/express",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "primaryPackagePurpose": "SOURCE",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:29:59Z",
+          "annotationType": "OTHER",
+          "comment": "SchemaVersion: 2"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "spdxElementId": "SPDXRef-DOCUMENT",
+      "relatedSpdxElement": "SPDXRef-Repository-3212bc2bf333f9a6",
+      "relationshipType": "DESCRIBES"
+    }
+  ]
+}

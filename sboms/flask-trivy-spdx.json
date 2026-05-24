@@ -1,0 +1,1196 @@
+{
+    "spdxVersion": "SPDX-2.3",
+    "dataLicense": "CC0-1.0",
+    "SPDXID": "SPDXRef-DOCUMENT",
+    "name": "repos/flask",
+    "documentNamespace": "http://trivy.dev/repository/repos/flask-144cf21d-6d80-45bc-aac2-9cff35e09c27",
+    "creationInfo": {
+        "creators": [
+            "Organization: aquasecurity",
+            "Tool: trivy-0.70.0"
+        ],
+        "created": "2026-05-21T12:36:19Z"
+    },
+    "packages": [
+        {
+            "name": "examples/celery/requirements.txt",
+            "SPDXID": "SPDXRef-Application-1b7e2c0a66e64ae3",
+            "downloadLocation": "git+repos/flask",
+            "filesAnalyzed": false,
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "primaryPackagePurpose": "APPLICATION",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:36:19Z",
+                    "annotationType": "OTHER",
+                    "comment": "Class: lang-pkgs"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:36:19Z",
+                    "annotationType": "OTHER",
+                    "comment": "Type: pip"
+                }
+            ]
+        },
+        {
+            "name": "uv.lock",
+            "SPDXID": "SPDXRef-Application-3bc52fafdd5c33c7",
+            "downloadLocation": "git+repos/flask",
+            "filesAnalyzed": false,
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "primaryPackagePurpose": "APPLICATION",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:36:19Z",
+                    "annotationType": "OTHER",
+                    "comment": "Class: lang-pkgs"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:36:19Z",
+                    "annotationType": "OTHER",
+                    "comment": "Type: uv"
+                }
+            ]
+        },
+        {
+            "name": "amqp",
+            "SPDXID": "SPDXRef-Package-29c5e3919a32712f",
+            "versionInfo": "5.1.1",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/flask",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: examples/celery/requirements.txt",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:pypi/amqp@5.1.1"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:36:19Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: pip"
+                }
+            ]
+        },
+        {
+            "name": "asgiref",
+            "SPDXID": "SPDXRef-Package-ea313f56ed706e2f",
+            "versionInfo": "3.11.1",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/flask",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: uv.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:pypi/asgiref@3.11.1"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:36:19Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: asgiref@3.11.1"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:36:19Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: uv"
+                }
+            ]
+        },
+        {
+            "name": "async-timeout",
+            "SPDXID": "SPDXRef-Package-62ca63a7ab9766aa",
+            "versionInfo": "4.0.2",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/flask",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: examples/celery/requirements.txt",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:pypi/async-timeout@4.0.2"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:36:19Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: pip"
+                }
+            ]
+        },
+        {
+            "name": "billiard",
+            "SPDXID": "SPDXRef-Package-89ba4b44895d04eb",
+            "versionInfo": "3.6.4.0",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/flask",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: examples/celery/requirements.txt",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:pypi/billiard@3.6.4.0"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:36:19Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: pip"
+                }
+            ]
+        },
+        {
+            "name": "blinker",
+            "SPDXID": "SPDXRef-Package-684f322ff6ab6f50",
+            "versionInfo": "1.9.0",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/flask",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: uv.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:pypi/blinker@1.9.0"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:36:19Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: blinker@1.9.0"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:36:19Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: uv"
+                }
+            ]
+        },
+        {
+            "name": "blinker",
+            "SPDXID": "SPDXRef-Package-c75019f3146750e9",
+            "versionInfo": "1.6.2",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/flask",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: examples/celery/requirements.txt",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:pypi/blinker@1.6.2"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:36:19Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: pip"
+                }
+            ]
+        },
+        {
+            "name": "celery",
+            "SPDXID": "SPDXRef-Package-92fcc0f768b2dfed",
+            "versionInfo": "5.2.7",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/flask",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: examples/celery/requirements.txt",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:pypi/celery@5.2.7"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:36:19Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: pip"
+                }
+            ]
+        },
+        {
+            "name": "click",
+            "SPDXID": "SPDXRef-Package-452c73e48d8c30fb",
+            "versionInfo": "8.1.3",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/flask",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: examples/celery/requirements.txt",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:pypi/click@8.1.3"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:36:19Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: pip"
+                }
+            ]
+        },
+        {
+            "name": "click",
+            "SPDXID": "SPDXRef-Package-ba7a3a7d2764ef7a",
+            "versionInfo": "8.4.0",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/flask",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: uv.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:pypi/click@8.4.0"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:36:19Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: click@8.4.0"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:36:19Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: uv"
+                }
+            ]
+        },
+        {
+            "name": "click-didyoumean",
+            "SPDXID": "SPDXRef-Package-de418d8d1921376b",
+            "versionInfo": "0.3.0",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/flask",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: examples/celery/requirements.txt",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:pypi/click-didyoumean@0.3.0"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:36:19Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: pip"
+                }
+            ]
+        },
+        {
+            "name": "click-plugins",
+            "SPDXID": "SPDXRef-Package-88180e1a05acd27",
+            "versionInfo": "1.1.1",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/flask",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: examples/celery/requirements.txt",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:pypi/click-plugins@1.1.1"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:36:19Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: pip"
+                }
+            ]
+        },
+        {
+            "name": "click-repl",
+            "SPDXID": "SPDXRef-Package-2b8300a5ec04c37f",
+            "versionInfo": "0.2.0",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/flask",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: examples/celery/requirements.txt",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:pypi/click-repl@0.2.0"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:36:19Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: pip"
+                }
+            ]
+        },
+        {
+            "name": "colorama",
+            "SPDXID": "SPDXRef-Package-7558c1cfdbaf2bdd",
+            "versionInfo": "0.4.6",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/flask",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: uv.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:pypi/colorama@0.4.6"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:36:19Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: colorama@0.4.6"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:36:19Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: uv"
+                }
+            ]
+        },
+        {
+            "name": "flask",
+            "SPDXID": "SPDXRef-Package-a223f792fd218e9",
+            "versionInfo": "2.3.2",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/flask",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: examples/celery/requirements.txt",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:pypi/flask@2.3.2"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:36:19Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: pip"
+                }
+            ]
+        },
+        {
+            "name": "flask",
+            "SPDXID": "SPDXRef-Package-cfda7cd3a3478dd5",
+            "versionInfo": "3.2.0.dev0",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/flask",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: uv.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:pypi/flask@3.2.0.dev0"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:36:19Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: flask@3.2.0.dev0"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:36:19Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: uv"
+                }
+            ]
+        },
+        {
+            "name": "itsdangerous",
+            "SPDXID": "SPDXRef-Package-94599626df7976e7",
+            "versionInfo": "2.1.2",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/flask",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: examples/celery/requirements.txt",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:pypi/itsdangerous@2.1.2"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:36:19Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: pip"
+                }
+            ]
+        },
+        {
+            "name": "itsdangerous",
+            "SPDXID": "SPDXRef-Package-ea0f883b39777ec",
+            "versionInfo": "2.2.0",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/flask",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: uv.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:pypi/itsdangerous@2.2.0"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:36:19Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: itsdangerous@2.2.0"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:36:19Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: uv"
+                }
+            ]
+        },
+        {
+            "name": "jinja2",
+            "SPDXID": "SPDXRef-Package-1dbc9fa68c98712f",
+            "versionInfo": "3.1.2",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/flask",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: examples/celery/requirements.txt",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:pypi/jinja2@3.1.2"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:36:19Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: pip"
+                }
+            ]
+        },
+        {
+            "name": "jinja2",
+            "SPDXID": "SPDXRef-Package-c9b35de791f5f1d6",
+            "versionInfo": "3.1.6",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/flask",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: uv.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:pypi/jinja2@3.1.6"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:36:19Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: jinja2@3.1.6"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:36:19Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: uv"
+                }
+            ]
+        },
+        {
+            "name": "kombu",
+            "SPDXID": "SPDXRef-Package-eac8d0a93557f1a9",
+            "versionInfo": "5.2.4",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/flask",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: examples/celery/requirements.txt",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:pypi/kombu@5.2.4"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:36:19Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: pip"
+                }
+            ]
+        },
+        {
+            "name": "markupsafe",
+            "SPDXID": "SPDXRef-Package-a7694256371c396e",
+            "versionInfo": "2.1.2",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/flask",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: examples/celery/requirements.txt",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:pypi/markupsafe@2.1.2"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:36:19Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: pip"
+                }
+            ]
+        },
+        {
+            "name": "markupsafe",
+            "SPDXID": "SPDXRef-Package-af702ebb07ccec6d",
+            "versionInfo": "3.0.3",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/flask",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: uv.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:pypi/markupsafe@3.0.3"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:36:19Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: markupsafe@3.0.3"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:36:19Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: uv"
+                }
+            ]
+        },
+        {
+            "name": "prompt-toolkit",
+            "SPDXID": "SPDXRef-Package-433963ea7c8756da",
+            "versionInfo": "3.0.38",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/flask",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: examples/celery/requirements.txt",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:pypi/prompt-toolkit@3.0.38"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:36:19Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: pip"
+                }
+            ]
+        },
+        {
+            "name": "python-dotenv",
+            "SPDXID": "SPDXRef-Package-fdea152ab1a8a95a",
+            "versionInfo": "1.2.2",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/flask",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: uv.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:pypi/python-dotenv@1.2.2"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:36:19Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: python-dotenv@1.2.2"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:36:19Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: uv"
+                }
+            ]
+        },
+        {
+            "name": "pytz",
+            "SPDXID": "SPDXRef-Package-b58171fe8b847293",
+            "versionInfo": "2023.3",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/flask",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: examples/celery/requirements.txt",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:pypi/pytz@2023.3"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:36:19Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: pip"
+                }
+            ]
+        },
+        {
+            "name": "redis",
+            "SPDXID": "SPDXRef-Package-54592d64497be0cc",
+            "versionInfo": "4.5.4",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/flask",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: examples/celery/requirements.txt",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:pypi/redis@4.5.4"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:36:19Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: pip"
+                }
+            ]
+        },
+        {
+            "name": "six",
+            "SPDXID": "SPDXRef-Package-d400293d92c249d8",
+            "versionInfo": "1.16.0",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/flask",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: examples/celery/requirements.txt",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:pypi/six@1.16.0"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:36:19Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: pip"
+                }
+            ]
+        },
+        {
+            "name": "typing-extensions",
+            "SPDXID": "SPDXRef-Package-55b1153f20a6d3bf",
+            "versionInfo": "4.15.0",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/flask",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: uv.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:pypi/typing-extensions@4.15.0"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:36:19Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: typing-extensions@4.15.0"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:36:19Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: uv"
+                }
+            ]
+        },
+        {
+            "name": "vine",
+            "SPDXID": "SPDXRef-Package-7223c33b047f155b",
+            "versionInfo": "5.0.0",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/flask",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: examples/celery/requirements.txt",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:pypi/vine@5.0.0"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:36:19Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: pip"
+                }
+            ]
+        },
+        {
+            "name": "wcwidth",
+            "SPDXID": "SPDXRef-Package-6f5f7cfbce3b98a4",
+            "versionInfo": "0.2.6",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/flask",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: examples/celery/requirements.txt",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:pypi/wcwidth@0.2.6"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:36:19Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: pip"
+                }
+            ]
+        },
+        {
+            "name": "werkzeug",
+            "SPDXID": "SPDXRef-Package-2543bfe5394821a8",
+            "versionInfo": "3.1.8",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/flask",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: uv.lock",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:pypi/werkzeug@3.1.8"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:36:19Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgID: werkzeug@3.1.8"
+                },
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:36:19Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: uv"
+                }
+            ]
+        },
+        {
+            "name": "werkzeug",
+            "SPDXID": "SPDXRef-Package-ae43bd2bd3c5b64a",
+            "versionInfo": "2.3.3",
+            "supplier": "NOASSERTION",
+            "downloadLocation": "git+repos/flask",
+            "filesAnalyzed": false,
+            "sourceInfo": "package found in: examples/celery/requirements.txt",
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:pypi/werkzeug@2.3.3"
+                }
+            ],
+            "primaryPackagePurpose": "LIBRARY",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:36:19Z",
+                    "annotationType": "OTHER",
+                    "comment": "PkgType: pip"
+                }
+            ]
+        },
+        {
+            "name": "repos/flask",
+            "SPDXID": "SPDXRef-Repository-872510ca5252620d",
+            "downloadLocation": "git+repos/flask",
+            "filesAnalyzed": false,
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "primaryPackagePurpose": "SOURCE",
+            "annotations": [
+                {
+                    "annotator": "Tool: trivy-0.70.0",
+                    "annotationDate": "2026-05-21T12:36:19Z",
+                    "annotationType": "OTHER",
+                    "comment": "SchemaVersion: 2"
+                }
+            ]
+        }
+    ],
+    "relationships": [
+        {
+            "spdxElementId": "SPDXRef-Application-1b7e2c0a66e64ae3",
+            "relatedSpdxElement": "SPDXRef-Package-1dbc9fa68c98712f",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Application-1b7e2c0a66e64ae3",
+            "relatedSpdxElement": "SPDXRef-Package-29c5e3919a32712f",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Application-1b7e2c0a66e64ae3",
+            "relatedSpdxElement": "SPDXRef-Package-2b8300a5ec04c37f",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Application-1b7e2c0a66e64ae3",
+            "relatedSpdxElement": "SPDXRef-Package-433963ea7c8756da",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Application-1b7e2c0a66e64ae3",
+            "relatedSpdxElement": "SPDXRef-Package-452c73e48d8c30fb",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Application-1b7e2c0a66e64ae3",
+            "relatedSpdxElement": "SPDXRef-Package-54592d64497be0cc",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Application-1b7e2c0a66e64ae3",
+            "relatedSpdxElement": "SPDXRef-Package-62ca63a7ab9766aa",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Application-1b7e2c0a66e64ae3",
+            "relatedSpdxElement": "SPDXRef-Package-6f5f7cfbce3b98a4",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Application-1b7e2c0a66e64ae3",
+            "relatedSpdxElement": "SPDXRef-Package-7223c33b047f155b",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Application-1b7e2c0a66e64ae3",
+            "relatedSpdxElement": "SPDXRef-Package-88180e1a05acd27",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Application-1b7e2c0a66e64ae3",
+            "relatedSpdxElement": "SPDXRef-Package-89ba4b44895d04eb",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Application-1b7e2c0a66e64ae3",
+            "relatedSpdxElement": "SPDXRef-Package-92fcc0f768b2dfed",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Application-1b7e2c0a66e64ae3",
+            "relatedSpdxElement": "SPDXRef-Package-94599626df7976e7",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Application-1b7e2c0a66e64ae3",
+            "relatedSpdxElement": "SPDXRef-Package-a223f792fd218e9",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Application-1b7e2c0a66e64ae3",
+            "relatedSpdxElement": "SPDXRef-Package-a7694256371c396e",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Application-1b7e2c0a66e64ae3",
+            "relatedSpdxElement": "SPDXRef-Package-ae43bd2bd3c5b64a",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Application-1b7e2c0a66e64ae3",
+            "relatedSpdxElement": "SPDXRef-Package-b58171fe8b847293",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Application-1b7e2c0a66e64ae3",
+            "relatedSpdxElement": "SPDXRef-Package-c75019f3146750e9",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Application-1b7e2c0a66e64ae3",
+            "relatedSpdxElement": "SPDXRef-Package-d400293d92c249d8",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Application-1b7e2c0a66e64ae3",
+            "relatedSpdxElement": "SPDXRef-Package-de418d8d1921376b",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Application-1b7e2c0a66e64ae3",
+            "relatedSpdxElement": "SPDXRef-Package-eac8d0a93557f1a9",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Application-3bc52fafdd5c33c7",
+            "relatedSpdxElement": "SPDXRef-Package-cfda7cd3a3478dd5",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-DOCUMENT",
+            "relatedSpdxElement": "SPDXRef-Repository-872510ca5252620d",
+            "relationshipType": "DESCRIBES"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-2543bfe5394821a8",
+            "relatedSpdxElement": "SPDXRef-Package-af702ebb07ccec6d",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-ba7a3a7d2764ef7a",
+            "relatedSpdxElement": "SPDXRef-Package-7558c1cfdbaf2bdd",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-c9b35de791f5f1d6",
+            "relatedSpdxElement": "SPDXRef-Package-af702ebb07ccec6d",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-cfda7cd3a3478dd5",
+            "relatedSpdxElement": "SPDXRef-Package-2543bfe5394821a8",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-cfda7cd3a3478dd5",
+            "relatedSpdxElement": "SPDXRef-Package-684f322ff6ab6f50",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-cfda7cd3a3478dd5",
+            "relatedSpdxElement": "SPDXRef-Package-af702ebb07ccec6d",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-cfda7cd3a3478dd5",
+            "relatedSpdxElement": "SPDXRef-Package-ba7a3a7d2764ef7a",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-cfda7cd3a3478dd5",
+            "relatedSpdxElement": "SPDXRef-Package-c9b35de791f5f1d6",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-cfda7cd3a3478dd5",
+            "relatedSpdxElement": "SPDXRef-Package-ea0f883b39777ec",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-cfda7cd3a3478dd5",
+            "relatedSpdxElement": "SPDXRef-Package-ea313f56ed706e2f",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-cfda7cd3a3478dd5",
+            "relatedSpdxElement": "SPDXRef-Package-fdea152ab1a8a95a",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-ea313f56ed706e2f",
+            "relatedSpdxElement": "SPDXRef-Package-55b1153f20a6d3bf",
+            "relationshipType": "DEPENDS_ON"
+        },
+        {
+            "spdxElementId": "SPDXRef-Repository-872510ca5252620d",
+            "relatedSpdxElement": "SPDXRef-Application-1b7e2c0a66e64ae3",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-Repository-872510ca5252620d",
+            "relatedSpdxElement": "SPDXRef-Application-3bc52fafdd5c33c7",
+            "relationshipType": "CONTAINS"
+        }
+    ]
+}

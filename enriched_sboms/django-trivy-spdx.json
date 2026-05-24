@@ -1,0 +1,401 @@
+{
+  "spdxVersion": "SPDX-2.3",
+  "dataLicense": "CC0-1.0",
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "name": "repos/django",
+  "documentNamespace": "http://trivy.dev/repository/repos/django-101e8ab7-6115-49aa-afca-10351becae38",
+  "creationInfo": {
+    "creators": [
+      "Organization: aquasecurity",
+      "Tool: trivy-0.70.0"
+    ],
+    "created": "2026-05-21T12:40:33Z"
+  },
+  "packages": [
+    {
+      "name": "brokenapp",
+      "SPDXID": "SPDXRef-Package-867cdb14191e4658",
+      "versionInfo": "1.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+repos/django",
+      "filesAnalyzed": true,
+      "packageVerificationCode": {
+        "packageVerificationCodeValue": "201af33e660040ab9e92cdf6b92c478a5c493d56"
+      },
+      "licenseConcluded": "LicenseRef-46a595249fa2fe46",
+      "licenseDeclared": "LicenseRef-46a595249fa2fe46",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/brokenapp@1.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:33Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: python-pkg"
+        }
+      ]
+    },
+    {
+      "name": "commandegg",
+      "SPDXID": "SPDXRef-Package-21da85fa7a0a3a00",
+      "versionInfo": "1.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+repos/django",
+      "filesAnalyzed": true,
+      "packageVerificationCode": {
+        "packageVerificationCodeValue": "640d1c22d72a6078033863c25b5291b32ae19814"
+      },
+      "licenseConcluded": "LicenseRef-46a595249fa2fe46",
+      "licenseDeclared": "LicenseRef-46a595249fa2fe46",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/commandegg@1.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:33Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: python-pkg"
+        }
+      ]
+    },
+    {
+      "name": "modelapp",
+      "SPDXID": "SPDXRef-Package-c79e5f2f32b2f415",
+      "versionInfo": "1.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+repos/django",
+      "filesAnalyzed": true,
+      "packageVerificationCode": {
+        "packageVerificationCodeValue": "416d5f4bb3adde9310108b2d91b0bdd8f12f1216"
+      },
+      "licenseConcluded": "LicenseRef-46a595249fa2fe46",
+      "licenseDeclared": "LicenseRef-46a595249fa2fe46",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/modelapp@1.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:33Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: python-pkg"
+        }
+      ]
+    },
+    {
+      "name": "modelapp",
+      "SPDXID": "SPDXRef-Package-f9476f82996f96a8",
+      "versionInfo": "1.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+repos/django",
+      "filesAnalyzed": true,
+      "packageVerificationCode": {
+        "packageVerificationCodeValue": "416d5f4bb3adde9310108b2d91b0bdd8f12f1216"
+      },
+      "licenseConcluded": "LicenseRef-46a595249fa2fe46",
+      "licenseDeclared": "LicenseRef-46a595249fa2fe46",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/modelapp@1.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:33Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: python-pkg"
+        }
+      ]
+    },
+    {
+      "name": "nomodelapp",
+      "SPDXID": "SPDXRef-Package-cff48188375190a8",
+      "versionInfo": "1.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+repos/django",
+      "filesAnalyzed": true,
+      "packageVerificationCode": {
+        "packageVerificationCodeValue": "756ac1dabbdc07e480d1427ec933c3f1212b724b"
+      },
+      "licenseConcluded": "LicenseRef-46a595249fa2fe46",
+      "licenseDeclared": "LicenseRef-46a595249fa2fe46",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/nomodelapp@1.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:33Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: python-pkg"
+        }
+      ]
+    },
+    {
+      "name": "omelet",
+      "SPDXID": "SPDXRef-Package-ce8165bff94f767",
+      "versionInfo": "1.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+repos/django",
+      "filesAnalyzed": true,
+      "packageVerificationCode": {
+        "packageVerificationCodeValue": "4ce255f7ae59375ab0531e1411bf0ec9599392b9"
+      },
+      "homepage": "https://github.com/yoonslab/omelet",
+      "licenseConcluded": "LicenseRef-46a595249fa2fe46",
+      "licenseDeclared": "LicenseRef-46a595249fa2fe46",
+      "description": "pre-release",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/omelet@1.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:33Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: python-pkg"
+        }
+      ]
+    },
+    {
+      "name": "tagsegg",
+      "SPDXID": "SPDXRef-Package-93d414842cc1ccf",
+      "versionInfo": "1.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "git+repos/django",
+      "filesAnalyzed": true,
+      "packageVerificationCode": {
+        "packageVerificationCodeValue": "5ebe5fce45fbd0e55b4146a143206669f0276dae"
+      },
+      "licenseConcluded": "LicenseRef-46a595249fa2fe46",
+      "licenseDeclared": "LicenseRef-46a595249fa2fe46",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/tagsegg@1.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:33Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: python-pkg"
+        }
+      ]
+    },
+    {
+      "name": "repos/django",
+      "SPDXID": "SPDXRef-Repository-1c3ad805f23ca04f",
+      "downloadLocation": "git+repos/django",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "primaryPackagePurpose": "SOURCE",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.70.0",
+          "annotationDate": "2026-05-21T12:40:33Z",
+          "annotationType": "OTHER",
+          "comment": "SchemaVersion: 2"
+        }
+      ]
+    }
+  ],
+  "files": [
+    {
+      "fileName": "tests/app_loading/eggs/brokenapp.egg",
+      "SPDXID": "SPDXRef-File-9745ec28e6d2fb6a",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "a4ad3c3833015348fb1ece74001c010fa5a472e6"
+        }
+      ],
+      "copyrightText": ""
+    },
+    {
+      "fileName": "tests/app_loading/eggs/modelapp.egg",
+      "SPDXID": "SPDXRef-File-ad71b68b8b30d37c",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "e96a0d7eb0947baf7a5406e22224a8b857ce7f31"
+        }
+      ],
+      "copyrightText": ""
+    },
+    {
+      "fileName": "tests/app_loading/eggs/nomodelapp.egg",
+      "SPDXID": "SPDXRef-File-1bc04778214eccbd",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "475a1e2c89ab25dc3b0e1f60a95dd06a2f13c923"
+        }
+      ],
+      "copyrightText": ""
+    },
+    {
+      "fileName": "tests/app_loading/eggs/omelet.egg",
+      "SPDXID": "SPDXRef-File-c47471c6a7a76864",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "82f4dccce6e460a1d8d85fedfa6069aebef95d47"
+        }
+      ],
+      "copyrightText": ""
+    },
+    {
+      "fileName": "tests/template_tests/eggs/tagsegg.egg",
+      "SPDXID": "SPDXRef-File-a8cdc1840623756e",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "910dd7ff9f3543f735a487017c6e6cfce91b5547"
+        }
+      ],
+      "copyrightText": ""
+    },
+    {
+      "fileName": "tests/user_commands/eggs/basic.egg",
+      "SPDXID": "SPDXRef-File-b8a133eff4e5beca",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "7a01c68ce27b42e0e9763397c39949a02fe67eb7"
+        }
+      ],
+      "copyrightText": ""
+    },
+    {
+      "fileName": "tests/utils_tests/eggs/test_egg.egg",
+      "SPDXID": "SPDXRef-File-12339d13128e5fc7",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "e96a0d7eb0947baf7a5406e22224a8b857ce7f31"
+        }
+      ],
+      "copyrightText": ""
+    }
+  ],
+  "hasExtractedLicensingInfos": [
+    {
+      "licenseId": "LicenseRef-46a595249fa2fe46",
+      "extractedText": "This component is licensed under \"UNKNOWN\"",
+      "name": "UNKNOWN"
+    }
+  ],
+  "relationships": [
+    {
+      "spdxElementId": "SPDXRef-DOCUMENT",
+      "relatedSpdxElement": "SPDXRef-Repository-1c3ad805f23ca04f",
+      "relationshipType": "DESCRIBES"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-21da85fa7a0a3a00",
+      "relatedSpdxElement": "SPDXRef-File-b8a133eff4e5beca",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-867cdb14191e4658",
+      "relatedSpdxElement": "SPDXRef-File-9745ec28e6d2fb6a",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-93d414842cc1ccf",
+      "relatedSpdxElement": "SPDXRef-File-a8cdc1840623756e",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-c79e5f2f32b2f415",
+      "relatedSpdxElement": "SPDXRef-File-12339d13128e5fc7",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-ce8165bff94f767",
+      "relatedSpdxElement": "SPDXRef-File-c47471c6a7a76864",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-cff48188375190a8",
+      "relatedSpdxElement": "SPDXRef-File-1bc04778214eccbd",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-f9476f82996f96a8",
+      "relatedSpdxElement": "SPDXRef-File-ad71b68b8b30d37c",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Repository-1c3ad805f23ca04f",
+      "relatedSpdxElement": "SPDXRef-Package-21da85fa7a0a3a00",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Repository-1c3ad805f23ca04f",
+      "relatedSpdxElement": "SPDXRef-Package-867cdb14191e4658",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Repository-1c3ad805f23ca04f",
+      "relatedSpdxElement": "SPDXRef-Package-93d414842cc1ccf",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Repository-1c3ad805f23ca04f",
+      "relatedSpdxElement": "SPDXRef-Package-c79e5f2f32b2f415",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Repository-1c3ad805f23ca04f",
+      "relatedSpdxElement": "SPDXRef-Package-ce8165bff94f767",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Repository-1c3ad805f23ca04f",
+      "relatedSpdxElement": "SPDXRef-Package-cff48188375190a8",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Repository-1c3ad805f23ca04f",
+      "relatedSpdxElement": "SPDXRef-Package-f9476f82996f96a8",
+      "relationshipType": "CONTAINS"
+    }
+  ]
+}
